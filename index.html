@@ -545,7 +545,7 @@ try{
       v=Math.max(0,Math.min(100,v));
       baBefore.style.clipPath="inset(0 "+(100-v)+"% 0 0)";
       baHandle.style.left=v+"%";
-      if(document.activeElement!==baRange)baRange.value=v;
+      baRange.value=v;
     }
     baRange.addEventListener("input",function(){setBA(parseInt(baRange.value,10)||50);});
     var baDrag=false;
