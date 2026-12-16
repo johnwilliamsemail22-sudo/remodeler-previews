@@ -417,7 +417,7 @@ document.querySelectorAll('.accBtn').forEach(function(btn){
    els.forEach(function(el){
      if(el.classList.contains('in'))return;
      var r=el.getBoundingClientRect();
-     if(r.top<vh*0.92&&r.bottom>0)el.classList.add('in');
+     if((r.top<vh*0.92&&r.bottom>0)||r.bottom<-40)el.classList.add('in');
    });
  }
  if(reduced.matches){showAll();return}
@@ -433,7 +433,7 @@ document.querySelectorAll('.accBtn').forEach(function(btn){
      showInViewport();
      if(document.querySelectorAll('.reveal:not(.in)').length===0)clearInterval(poll);
    },500);
-   setTimeout(function(){clearInterval(poll)},6000);
+   setTimeout(function(){clearInterval(poll);showAll()},6000);
    window.addEventListener('load',function(){setTimeout(function(){if(!fired){showAll()}else{showInViewport()}},300)});
  }catch(err){showAll()}
 })();
