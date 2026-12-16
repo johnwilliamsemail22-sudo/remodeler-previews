@@ -14,12 +14,69 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.58;padding-bottom:96px}
 a{color:inherit}.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-h1,h2{font-family:Georgia,"Times New Roman",Times,serif;font-weight:600;letter-spacing:-.022em}
-header{position:sticky;top:0;z-index:30;background:rgba(253,250,243,.94);color:var(--espresso);backdrop-filter:blur(10px);border-bottom:1px solid var(--hair)}
-.nav{display:flex;align-items:center;gap:18px;justify-content:space-between;padding:13px 20px}
-.brand{font-family:Georgia,serif;font-weight:700;font-size:19px;letter-spacing:.01em;line-height:1.05}
-.brand small{display:block;font-family:system-ui,sans-serif;font-size:10px;letter-spacing:.22em;color:var(--amber2);font-weight:800;margin-top:2px}
-.navlinks{display:flex;gap:20px;font-size:14px;font-weight:650}.navlinks a{text-decoration:none;color:var(--espresso2)}.navlinks a:hover{color:var(--amber2)}
+h1,h2{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-weight:750;letter-spacing:-.022em}
+/* hero card matching reference composition */
+.heroOuter{padding:16px 14px 4px}
+.heroWrap{max-width:1240px}
+.heroCard{position:relative;border-radius:28px;overflow:hidden;background:#241708;min-height:608px;box-shadow:0 24px 60px rgba(59,44,32,.25);border:1px solid rgba(59,44,32,.18)}
+.heroPoster,.heroVideo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.heroPoster{z-index:0}.heroVideo{z-index:1}
+.heroShade{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(90deg,rgba(16,9,3,.74),rgba(16,9,3,.46) 44%,rgba(16,9,3,.08) 74%),linear-gradient(0deg,rgba(16,9,3,.72),rgba(16,9,3,0) 56%),linear-gradient(180deg,rgba(16,9,3,.42),rgba(16,9,3,0) 30%)}
+.heroTop{position:absolute;top:0;left:0;right:0;z-index:4;display:flex;justify-content:space-between;align-items:flex-start;padding:22px 24px}
+.heroTop>div:first-child{min-width:0}.pillShort{display:none}
+.heroBrandRow{display:flex;align-items:center;gap:10px}
+.logoMark{width:34px;height:34px;border-radius:50%;border:1.5px solid rgba(255,255,255,.9);display:inline-flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-weight:700;font-size:17px;color:#fff;background:rgba(255,255,255,.10);flex:none}
+.wordmark{color:#fff;font-weight:800;font-size:14px;letter-spacing:.16em;line-height:1.1}
+.wordmark small{display:block;font-size:8.5px;letter-spacing:.30em;font-weight:700;color:rgba(255,246,230,.82);margin-top:2px}
+.heroPill{display:inline-flex;align-items:center;gap:8px;margin-top:12px;background:rgba(18,10,4,.52);border:1px solid rgba(255,255,255,.24);backdrop-filter:blur(8px);color:#f7ecd9;border-radius:999px;padding:7px 13px;font-size:11.5px;font-weight:650}
+.heroPill .dot{width:7px;height:7px;box-shadow:0 0 0 4px rgba(191,131,53,.22)}
+.heroTopBtns{display:none;gap:9px}
+.iconBtn{width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.38);background:rgba(18,10,4,.55);backdrop-filter:blur(8px);color:#fff;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.heroCopy{position:absolute;left:34px;right:34px;bottom:32px;z-index:4;max-width:800px}
+.heroCopy h1{color:#fff;font-size:clamp(38px,4.3vw,60px);line-height:.99;margin:0 0 14px}
+#cyclePhrase{color:#f0a13c;font-style:normal}
+.heroLede{color:rgba(255,248,236,.88);font-size:16.5px;line-height:1.5;max-width:520px;margin:0}
+.btn.glass{background:rgba(22,13,5,.48);border:1px solid rgba(255,255,255,.38);color:#fff;box-shadow:none;backdrop-filter:blur(8px)}
+.btn.glass:hover{background:rgba(22,13,5,.68);border-color:rgba(255,255,255,.6)}
+.ratingRow{display:flex;align-items:center;gap:8px;margin-top:16px;color:rgba(255,248,236,.92);font-size:13px;font-weight:650}
+.ratingRow .stars{color:#f0a13c;letter-spacing:2px;font-size:13px}
+.exploreFinishes{position:absolute;right:24px;bottom:26px;z-index:4;display:inline-flex;align-items:center;gap:9px;background:rgba(18,10,4,.62);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(8px);color:#fffdf7;border-radius:999px;padding:10px 17px;font-size:13.5px;font-weight:750;text-decoration:none;transition:background .22s ease-out,transform .22s ease-out}
+.exploreFinishes:hover{background:rgba(18,10,4,.82);transform:translateY(-1px)}
+.exploreFinishesM{display:none;align-items:center;gap:9px;color:#fffdf7;font-size:13px;font-weight:750;text-decoration:none;margin-top:14px}
+.finishDots{display:inline-flex}
+.finishDots i{width:15px;height:15px;border-radius:50%;border:2px solid rgba(255,255,255,.85);margin-left:-6px;display:block}
+.finishDots i:first-child{margin-left:0}
+.fd1{background:#f4f1ea}.fd2{background:#8b96a5}.fd3{background:#c69a68}.fd4{background:#24365e}
+/* stats + tags below hero */
+.heroStats{text-align:center;color:var(--muted);font-size:14px;padding:22px 10px 4px}
+.heroStats b{color:var(--espresso);font-weight:850}
+.heroStats i{font-style:normal;margin:0 10px;color:var(--hair2)}
+.tagRow{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;padding:14px 6px 2px}
+.tagPill{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.55);border:1px solid var(--hair2);border-radius:999px;padding:8px 15px;font-size:13px;font-weight:700;color:var(--espresso2);white-space:nowrap}
+.tagPill svg{color:var(--amber2);flex:none}
+/* mobile stat cards */
+.statCards{display:none;grid-template-columns:1.05fr 1fr;gap:10px;padding:16px 0 2px}
+.statTall{background:linear-gradient(160deg,#4a3421,#2e2118);color:#f7efe0;border-radius:20px;padding:16px;min-height:172px;display:flex;flex-direction:column}
+.statTall .statIcon{width:34px;height:34px;border-radius:10px;border:1px solid rgba(247,239,224,.3);display:inline-flex;align-items:center;justify-content:center;background:rgba(255,255,255,.06)}
+.statTall .bigNum{font-size:52px;font-weight:800;line-height:1;margin-top:auto;letter-spacing:-.02em}
+.statLab{font-size:12px;color:rgba(247,239,224,.78);margin-top:6px;line-height:1.35;display:block}
+.statStack{display:grid;gap:10px}
+.statMini{background:#211710;color:#f7efe0;border-radius:20px;padding:16px;display:flex;flex-direction:column;justify-content:center}
+.statMini .bigNum{font-size:34px;font-weight:800;line-height:1}
+/* WHAT WE DO rail */
+.eyebrowRow{display:flex;align-items:center;gap:9px;font-size:11px;font-weight:850;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+.projRail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;scrollbar-width:none}
+.projRail::-webkit-scrollbar{display:none}
+.projCard{flex:0 0 330px;scroll-snap-align:start}
+.projMedia{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--hair);box-shadow:var(--shadowSm)}
+.projMedia img{width:100%;height:240px;object-fit:cover;display:block}
+.projNum{position:absolute;top:12px;left:12px;width:34px;height:34px;border-radius:50%;background:rgba(24,15,8,.62);color:#fff;font-size:12px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(6px)}
+.projTag{position:absolute;top:12px;left:56px;background:rgba(24,15,8,.55);color:#f7ecd9;font-size:11px;font-weight:700;border-radius:999px;padding:6px 12px;border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(6px)}
+.projMeta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:13px}
+.projMeta h3{margin:0;font-size:17px;color:var(--espresso)}
+.projTry{flex:none;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--hair2);background:rgba(255,255,255,.6);color:var(--espresso);border-radius:999px;padding:7px 13px;font-size:12.5px;font-weight:800;text-decoration:none;transition:border-color .22s ease-out,background .22s ease-out}
+.projTry:hover{border-color:var(--amber);background:var(--amberSoft)}
+.projCard p{color:var(--muted);font-size:14px;margin:8px 0 0;line-height:1.5}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--amber);color:#fffdf7;border:1px solid var(--amber);border-radius:999px;padding:12px 22px;font-weight:800;text-decoration:none;cursor:pointer;box-shadow:0 10px 24px rgba(169,111,40,.28);transition:transform .22s ease-out,background .22s ease-out,box-shadow .22s ease-out;font-size:15px}
 .btn:hover{background:var(--amber2);transform:translateY(-1px);box-shadow:0 14px 28px rgba(169,111,40,.32)}
 .btn.secondary{background:transparent;color:var(--espresso);border:1px solid var(--hair2);box-shadow:none}
@@ -30,12 +87,11 @@ header{position:sticky;top:0;z-index:30;background:rgba(253,250,243,.94);color:v
 .heroGrid{display:grid;grid-template-columns:1.05fr .95fr;gap:38px;align-items:center;padding:54px 20px 60px;position:relative}
 .eyebrow{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--hair2);background:rgba(255,255,255,.55);border-radius:999px;padding:7px 13px;font-size:11px;font-weight:850;letter-spacing:.16em;text-transform:uppercase;color:var(--espresso2)}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 5px rgba(191,131,53,.16)}
-h1{font-size:clamp(40px,6vw,70px);line-height:1.02;margin:20px 0 16px;color:var(--espresso)}
 h1 .cycle{display:inline}
-#cyclePhrase{display:inline-block;transition:opacity .45s ease-out,transform .45s ease-out;color:var(--amber2);font-style:italic}
+#cyclePhrase{display:inline-block;transition:opacity .45s ease-out,transform .45s ease-out;color:#f0a13c;font-style:normal}
 #cyclePhrase.out{opacity:0;transform:translateY(8px)}
 .lede{font-size:19px;color:#5c4d3b;max-width:560px}
-.heroBtns{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 18px}
+.heroBtns{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 0}
 .trust{display:flex;gap:9px;flex-wrap:wrap}
 .pill{background:rgba(255,255,255,.65);border:1px solid var(--hair);border-radius:999px;padding:8px 13px;font-size:13px;font-weight:700;color:var(--espresso2)}
 .heroImg{border-radius:28px;overflow:hidden;box-shadow:0 28px 60px rgba(59,44,32,.22);border:1px solid var(--hair)}
@@ -63,7 +119,8 @@ h2{font-size:clamp(30px,4vw,46px);line-height:1.06;margin:0 0 12px;color:var(--e
 .stageTitle{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 .stageTitle b{font-size:18px;font-family:Georgia,serif;color:var(--espresso)}
 .liveTag{color:#6b4d14;background:var(--amberSoft);border:1px solid var(--hair2);border-radius:999px;padding:6px 12px;font-size:12px;font-weight:900}
-svg{width:100%;height:auto;display:block;margin-top:14px;background:linear-gradient(180deg,#fdfbf6,#f3ecdb);border-radius:18px;border:1px solid var(--hair)}
+#plan{width:100%;height:auto;display:block;margin-top:14px;background:linear-gradient(180deg,#fdfbf6,#f3ecdb);border-radius:18px;border:1px solid var(--hair)}
+.tagPill svg,.iconBtn svg,.statIcon svg{width:15px;height:15px;margin:0;background:none;border:0;display:block;flex:none}
 .cab,.bench{transition:fill .45s ease-out}
 .pop{animation:pop .42s ease-out both}@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .priceBox{background:var(--espresso);color:#f7efe0;border:1px solid #4a3826;border-radius:var(--radius);padding:24px;position:sticky;top:92px;box-shadow:0 18px 38px rgba(46,33,24,.28)}
@@ -122,7 +179,27 @@ html.js .reveal.in{opacity:1;transform:translateY(0)}
 @media(max-width:980px){.designer{grid-template-columns:1fr}.priceBox{position:static}.grid3,.steps{grid-template-columns:1fr 1fr}.heroGrid,.formGrid{grid-template-columns:1fr}.navlinks{display:none}}
 @media(max-width:600px){
  .grid3,.steps{grid-template-columns:1fr}.heroImg img{height:200px}section{padding:42px 0}
- .heroGrid{padding:24px 20px 28px;gap:18px}h1{font-size:34px;margin:14px 0 10px}.lede{font-size:16px}.heroBtns{margin:18px 0 12px}.trust .pill{padding:7px 11px;font-size:12px}header .btn{padding:10px 14px;font-size:13px;white-space:nowrap}.brand{font-size:17px}.brand small{letter-spacing:.18em}
+ .heroOuter{padding:10px 8px 2px}
+ .heroCard{min-height:628px;border-radius:24px}
+ .heroTop{padding:16px}
+ .heroTopBtns{display:flex}
+ .heroCopy{left:20px;right:20px;bottom:22px}
+ .heroCopy h1{font-size:35px;color:#fff}
+ #cyclePhrase{color:#fff}
+ .heroLede{font-size:14.5px}
+ .heroBtns{margin:18px 0 0;flex-wrap:nowrap}
+ .heroBtns .btn{padding:10px 14px;font-size:13px;white-space:nowrap}
+ .heroPill{font-size:11px;padding:6px 11px;margin-top:10px;white-space:nowrap}
+ .pillLong{display:none}.pillShort{display:inline}.heroTop{gap:8px}
+ .ratingRow{display:none}
+ .exploreFinishes{display:none}
+ .exploreFinishesM{display:inline-flex}
+ .heroStats{display:none}
+ .tagRow{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;padding:14px 2px 6px;scrollbar-width:none}
+ .tagRow::-webkit-scrollbar{display:none}
+ .statCards{display:grid}
+ .projCard{flex-basis:78%}
+ .projMedia img{height:210px}
  body{padding-bottom:104px}
  .floatbar{bottom:10px;padding:6px;gap:2px}
  .floatbar a{padding:9px 11px;font-size:12px}
@@ -133,22 +210,58 @@ html.js .reveal.in{opacity:1;transform:translateY(0)}
  *{animation:none!important;transition:none!important}html{scroll-behavior:auto}
  .reveal,html.js .reveal{opacity:1;transform:none}#cyclePhrase{opacity:1;transform:none}
  .accPanel{grid-template-rows:1fr}.acc:not(.open) .accPanel{grid-template-rows:0fr}
+ .heroVideo{display:none!important}
 }
 </style><noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript></head>
 <body>
-<header><div class="wrap nav"><div class="brand">Southern<small>HOME REMODELING</small></div>
-<nav class="navlinks"><a href="#designer">Kitchen Designer</a><a href="#projects">Projects</a><a href="#steps">How It Works</a><a href="#faq">FAQ</a></nav>
-<a class="btn" href="#designer">Design my kitchen →</a></div></header>
-
-<div class="hero"><div class="wrap heroGrid">
-<div><span class="eyebrow"><span class="dot"></span> Serving Texas Homeowners</span>
-<h1>Design your kitchen. See the price <span class="cycle"><span id="cyclePhrase">before you call.</span></span></h1>
-<p class="lede">Southern Home Remodeling has served Arlington and DFW since 2011. Pick a layout, finishes and benchtop below — your kitchen builds live, with an instant rough price range.</p>
-<div class="heroBtns"><a class="btn" href="#designer">Design my kitchen →</a><a class="btn secondary" href="tel:+18173309499">Call (817) 330-9499</a></div>
-<div class="trust"><span class="pill" style="background:#f3e3c2;border-color:#bf8335;color:#7a5114">v2 · Live kitchen designer ↓</span><span class="pill">★ 4.8 on Google · 69 reviews</span><span class="pill">BBB A+</span><span class="pill">12-month warranty</span><span class="pill">Written, itemized quotes</span></div></div>
-<div><div class="heroImg"><img src="https://southernremodel.net/storage/2026/12/belton-drive-kitchen-quartz-counters.webp" alt="Gray flat-front cabinets and white quartz counters in a remodeled U-shaped kitchen by Southern Home Remodeling"></div>
-<p class="caption">Real project: Belton Drive kitchen, Arlington — gray flat-front cabinets, white quartz, ceiling-height storage.</p></div>
+<div class="heroOuter"><div class="wrap heroWrap">
+<section class="heroCard" aria-label="Southern Home Remodeling — design your kitchen">
+<img class="heroPoster" src="https://southernremodel.net/storage/2026/12/belton-drive-kitchen-quartz-counters.webp" alt="" aria-hidden="true">
+<video class="heroVideo" autoplay muted loop playsinline preload="auto" poster="https://southernremodel.net/storage/2026/12/belton-drive-kitchen-quartz-counters.webp" src="hero-video.mp4" aria-hidden="true" tabindex="-1"></video>
+<div class="heroShade"></div>
+<div class="heroTop">
+<div>
+<div class="heroBrandRow"><span class="logoMark" aria-hidden="true">S</span><span class="wordmark">SOUTHERN<small>HOME REMODELING</small></span></div>
+<span class="heroPill"><span class="dot"></span><span class="pillLong">Kitchens &amp; baths in Arlington &amp; DFW</span><span class="pillShort">Remodels in Arlington &amp; DFW</span></span>
+</div>
+<div class="heroTopBtns">
+<a class="iconBtn" href="#projects" aria-label="View Southern Home projects"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.6" fill="currentColor" stroke="none"/><path d="M3 17l5-4 4 3 3-2 6 4"/></svg></a>
+<a class="iconBtn" href="#designer" aria-label="Open the kitchen designer"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></a>
+</div>
+</div>
+<div class="heroCopy">
+<h1>Design your kitchen.<br><span id="cyclePhrase">See the price first.</span></h1>
+<p class="heroLede">Custom kitchens and bathrooms designed and built in Arlington. We handle the layout, cabinetry and finishes — see your plan and rough price before anyone visits.</p>
+<div class="heroBtns"><a class="btn" href="#designer">Design my kitchen →</a><a class="btn glass" href="#projects">Our styles</a></div>
+<a class="exploreFinishesM" href="#designer"><span class="finishDots"><i class="fd1"></i><i class="fd2"></i><i class="fd3"></i></span>Explore finishes →</a>
+<div class="ratingRow"><span class="stars" aria-hidden="true">★★★★★</span><span>4.8 on Google · 69 reviews</span></div>
+</div>
+<a class="exploreFinishes" href="#designer"><span class="finishDots"><i class="fd1"></i></span>Explore finishes →</a>
+</section>
+<div class="heroStats reveal"><span><b>64</b> Kitchen combinations to try in 3D</span><i>·</i><span><b>4</b> Kitchen layouts</span><i>·</i><span><b>16</b> Finish pairings</span></div>
+<div class="tagRow reveal">
+<span class="tagPill"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 12h16M12 4v16"/></svg>Custom cabinetry</span>
+<span class="tagPill"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 2.5 21 7v10l-9 4.5L3 17V7l9-4.5Z"/><path d="M3 7l9 4.5L21 7M12 11.5V21"/></svg>Free 3D walk-through</span>
+<span class="tagPill"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>Custom spaces</span>
+<span class="tagPill"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12V4h8l9 9-8 8-9-9Z"/><circle cx="8" cy="9" r="1.4" fill="currentColor" stroke="none"/></svg>Built to order</span>
+</div>
+<div class="statCards reveal" aria-label="Kitchen designer options at a glance">
+<div class="statTall"><span class="statIcon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 2.5 21 7v10l-9 4.5L3 17V7l9-4.5Z"/><path d="M3 7l9 4.5L21 7M12 11.5V21"/></svg></span><span class="bigNum">64</span><span class="statLab">Kitchen combinations to try in 3D</span></div>
+<div class="statStack">
+<div class="statMini"><span class="bigNum">4</span><span class="statLab">Kitchen layouts</span></div>
+<div class="statMini"><span class="bigNum">16</span><span class="statLab">Finish pairings</span></div>
 </div></div>
+</div></div>
+<section id="projects"><div class="wrap">
+<p class="eyebrowRow reveal"><span class="dot"></span> WHAT WE DO</p>
+<h2 class="reveal">Every part of your kitchen.</h2>
+<p class="sub reveal">From keeping the sink under the window to ceiling-height cabinets and a new island — every part is planned in the designer below before work starts.</p>
+<div class="projRail reveal">
+<article class="projCard"><div class="projMedia"><img src="https://southernremodel.net/storage/2026/12/belton-drive-kitchen-after.webp" alt="Finished U-shaped Belton Drive kitchen with gray cabinets and black range"><span class="projNum">01</span><span class="projTag">Design | Installation</span></div><div class="projMeta"><h3>Belton Drive kitchen</h3><a class="projTry" href="#designer">Try in 3D →</a></div><p>1980 kitchen updated with ceiling-height cabinets and white quartz. The U-shaped layout and sink stayed under the window.</p></article>
+<article class="projCard"><div class="projMedia"><img src="https://southernremodel.net/storage/2023/06/20220717_182027-scaled-1-768x1024.jpg" alt="Open kitchen and living remodel with white cabinets and a new island"><span class="projNum">02</span><span class="projTag">Design | Installation</span></div><div class="projMeta"><h3>Open kitchen &amp; living</h3><a class="projTry" href="#designer">Try in 3D →</a></div><p>White cabinets, stainless appliances and a new island tied into dining and living with wood-look flooring.</p></article>
+<article class="projCard"><div class="projMedia"><img src="https://southernremodel.net/storage/2023/06/20221213_170621-scaled-1-768x1024.jpg" alt="Navy tile master bathroom with freestanding tub by Southern Home Remodeling"><span class="projNum">03</span><span class="projTag">Bathroom | Remodel</span></div><div class="projMeta"><h3>Navy tile master bath</h3><a class="projTry" href="#designer">Try in 3D →</a></div><p>Freestanding tub, frameless glass shower and double vanity with lit mirrors.</p></article>
+<article class="projCard"><div class="projMedia"><img src="https://southernremodel.net/storage/2026/12/belton-drive-kitchen-quartz-counters.webp" alt="Gray flat-front cabinets and white quartz counters in a remodeled U-shaped kitchen by Southern Home Remodeling"><span class="projNum">04</span><span class="projTag">Kitchen | Quartz</span></div><div class="projMeta"><h3>Belton quartz counters</h3><a class="projTry" href="#designer">Try in 3D →</a></div><p>Gray flat-front cabinets, white quartz and ceiling-height storage in the same Belton Drive remodel.</p></article>
+</div></div></section>
 
 <section id="designer"><div class="wrap">
 <h2 class="reveal">Your kitchen, building live</h2>
@@ -185,14 +298,6 @@ html.js .reveal.in{opacity:1;transform:translateY(0)}
 <div class="row total"><span>Guide total</span><span id="bdTotal">$0</span></div></div>
 <button class="btn" id="saveBtn" style="width:100%;margin-top:20px">Save My Plan</button>
 <p id="saveMsg" style="font-size:13px;color:#e8c07a;min-height:20px;margin:10px 0 0"></p></div>
-</div></div></section>
-
-<section id="projects"><div class="wrap">
-<h2 class="reveal">Real Southern Home projects</h2><p class="sub reveal">Every photo below is from a Southern Home Remodeling job in Arlington and DFW — the same jobs behind the reviews above.</p>
-<div class="grid3">
-<article class="card proj reveal"><img src="https://southernremodel.net/storage/2026/12/belton-drive-kitchen-after.webp" alt="Finished U-shaped Belton Drive kitchen with gray cabinets and black range"><div class="projBody"><h3>Belton Drive Kitchen — U-Shaped</h3><p>1980 kitchen updated with ceiling-height European-style cabinets and white quartz. Sink stayed under the window.</p></div></article>
-<article class="card proj reveal"><img src="https://southernremodel.net/storage/2023/06/20220717_182027-scaled-1-768x1024.jpg" alt="Open kitchen and living remodel with white cabinets and a new island"><div class="projBody"><h3>Open Kitchen &amp; Living</h3><p>White cabinets, stainless appliances and a new island tied into dining and living with wood-look flooring.</p></div></article>
-<article class="card proj reveal"><img src="https://southernremodel.net/storage/2023/06/20221213_170621-scaled-1-768x1024.jpg" alt="Navy tile master bathroom with freestanding tub by Southern Home Remodeling"><div class="projBody"><h3>Navy Tile Master Bath</h3><p>Freestanding tub, frameless glass shower and double vanity with lit mirrors.</p></div></article>
 </div></div></section>
 
 <section id="steps"><div class="wrap"><h2 class="reveal">After you enquire</h2><p class="sub reveal">Simple, written, and no pressure — the same steps Southern Home already promises Arlington homeowners.</p>
@@ -289,10 +394,12 @@ document.querySelectorAll('.accBtn').forEach(function(btn){
    const acc=btn.parentElement;const open=acc.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');
  });
 });
+/* hero video: static poster under reduced motion (CSS also hides the video) */
+(function(){var hv=document.querySelector('.heroVideo');if(hv&&reduced.matches){hv.removeAttribute('autoplay');hv.pause()}})();
 /* hero cycle/crossfade, gentle ease-out; static when reduced motion */
 (function(){
  if(reduced.matches)return;
- const phrases=['before you call.','as it builds live.','with a clear guide.','before anyone visits.'];
+ const phrases=['See the price first.','Watch it build live.','With a clear guide price.','Before anyone visits.'];
  const el=document.getElementById('cyclePhrase');if(!el)return;let i=0;
  setInterval(function(){
    el.classList.add('out');
