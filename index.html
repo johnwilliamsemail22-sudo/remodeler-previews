@@ -3,53 +3,144 @@
 <title>Southern Home Remodeling — Kitchen Designer Preview | Arlington, TX</title>
 <meta name="description" content="Design your kitchen live, see a rough price range instantly, and browse real Southern Home Remodeling projects in Arlington and DFW.">
 <style>
-:root{--navy:#101623;--navy2:#17233a;--orange:#f5821f;--orange2:#ff9a3d;--ink:#17202e;--muted:#667085;--bg:#f7f5f1;--card:#fff;--line:#e7e1d6;--cab:#8b96a5;--bench:#f3efe7;--radius:20px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+:root{
+ --cream:#f6efe3; --alabaster:#fdfaf3; --sand:#efe6d4; --espresso:#2e2118; --espresso2:#3b2c20;
+ --ink:#33261b; --muted:#7d6c59; --hair:#e3d6bd; --hair2:#d9c8a8;
+ --amber:#bf8335; --amber2:#a96f28; --amberSoft:#f3e3c2;
+ --cab:#8b96a5; --bench:#f3efe7; --radius:22px;
+ --shadow:0 14px 34px rgba(59,44,32,.08); --shadowSm:0 6px 18px rgba(59,44,32,.07);
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.58;padding-bottom:96px}
 a{color:inherit}.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;z-index:20;background:rgba(16,22,35,.96);color:#fff;backdrop-filter:blur(8px)}
-.nav{display:flex;align-items:center;gap:18px;justify-content:space-between;padding:14px 0}.brand{font-weight:900;letter-spacing:.02em;line-height:1.05}.brand small{display:block;font-size:11px;letter-spacing:.18em;color:var(--orange2);font-weight:800}
-.navlinks{display:flex;gap:18px;font-size:14px;font-weight:650}.navlinks a{text-decoration:none;opacity:.92}.navlinks a:hover{opacity:1;color:var(--orange2)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--orange);color:#fff;border:0;border-radius:14px;padding:13px 20px;font-weight:850;text-decoration:none;cursor:pointer;box-shadow:0 10px 24px rgba(245,130,31,.28);transition:transform .18s,background .18s}.btn:hover{background:#e8740d;transform:translateY(-1px)}.btn.secondary{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55);box-shadow:none}.btn.dark{background:var(--navy)}
-.hero{background:radial-gradient(900px 500px at 85% 10%,rgba(245,130,31,.35),transparent 60%),linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;overflow:hidden}
-.heroGrid{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;padding:56px 0 64px}
-.eyebrow{display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:7px 12px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}.dot{width:8px;height:8px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 5px rgba(245,130,31,.18)}
-h1{font-size:clamp(38px,6vw,68px);line-height:.98;margin:18px 0 16px;letter-spacing:-.03em}h1 em{font-style:normal;color:var(--orange2)}
-.lede{font-size:19px;color:#d7dee9;max-width:560px}.heroBtns{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 18px}
-.trust{display:flex;gap:10px;flex-wrap:wrap}.pill{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:8px 12px;font-size:13px;font-weight:700}
-.heroImg{border-radius:28px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.45);transform:rotate(1deg)}.heroImg img{width:100%;height:440px;object-fit:cover;display:block}.caption{font-size:12px;color:#aeb9c8;margin-top:10px}
-section{padding:64px 0}h2{font-size:clamp(28px,4vw,44px);line-height:1.05;margin:0 0 12px;letter-spacing:-.02em}.sub{color:var(--muted);max-width:720px;margin:0 0 28px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 12px 35px rgba(23,32,46,.07)}
+h1,h2{font-family:Georgia,"Times New Roman",Times,serif;font-weight:600;letter-spacing:-.022em}
+header{position:sticky;top:0;z-index:30;background:rgba(253,250,243,.94);color:var(--espresso);backdrop-filter:blur(10px);border-bottom:1px solid var(--hair)}
+.nav{display:flex;align-items:center;gap:18px;justify-content:space-between;padding:13px 0}
+.brand{font-family:Georgia,serif;font-weight:700;font-size:19px;letter-spacing:.01em;line-height:1.05}
+.brand small{display:block;font-family:system-ui,sans-serif;font-size:10px;letter-spacing:.22em;color:var(--amber2);font-weight:800;margin-top:2px}
+.navlinks{display:flex;gap:20px;font-size:14px;font-weight:650}.navlinks a{text-decoration:none;color:var(--espresso2)}.navlinks a:hover{color:var(--amber2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--amber);color:#fffdf7;border:1px solid var(--amber);border-radius:999px;padding:12px 22px;font-weight:800;text-decoration:none;cursor:pointer;box-shadow:0 10px 24px rgba(169,111,40,.28);transition:transform .22s ease-out,background .22s ease-out,box-shadow .22s ease-out;font-size:15px}
+.btn:hover{background:var(--amber2);transform:translateY(-1px);box-shadow:0 14px 28px rgba(169,111,40,.32)}
+.btn.secondary{background:transparent;color:var(--espresso);border:1px solid var(--hair2);box-shadow:none}
+.btn.secondary:hover{border-color:var(--amber);color:var(--amber2);background:rgba(255,255,255,.5)}
+.btn.dark{background:var(--espresso);border-color:var(--espresso);color:#fdf6e9}
+.hero{background:linear-gradient(180deg,var(--alabaster),var(--cream));border-bottom:1px solid var(--hair);overflow:hidden;position:relative}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(720px 420px at 88% 8%,rgba(191,131,53,.16),transparent 62%);pointer-events:none}
+.heroGrid{display:grid;grid-template-columns:1.05fr .95fr;gap:38px;align-items:center;padding:54px 0 60px;position:relative}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--hair2);background:rgba(255,255,255,.55);border-radius:999px;padding:7px 13px;font-size:11px;font-weight:850;letter-spacing:.16em;text-transform:uppercase;color:var(--espresso2)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 5px rgba(191,131,53,.16)}
+h1{font-size:clamp(40px,6vw,70px);line-height:1.02;margin:20px 0 16px;color:var(--espresso)}
+h1 .cycle{display:inline}
+#cyclePhrase{display:inline-block;transition:opacity .45s ease-out,transform .45s ease-out;color:var(--amber2);font-style:italic}
+#cyclePhrase.out{opacity:0;transform:translateY(8px)}
+.lede{font-size:19px;color:#5c4d3b;max-width:560px}
+.heroBtns{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0 18px}
+.trust{display:flex;gap:9px;flex-wrap:wrap}
+.pill{background:rgba(255,255,255,.65);border:1px solid var(--hair);border-radius:999px;padding:8px 13px;font-size:13px;font-weight:700;color:var(--espresso2)}
+.heroImg{border-radius:28px;overflow:hidden;box-shadow:0 28px 60px rgba(59,44,32,.22);border:1px solid var(--hair)}
+.heroImg img{width:100%;height:440px;object-fit:cover;display:block}
+.caption{font-size:12px;color:var(--muted);margin-top:10px}
+section{padding:62px 0}
+h2{font-size:clamp(30px,4vw,46px);line-height:1.06;margin:0 0 12px;color:var(--espresso)}
+.sub{color:var(--muted);max-width:720px;margin:0 0 28px;font-size:16px}
+.card{background:var(--alabaster);border:1px solid var(--hair);border-radius:var(--radius);box-shadow:var(--shadow)}
 .designer{display:grid;grid-template-columns:320px 1fr 300px;gap:18px;align-items:start}
-.panel{padding:20px}.panel h3{margin:0 0 6px;font-size:16px}.panel p{color:var(--muted);font-size:14px;margin:0 0 16px}
-.groupLabel{font-size:11px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:20px 0 10px}
-.chips{display:grid;grid-template-columns:1fr 1fr;gap:8px}.chip{border:1.5px solid var(--line);background:#fff;border-radius:13px;padding:11px 10px;font-weight:800;cursor:pointer;text-align:left;font-size:14px;transition:.15s}.chip:hover{border-color:#f2b181}.chip.active{border-color:var(--orange);background:#fff4ea;box-shadow:0 0 0 3px rgba(245,130,31,.15)}
-.swatches{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.sw{border:1.5px solid var(--line);background:#fff;border-radius:13px;padding:8px;cursor:pointer;font-size:11px;font-weight:800;text-align:center}.sw i{display:block;width:100%;height:34px;border-radius:8px;margin-bottom:6px;border:1px solid rgba(0,0,0,.08)}.sw.active{border-color:var(--orange);background:#fff4ea}
-canvasWrap{padding:22px}.stageTitle{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.stageTitle b{font-size:18px}.liveTag{color:#0a7a42;background:#e7f7ee;border-radius:999px;padding:5px 10px;font-size:12px;font-weight:900}
-svg{width:100%;height:auto;display:block;margin-top:14px;background:linear-gradient(180deg,#fbfaf7,#f1ece2);border-radius:16px;border:1px solid var(--line)}
-.cab{transition:fill .45s}.bench{transition:fill .45s}.pop{animation:pop .5s cubic-bezier(.2,.9,.3,1.2) both}@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:none}}
-.priceBox{background:var(--navy);color:#fff;border-radius:var(--radius);padding:24px;position:sticky;top:92px}.priceBox .label{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#9fb0c7;font-weight:900}.priceNum{font-size:34px;font-weight:950;line-height:1.05;margin:10px 0 4px}.priceNote{color:#b9c6d9;font-size:13px}.breakdown{border-top:1px solid rgba(255,255,255,.15);margin-top:18px;padding-top:16px;display:grid;gap:9px;font-size:14px}.row{display:flex;justify-content:space-between;gap:12px}.total{font-weight:900;color:var(--orange2)}
-input[type=range]{width:100%;accent-color:var(--orange)}select,input[type=text],input[type=email],textarea{width:100%;padding:13px 14px;border:1.5px solid var(--line);border-radius:13px;font:inherit;background:#fff}label{font-weight:800;font-size:14px;display:block;margin:14px 0 6px}
-.toggle{display:flex;justify-content:space-between;align-items:center;gap:14px;background:#fbfaf7;border:1px solid var(--line);border-radius:14px;padding:13px 14px;margin-top:12px;font-weight:750}.toggle small{display:block;color:var(--muted);font-weight:600}.toggle input{width:22px;height:22px;accent-color:var(--orange)}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.proj{overflow:hidden}.proj img{width:100%;height:250px;object-fit:cover;display:block;transition:transform .5s}.proj:hover img{transform:scale(1.04)}.projBody{padding:18px}.projBody h3{margin:0 0 6px}.projBody p{color:var(--muted);font-size:14px;margin:0}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.step{padding:24px}.num{width:42px;height:42px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-weight:950;margin-bottom:14px}.step h3{margin:0 0 8px}.step p{color:var(--muted);margin:0;font-size:14px}
-details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin-bottom:10px}summary{font-weight:850;cursor:pointer}details p{color:var(--muted)}
-.formGrid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:start}.note{background:#fff4ea;border:1px solid #ffd8b8;border-radius:16px;padding:16px;font-size:14px}
-footer{background:var(--navy);color:#cbd5e4;padding:44px 0}footer b{color:#fff}.footGrid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.reveal.in{opacity:1;transform:none}
+.panel{padding:22px}.panel h3{margin:0 0 6px;font-size:16px;color:var(--espresso);font-family:Georgia,serif;font-size:19px}
+.panel p{color:var(--muted);font-size:14px;margin:0 0 16px}
+.groupLabel{font-size:11px;font-weight:900;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin:20px 0 10px}
+/* tactile sample cards */
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.chip{border:1.5px solid var(--hair);background:linear-gradient(180deg,#fffdf8,#f8f1e0);border-radius:16px;padding:13px 11px;font-weight:800;cursor:pointer;text-align:left;font-size:14px;color:var(--espresso2);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),var(--shadowSm);transition:border-color .22s ease-out,box-shadow .22s ease-out,background .22s ease-out,transform .22s ease-out}
+.chip:hover{border-color:var(--hair2);transform:translateY(-1px)}
+.chip.active{border-color:var(--amber);background:linear-gradient(180deg,#fffaf0,#fbf0d8);box-shadow:0 0 0 2px var(--alabaster),0 0 0 4.5px var(--amber),var(--shadowSm)}
+.swatches{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+.sw{border:1.5px solid var(--hair);background:linear-gradient(180deg,#fffdf8,#f8f1e0);border-radius:16px;padding:9px 7px;cursor:pointer;font-size:11px;font-weight:800;text-align:center;color:var(--espresso2);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),var(--shadowSm);transition:border-color .22s ease-out,box-shadow .22s ease-out,background .22s ease-out,transform .22s ease-out}
+.sw i{display:block;width:100%;height:36px;border-radius:10px;margin-bottom:7px;border:1px solid rgba(59,44,32,.14);box-shadow:inset 0 1px 3px rgba(255,255,255,.55)}
+.sw:hover{border-color:var(--hair2);transform:translateY(-1px)}
+.sw.active{border-color:var(--amber);background:linear-gradient(180deg,#fffaf0,#fbf0d8);box-shadow:0 0 0 2px var(--alabaster),0 0 0 4.5px var(--amber),var(--shadowSm)}
+.canvasWrap{padding:24px}
+.stageTitle{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.stageTitle b{font-size:18px;font-family:Georgia,serif;color:var(--espresso)}
+.liveTag{color:#6b4d14;background:var(--amberSoft);border:1px solid var(--hair2);border-radius:999px;padding:6px 12px;font-size:12px;font-weight:900}
+svg{width:100%;height:auto;display:block;margin-top:14px;background:linear-gradient(180deg,#fdfbf6,#f3ecdb);border-radius:18px;border:1px solid var(--hair)}
+.cab,.bench{transition:fill .45s ease-out}
+.pop{animation:pop .42s ease-out both}@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.priceBox{background:var(--espresso);color:#f7efe0;border:1px solid #4a3826;border-radius:var(--radius);padding:24px;position:sticky;top:92px;box-shadow:0 18px 38px rgba(46,33,24,.28)}
+.priceBox .label{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#cbb391;font-weight:900}
+.priceNum{font-size:33px;font-weight:800;line-height:1.08;margin:10px 0 4px;font-family:Georgia,serif;color:#fdf6e9}
+.priceNote{color:#cdbca3;font-size:13px}
+.breakdown{border-top:1px solid rgba(247,239,224,.16);margin-top:18px;padding-top:16px;display:grid;gap:9px;font-size:14px}
+.row{display:flex;justify-content:space-between;gap:12px}
+.row b{font-variant-numeric:tabular-nums}
+.total{font-weight:900;color:#e8c07a}
+input[type=range]{width:100%;accent-color:var(--amber)}
+select,input[type=text],input[type=email],textarea{width:100%;padding:13px 15px;border:1.5px solid var(--hair);border-radius:999px;font:inherit;background:#fffdf8;color:var(--ink);transition:border-color .2s ease-out,box-shadow .2s ease-out}
+textarea{border-radius:18px}
+select:focus,input:focus,textarea:focus{outline:none;border-color:var(--amber);box-shadow:0 0 0 3px rgba(191,131,53,.18)}
+label{font-weight:800;font-size:14px;display:block;margin:16px 0 7px;color:var(--espresso2)}
+.toggle{display:flex;justify-content:space-between;align-items:center;gap:14px;background:linear-gradient(180deg,#fffdf8,#f8f1e0);border:1.5px solid var(--hair);border-radius:16px;padding:14px 15px;margin-top:12px;font-weight:750;color:var(--espresso2);box-shadow:var(--shadowSm)}
+.toggle small{display:block;color:var(--muted);font-weight:600}
+.toggle input{width:22px;height:22px;accent-color:var(--amber)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.proj{overflow:hidden}
+.proj img{width:100%;height:250px;object-fit:cover;display:block;transition:transform .55s ease-out}
+.proj:hover img{transform:scale(1.035)}
+.projBody{padding:19px}.projBody h3{margin:0 0 6px;font-family:Georgia,serif;color:var(--espresso);font-size:19px}
+.projBody p{color:var(--muted);font-size:14px;margin:0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.step{padding:24px}
+.num{width:42px;height:42px;border-radius:50%;background:var(--amber);color:#fffdf7;display:grid;place-items:center;font-weight:900;margin-bottom:14px;font-family:Georgia,serif}
+.step h3{margin:0 0 8px;font-family:Georgia,serif;color:var(--espresso)} .step p{color:var(--muted);margin:0;font-size:14px}
+/* accordions */
+.acc{background:var(--alabaster);border:1px solid var(--hair);border-radius:18px;margin-bottom:10px;overflow:hidden;box-shadow:var(--shadowSm)}
+.accBtn{width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;background:none;border:0;padding:18px 20px;font:inherit;font-weight:850;cursor:pointer;text-align:left;color:var(--espresso);font-size:16px}
+.accBtn .chev{flex:0 0 auto;width:30px;height:30px;border-radius:50%;border:1px solid var(--hair2);display:grid;place-items:center;color:var(--amber2);font-size:16px;line-height:1;transition:transform .32s ease-out,background .32s ease-out;background:#fffdf8}
+.acc.open .chev{transform:rotate(45deg);background:var(--amberSoft)}
+.accPanel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .34s ease-out}
+.acc.open .accPanel{grid-template-rows:1fr}
+.accPanelInner{overflow:hidden}
+.accPanel p{color:var(--muted);margin:0;padding:0 20px 19px}
+.formGrid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:start}
+.note{background:#fbf0d8;border:1px solid var(--hair2);border-radius:18px;padding:16px;font-size:14px;color:#5c4a2e}
+footer{background:var(--espresso);color:#cdbca3;padding:44px 0 70px}
+footer b{color:#fdf6e9} footer a{color:#e8c07a}
+.footGrid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+#projects{background:var(--alabaster);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+#estimate{background:var(--alabaster);border-top:1px solid var(--hair)}
+/* floating pill bar */
+.floatbar{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:40;display:flex;align-items:center;gap:4px;background:rgba(46,33,24,.97);border:1px solid rgba(247,239,224,.18);border-radius:999px;padding:7px;box-shadow:0 18px 40px rgba(46,33,24,.38);max-width:calc(100vw - 24px)}
+.floatbar a{text-decoration:none;color:#e9dcc2;font-size:13px;font-weight:800;padding:10px 15px;border-radius:999px;white-space:nowrap;transition:background .22s ease-out,color .22s ease-out}
+.floatbar a:hover{background:rgba(247,239,224,.12);color:#fff}
+.floatbar a.cta{background:var(--amber);color:#fffdf7}
+.floatbar a.cta:hover{background:var(--amber2)}
+/* scroll reveal: fade + 16px slide, transform/opacity only */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease-out,transform .55s ease-out;will-change:transform,opacity}
+.reveal.in{opacity:1;transform:translateY(0)}
 @media(max-width:980px){.designer{grid-template-columns:1fr}.priceBox{position:static}.grid3,.steps{grid-template-columns:1fr 1fr}.heroGrid,.formGrid{grid-template-columns:1fr}.navlinks{display:none}}
-@media(max-width:600px){.grid3,.steps{grid-template-columns:1fr}.heroImg img{height:280px}section{padding:44px 0}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+@media(max-width:600px){
+ .grid3,.steps{grid-template-columns:1fr}.heroImg img{height:270px}section{padding:42px 0}
+ body{padding-bottom:104px}
+ .floatbar{bottom:10px;padding:6px;gap:2px}
+ .floatbar a{padding:9px 11px;font-size:12px}
+ .floatbar a.hideS{display:none}
+ .swatches{grid-template-columns:repeat(4,1fr)}
+}
+@media(prefers-reduced-motion:reduce){
+ *{animation:none!important;transition:none!important}html{scroll-behavior:auto}
+ .reveal{opacity:1;transform:none}#cyclePhrase{opacity:1;transform:none}
+ .accPanel{grid-template-rows:1fr}.acc:not(.open) .accPanel{grid-template-rows:0fr}
+}
 </style></head>
 <body>
-<header><div class="wrap nav"><div class="brand">SOUTHERN<small>HOME REMODELING</small></div>
+<header><div class="wrap nav"><div class="brand">Southern<small>HOME REMODELING</small></div>
 <nav class="navlinks"><a href="#designer">Kitchen Designer</a><a href="#projects">Projects</a><a href="#steps">How It Works</a><a href="#faq">FAQ</a></nav>
-<a class="btn" href="#estimate">Get a Free Estimate</a></div></header>
+<a class="btn" href="#designer">Design my kitchen →</a></div></header>
 
 <div class="hero"><div class="wrap heroGrid">
 <div><span class="eyebrow"><span class="dot"></span> Serving Texas Homeowners</span>
-<h1>Design your kitchen. <em>See the price</em> before you call.</h1>
+<h1>Design your kitchen. See the price <span class="cycle"><span id="cyclePhrase">before you call.</span></span></h1>
 <p class="lede">Southern Home Remodeling has served Arlington and DFW since 2011. Pick a layout, finishes and benchtop below — your kitchen builds live, with an instant rough price range.</p>
-<div class="heroBtns"><a class="btn" href="#designer">Start Designing →</a><a class="btn secondary" href="tel:+18173309499">Call (817) 330-9499</a></div>
+<div class="heroBtns"><a class="btn" href="#designer">Design my kitchen →</a><a class="btn secondary" href="tel:+18173309499">Call (817) 330-9499</a></div>
 <div class="trust"><span class="pill">★ 4.8 on Google · 69 reviews</span><span class="pill">BBB A+</span><span class="pill">12-month warranty</span><span class="pill">Written, itemized quotes</span></div></div>
 <div><div class="heroImg"><img src="https://southernremodel.net/storage/2026/12/belton-drive-kitchen-quartz-counters.webp" alt="Gray flat-front cabinets and white quartz counters in a remodeled U-shaped kitchen by Southern Home Remodeling"></div>
 <p class="caption">Real project: Belton Drive kitchen, Arlington — gray flat-front cabinets, white quartz, ceiling-height storage.</p></div>
@@ -72,9 +163,9 @@ footer{background:var(--navy);color:#cbd5e4;padding:44px 0}footer b{color:#fff}.
 <button class="sw" data-bench="marble"><i style="background:#e9e6df"></i>Calacatta Look</button>
 <button class="sw" data-bench="butcher"><i style="background:#b07a45"></i>Butcher Block</button>
 <button class="sw" data-bench="black"><i style="background:#22252b"></i>Black Granite</button></div>
-<label for="len">Cabinet run length <span id="lenOut" style="color:var(--orange)">12 ft</span></label>
+<label for="len">Cabinet run length <span id="lenOut" style="color:var(--amber2)">12 ft</span></label>
 <input id="len" type="range" min="8" max="20" step="1" value="12">
-<label for="pendants">Pendant lights over island <span id="pendOut" style="color:var(--orange)">2</span></label>
+<label for="pendants">Pendant lights over island <span id="pendOut" style="color:var(--amber2)">2</span></label>
 <input id="pendants" type="range" min="0" max="4" step="1" value="2">
 <div class="toggle"><div>Full pantry cabinet<small>Extra storage, floor to ceiling</small></div><input id="pantry" type="checkbox"></div>
 </div>
@@ -83,16 +174,16 @@ footer{background:var(--navy);color:#cbd5e4;padding:44px 0}footer b{color:#fff}.
 <svg id="plan" viewBox="0 0 640 420" role="img" aria-label="Top-down kitchen plan that updates with your choices"></svg>
 <p style="color:var(--muted);font-size:13px;margin:14px 0 0">Top-down concept plan. Sink, range and fridge positions are confirmed together on your in-home visit — layouts can be adjusted to your room.</p></div>
 
-<div class="priceBox reveal"><div class="label">Rough price range</div><div class="priceNum" id="priceRange">$—</div><div class="priceNote">Instant guide only. Your final price is a written, itemized quote after we see the space — no obligation.</div>
+<div class="priceBox reveal" id="priceguide"><div class="label">Rough price range</div><div class="priceNum" id="priceRange">$—</div><div class="priceNote">Instant guide only. Your final price is a written, itemized quote after we see the space — no obligation.</div>
 <div class="breakdown"><div class="row"><span>Cabinets (<span id="bdFinish">Gray Flat-Front</span>)</span><b id="bdCab">$0</b></div>
 <div class="row"><span>Benchtop (<span id="bdBench">White Quartz</span>)</span><b id="bdTop">$0</b></div>
 <div class="row"><span>Pantry</span><b id="bdPantry">$0</b></div><div class="row"><span>Pendant lights</span><b id="bdPend">$0</b></div>
 <div class="row total"><span>Guide total</span><span id="bdTotal">$0</span></div></div>
 <button class="btn" id="saveBtn" style="width:100%;margin-top:20px">Save My Plan</button>
-<p id="saveMsg" style="font-size:13px;color:#ffd9ae;min-height:20px;margin:10px 0 0"></p></div>
+<p id="saveMsg" style="font-size:13px;color:#e8c07a;min-height:20px;margin:10px 0 0"></p></div>
 </div></div></section>
 
-<section id="projects" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+<section id="projects"><div class="wrap">
 <h2 class="reveal">Real Southern Home projects</h2><p class="sub reveal">Every photo below is from a Southern Home Remodeling job in Arlington and DFW — the same jobs behind the reviews above.</p>
 <div class="grid3">
 <article class="card proj reveal"><img src="https://southernremodel.net/storage/2026/12/belton-drive-kitchen-after.webp" alt="Finished U-shaped Belton Drive kitchen with gray cabinets and black range"><div class="projBody"><h3>Belton Drive Kitchen — U-Shaped</h3><p>1980 kitchen updated with ceiling-height European-style cabinets and white quartz. Sink stayed under the window.</p></div></article>
@@ -108,7 +199,7 @@ footer{background:var(--navy);color:#cbd5e4;padding:44px 0}footer b{color:#fff}.
 <div class="card step reveal"><div class="num">4</div><h3>Build &amp; walkthrough</h3><p>One point of contact, clean jobsite habits, and a final walkthrough backed by a 12-month warranty.</p></div>
 </div></div></section>
 
-<section id="estimate" style="background:#fff;border-top:1px solid var(--line)"><div class="wrap formGrid">
+<section id="estimate"><div class="wrap formGrid">
 <div class="reveal"><h2>Start with just three fields</h2><p class="sub">Name, email and a short message is enough to start. Address and phone can follow once we reply — shorter forms get more real enquiries.</p>
 <div class="note"><b>Preview note:</b> this is a design concept page. The button below shows how a saved plan reads — it does not send anything. To reach Southern Home today, call (817) 330-9499 or email info@southernremodel.net.</div></div>
 <form class="card panel reveal" id="miniForm">
@@ -121,15 +212,19 @@ footer{background:var(--navy);color:#cbd5e4;padding:44px 0}footer b{color:#fff}.
 
 <section id="faq"><div class="wrap" style="max-width:840px">
 <h2 class="reveal">Questions homeowners ask</h2>
-<details class="reveal"><summary>How much does a kitchen remodel cost?</summary><p>It depends on cabinet length, benchtop, layout changes and finishes. Use the live guide above for a rough range, then we provide a free, written, itemized quote after seeing your space.</p></details>
-<details class="reveal"><summary>Can I keep my current layout?</summary><p>Often, yes. On the Belton Drive project we kept the U-shaped layout and sink position, and gained storage by taking cabinets to the ceiling.</p></details>
-<details class="reveal"><summary>Do you only work in Arlington?</summary><p>We serve Arlington and nearby Tarrant County / DFW communities including Fort Worth, Mansfield, Burleson, Keller and others.</p></details>
-<details class="reveal"><summary>What warranty do we get?</summary><p>Every project includes a 12-month standard workmanship warranty, with work built to the agreed scope.</p></details>
+<div class="acc reveal"><button class="accBtn" aria-expanded="false">How much does a kitchen remodel cost?<span class="chev" aria-hidden="true">+</span></button><div class="accPanel"><div class="accPanelInner"><p>It depends on cabinet length, benchtop, layout changes and finishes. Use the live guide above for a rough range, then we provide a free, written, itemized quote after seeing your space.</p></div></div></div>
+<div class="acc reveal"><button class="accBtn" aria-expanded="false">Can I keep my current layout?<span class="chev" aria-hidden="true">+</span></button><div class="accPanel"><div class="accPanelInner"><p>Often, yes. On the Belton Drive project we kept the U-shaped layout and sink position, and gained storage by taking cabinets to the ceiling.</p></div></div></div>
+<div class="acc reveal"><button class="accBtn" aria-expanded="false">Do you only work in Arlington?<span class="chev" aria-hidden="true">+</span></button><div class="accPanel"><div class="accPanelInner"><p>We serve Arlington and nearby Tarrant County / DFW communities including Fort Worth, Mansfield, Burleson, Keller and others.</p></div></div></div>
+<div class="acc reveal"><button class="accBtn" aria-expanded="false">What warranty do we get?<span class="chev" aria-hidden="true">+</span></button><div class="accPanel"><div class="accPanelInner"><p>Every project includes a 12-month standard workmanship warranty, with work built to the agreed scope.</p></div></div></div>
 </div></section>
 
 <footer><div class="wrap footGrid"><div><b>Southern Home Remodeling</b><br>1611 W Sanford St, Arlington, TX 76012<br>Owner-run since 2011 · Mon–Sat 8 AM–6 PM</div>
 <div><b>Contact</b><br><a href="tel:+18173309499">(817) 330-9499</a><br><a href="mailto:info@southernremodel.net">info@southernremodel.net</a></div>
 <div style="max-width:340px">Concept redesign preview built from Southern Home Remodeling's own project photos at southernremodel.net/projects/. Rough prices are guides only, not quotes.</div></div></footer>
+
+<nav class="floatbar" aria-label="Quick actions">
+<a href="#designer">Design</a><a href="#priceguide" class="hideS">Price guide</a><a href="#projects" class="hideS">Projects</a><a href="#faq">FAQ</a><a class="cta" href="#designer">Design my kitchen →</a>
+</nav>
 
 <script>
 const FINISH={white:{name:'White Shaker',cab:'#ddd6c8',door:'#f4f1ea',rate:650},gray:{name:'Gray Flat-Front',cab:'#7d8898',door:'#8b96a5',rate:720},oak:{name:'Natural Oak',cab:'#b08252',door:'#c69a68',rate:760},navy:{name:'Navy',cab:'#1d2c4e',door:'#24365e',rate:740}};
@@ -138,37 +233,73 @@ const LAYOUTS={island:'Island Kitchen',lshape:'L-Shaped Kitchen',ushape:'U-Shape
 let state={layout:'lshape',finish:'gray',bench:'quartz'};
 const plan=document.getElementById('plan');
 const money=n=>'$'+(Math.round(n/10)*10).toLocaleString('en-US');
-function rect(x,y,w,h,cls,delay,rx=10){return `<rect class="pop ${cls==='cab'?'cab':''}" x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${cls==='cab'?FINISH[state.finish].cab:cls==='bench'?BENCH[state.bench].top:'#fff'}" stroke="rgba(0,0,0,.14)" style="animation-delay:${delay}ms"/>`}
-function label(txt,x,y){return `<text x="${x}" y="${y}" font-size="13" font-weight="700" fill="#5b6a7d" text-anchor="middle">${txt}</text>`}
+const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+function rect(x,y,w,h,cls,delay,rx){rx=rx||10;return '<rect class="pop" x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+(cls==='cab'?FINISH[state.finish].cab:cls==='bench'?BENCH[state.bench].top:'#fff')+'" stroke="rgba(59,44,32,.16)" style="animation-delay:'+delay+'ms"/>'}
+function label(txt,x,y){return '<text x="'+x+'" y="'+y+'" font-size="13" font-weight="700" fill="#7d6c59" text-anchor="middle">'+txt+'</text>'}
 function draw(){
- const F=FINISH[state.finish],B=BENCH[state.bench];let s='',d=0;const add=(x,y,w,h,c)=>{s+=rect(x,y,w,h,c,d);d+=70};
- // floor grid hint
- s+=`<rect x="20" y="20" width="600" height="380" rx="18" fill="none" stroke="#e3dccf" stroke-dasharray="6 6"/>`;
+ const F=FINISH[state.finish],B=BENCH[state.bench];let s='',d=0;const add=function(x,y,w,h,c){s+=rect(x,y,w,h,c,d);d+=60};
+ s+='<rect x="20" y="20" width="600" height="380" rx="18" fill="none" stroke="#e3d6bd" stroke-dasharray="6 6"/>';
  if(state.layout==='lshape'){add(60,50,300,44,'cab');add(60,50,300,16,'bench');add(60,50,44,210,'cab');add(60,50,16,210,'bench');add(360,50,90,44,'cab');s+=label('RANGE',405,78);add(170,50,90,44,'cab');s+=label('SINK · WINDOW',215,132);add(450,50,110,44,'cab');s+=label('FRIDGE',505,78);}
  if(state.layout==='ushape'){add(60,50,520,44,'cab');add(60,50,520,16,'bench');add(60,50,44,260,'cab');add(60,50,16,260,'bench');add(536,50,44,260,'cab');add(564,50,16,260,'bench');s+=label('RANGE',320,78);s+=label('FRIDGE',92,190);s+=label('SINK · WINDOW',548,190);}
  if(state.layout==='galley'){add(90,60,460,44,'cab');add(90,60,460,16,'bench');add(90,316,460,44,'cab');add(90,344,460,16,'bench');s+=label('SINK',200,132);s+=label('RANGE',440,132);s+=label('FRIDGE',320,296);}
  if(state.layout==='island'){add(60,50,520,44,'cab');add(60,50,520,16,'bench');s+=label('SINK · WINDOW',320,132);add(360,50,90,44,'cab');s+=label('RANGE',405,78);add(480,50,100,44,'cab');s+=label('FRIDGE',530,78);add(170,220,300,86,'cab');add(158,208,324,110,'bench');s+=label('ISLAND',320,272);}
  if(document.getElementById('pantry').checked){add(560,300,56,90,'cab');s+=label('PANTRY',588,350);}
  const p=+document.getElementById('pendants').value;
- for(let i=0;i<p;i++){const x=200+i*(state.layout==='island'?90:60);s+=`<circle class="pop" cx="${x}" cy="205" r="13" fill="#f5821f" stroke="#fff" stroke-width="3" style="animation-delay:${500+i*90}ms"/>`}
+ for(let i=0;i<p;i++){const x=200+i*(state.layout==='island'?90:60);s+='<circle class="pop" cx="'+x+'" cy="205" r="13" fill="#bf8335" stroke="#fffdf8" stroke-width="3" style="animation-delay:'+(450+i*80)+'ms"/>'}
  plan.innerHTML=s;document.getElementById('stageName').textContent=LAYOUTS[state.layout]+' — '+F.name+' · '+B.name;
 }
-let shown={low:0,high:0};
-function animatePrice(low,high){const t0=performance.now(),from={...shown};function tick(t){const k=Math.min(1,(t-t0)/550),e=1-Math.pow(1-k,3);const l=from.low+(low-from.low)*e,h=from.high+(high-from.high)*e;document.getElementById('priceRange').textContent=money(l)+' – '+money(h);if(k<1)requestAnimationFrame(tick);else shown={low,high}}requestAnimationFrame(tick)}
+let shown={low:0,high:0,cab:0,top:0,pan:0,pend:0,total:0};
+let animId=null;
+function animateNums(target){
+ const from=Object.assign({},shown);const t0=performance.now();const dur=reduced.matches?0:520;
+ if(animId)cancelAnimationFrame(animId);
+ function tick(t){
+   const k=dur===0?1:Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3);
+   const cur={};Object.keys(target).forEach(key=>{cur[key]=from[key]+(target[key]-from[key])*e});
+   document.getElementById('priceRange').textContent=money(cur.low)+' – '+money(cur.high);
+   document.getElementById('bdCab').textContent=money(cur.cab);
+   document.getElementById('bdTop').textContent=money(cur.top);
+   document.getElementById('bdPantry').textContent=money(cur.pan);
+   document.getElementById('bdPend').textContent=money(cur.pend);
+   document.getElementById('bdTotal').textContent=money(cur.total);
+   if(k<1){animId=requestAnimationFrame(tick)}else{shown=Object.assign({},target)}
+ }
+ animId=requestAnimationFrame(tick);
+}
 function update(){
  draw();const len=+document.getElementById('len').value,p=+document.getElementById('pendants').value,pan=document.getElementById('pantry').checked?1900:0;
  document.getElementById('lenOut').textContent=len+' ft';document.getElementById('pendOut').textContent=p;
  const cab=len*FINISH[state.finish].rate*(state.layout==='island'?1.12:state.layout==='galley'?1.05:1),top=len*2.2*BENCH[state.bench].rate,pend=p*450,total=cab+top+pan+pend;
  document.getElementById('bdFinish').textContent=FINISH[state.finish].name;document.getElementById('bdBench').textContent=BENCH[state.bench].name;
- document.getElementById('bdCab').textContent=money(cab);document.getElementById('bdTop').textContent=money(top);document.getElementById('bdPantry').textContent=money(pan);document.getElementById('bdPend').textContent=money(pend);document.getElementById('bdTotal').textContent=money(total);
- animatePrice(total*.85,total*1.25);
+ animateNums({low:total*.85,high:total*1.25,cab:cab,top:top,pan:pan,pend:pend,total:total});
 }
-document.querySelectorAll('#layouts .chip').forEach(b=>b.onclick=()=>{document.querySelectorAll('#layouts .chip').forEach(x=>x.classList.remove('active'));b.classList.add('active');state.layout=b.dataset.layout;update()});
-document.querySelectorAll('#finishes .sw').forEach(b=>b.onclick=()=>{document.querySelectorAll('#finishes .sw').forEach(x=>x.classList.remove('active'));b.classList.add('active');state.finish=b.dataset.finish;update()});
-document.querySelectorAll('#benches .sw').forEach(b=>b.onclick=()=>{document.querySelectorAll('#benches .sw').forEach(x=>x.classList.remove('active'));b.classList.add('active');state.bench=b.dataset.bench;update()});
-['len','pendants','pantry'].forEach(id=>document.getElementById(id).addEventListener('input',update));
-document.getElementById('saveBtn').onclick=()=>{const n=(document.getElementById('nm').value||'').trim();document.getElementById('saveMsg').textContent=(n?n+', ':'')+'plan saved: '+LAYOUTS[state.layout]+', '+FINISH[state.finish].name+', '+BENCH[state.bench].name+' — '+document.getElementById('priceRange').textContent+' guide.';document.getElementById('msg').value='I designed a '+LAYOUTS[state.layout]+' ('+FINISH[state.finish].name+', '+BENCH[state.bench].name+') in your preview. Guide: '+document.getElementById('priceRange').textContent+'. ';};
-document.getElementById('miniForm').onsubmit=e=>{e.preventDefault();const n=document.getElementById('nm').value.trim(),em=document.getElementById('em').value.trim();document.getElementById('formMsg').textContent=(!n||!em)?'Add your name and email — that is all this short form needs.':'Preview ready, '+(n.split(' ')[0])+'. In the live version this would send only Name, Email and Message.'};
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in');io.unobserve(e.target)}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.querySelectorAll('#layouts .chip').forEach(function(b){b.onclick=function(){document.querySelectorAll('#layouts .chip').forEach(function(x){x.classList.remove('active')});b.classList.add('active');state.layout=b.dataset.layout;update()}});
+document.querySelectorAll('#finishes .sw').forEach(function(b){b.onclick=function(){document.querySelectorAll('#finishes .sw').forEach(function(x){x.classList.remove('active')});b.classList.add('active');state.finish=b.dataset.finish;update()}});
+document.querySelectorAll('#benches .sw').forEach(function(b){b.onclick=function(){document.querySelectorAll('#benches .sw').forEach(function(x){x.classList.remove('active')});b.classList.add('active');state.bench=b.dataset.bench;update()}});
+['len','pendants','pantry'].forEach(function(id){document.getElementById(id).addEventListener('input',update)});
+document.getElementById('saveBtn').onclick=function(){const n=(document.getElementById('nm').value||'').trim();document.getElementById('saveMsg').textContent=(n?n+', ':'')+'plan saved: '+LAYOUTS[state.layout]+', '+FINISH[state.finish].name+', '+BENCH[state.bench].name+' — '+document.getElementById('priceRange').textContent+' guide.';document.getElementById('msg').value='I designed a '+LAYOUTS[state.layout]+' ('+FINISH[state.finish].name+', '+BENCH[state.bench].name+') in your preview. Guide: '+document.getElementById('priceRange').textContent+'. ';};
+document.getElementById('miniForm').onsubmit=function(e){e.preventDefault();const n=document.getElementById('nm').value.trim(),em=document.getElementById('em').value.trim();document.getElementById('formMsg').textContent=(!n||!em)?'Add your name and email — that is all this short form needs.':'Preview ready, '+(n.split(' ')[0])+'. In the live version this would send only Name, Email and Message.'};
+/* accordions: smooth height + icon */
+document.querySelectorAll('.accBtn').forEach(function(btn){
+ btn.addEventListener('click',function(){
+   const acc=btn.parentElement;const open=acc.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');
+ });
+});
+/* hero cycle/crossfade, gentle ease-out; static when reduced motion */
+(function(){
+ if(reduced.matches)return;
+ const phrases=['before you call.','as it builds live.','with a clear guide.','before anyone visits.'];
+ const el=document.getElementById('cyclePhrase');let i=0;
+ setInterval(function(){
+   el.classList.add('out');
+   setTimeout(function(){i=(i+1)%phrases.length;el.textContent=phrases[i];el.classList.remove('out')},460);
+ },3400);
+})();
+/* scroll reveals */
+if(reduced.matches){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')})}
+else{
+ const io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+}
 update();
 </script></body></html>
