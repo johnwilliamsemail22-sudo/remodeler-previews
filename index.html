@@ -15,7 +15,7 @@ body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-s
 a{color:inherit}.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 h1,h2{font-family:Georgia,"Times New Roman",Times,serif;font-weight:600;letter-spacing:-.022em}
 header{position:sticky;top:0;z-index:30;background:rgba(253,250,243,.94);color:var(--espresso);backdrop-filter:blur(10px);border-bottom:1px solid var(--hair)}
-.nav{display:flex;align-items:center;gap:18px;justify-content:space-between;padding:13px 0}
+.nav{display:flex;align-items:center;gap:18px;justify-content:space-between;padding:13px 20px}
 .brand{font-family:Georgia,serif;font-weight:700;font-size:19px;letter-spacing:.01em;line-height:1.05}
 .brand small{display:block;font-family:system-ui,sans-serif;font-size:10px;letter-spacing:.22em;color:var(--amber2);font-weight:800;margin-top:2px}
 .navlinks{display:flex;gap:20px;font-size:14px;font-weight:650}.navlinks a{text-decoration:none;color:var(--espresso2)}.navlinks a:hover{color:var(--amber2)}
@@ -26,7 +26,7 @@ header{position:sticky;top:0;z-index:30;background:rgba(253,250,243,.94);color:v
 .btn.dark{background:var(--espresso);border-color:var(--espresso);color:#fdf6e9}
 .hero{background:linear-gradient(180deg,var(--alabaster),var(--cream));border-bottom:1px solid var(--hair);overflow:hidden;position:relative}
 .hero:before{content:"";position:absolute;inset:0;background:radial-gradient(720px 420px at 88% 8%,rgba(191,131,53,.16),transparent 62%);pointer-events:none}
-.heroGrid{display:grid;grid-template-columns:1.05fr .95fr;gap:38px;align-items:center;padding:54px 0 60px;position:relative}
+.heroGrid{display:grid;grid-template-columns:1.05fr .95fr;gap:38px;align-items:center;padding:54px 20px 60px;position:relative}
 .eyebrow{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--hair2);background:rgba(255,255,255,.55);border-radius:999px;padding:7px 13px;font-size:11px;font-weight:850;letter-spacing:.16em;text-transform:uppercase;color:var(--espresso2)}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 5px rgba(191,131,53,.16)}
 h1{font-size:clamp(40px,6vw,70px);line-height:1.02;margin:20px 0 16px;color:var(--espresso)}
@@ -114,11 +114,14 @@ footer b{color:#fdf6e9} footer a{color:#e8c07a}
 .floatbar a.cta{background:var(--amber);color:#fffdf7}
 .floatbar a.cta:hover{background:var(--amber2)}
 /* scroll reveal: fade + 16px slide, transform/opacity only */
-.reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease-out,transform .55s ease-out;will-change:transform,opacity}
-.reveal.in{opacity:1;transform:translateY(0)}
+/* visible by default; JS adds .js ONLY after IntersectionObserver is ready (progressive enhancement) */
+.reveal{opacity:1;transform:none}
+html.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease-out,transform .55s ease-out;will-change:transform,opacity}
+html.js .reveal.in{opacity:1;transform:translateY(0)}
 @media(max-width:980px){.designer{grid-template-columns:1fr}.priceBox{position:static}.grid3,.steps{grid-template-columns:1fr 1fr}.heroGrid,.formGrid{grid-template-columns:1fr}.navlinks{display:none}}
 @media(max-width:600px){
- .grid3,.steps{grid-template-columns:1fr}.heroImg img{height:270px}section{padding:42px 0}
+ .grid3,.steps{grid-template-columns:1fr}.heroImg img{height:200px}section{padding:42px 0}
+ .heroGrid{padding:24px 20px 28px;gap:18px}h1{font-size:34px;margin:14px 0 10px}.lede{font-size:16px}.heroBtns{margin:18px 0 12px}.trust .pill{padding:7px 11px;font-size:12px}header .btn{padding:10px 14px;font-size:13px;white-space:nowrap}.brand{font-size:17px}.brand small{letter-spacing:.18em}
  body{padding-bottom:104px}
  .floatbar{bottom:10px;padding:6px;gap:2px}
  .floatbar a{padding:9px 11px;font-size:12px}
@@ -127,10 +130,10 @@ footer b{color:#fdf6e9} footer a{color:#e8c07a}
 }
 @media(prefers-reduced-motion:reduce){
  *{animation:none!important;transition:none!important}html{scroll-behavior:auto}
- .reveal{opacity:1;transform:none}#cyclePhrase{opacity:1;transform:none}
+ .reveal,html.js .reveal{opacity:1;transform:none}#cyclePhrase{opacity:1;transform:none}
  .accPanel{grid-template-rows:1fr}.acc:not(.open) .accPanel{grid-template-rows:0fr}
 }
-</style></head>
+</style><noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript></head>
 <body>
 <header><div class="wrap nav"><div class="brand">Southern<small>HOME REMODELING</small></div>
 <nav class="navlinks"><a href="#designer">Kitchen Designer</a><a href="#projects">Projects</a><a href="#steps">How It Works</a><a href="#faq">FAQ</a></nav>
@@ -141,7 +144,7 @@ footer b{color:#fdf6e9} footer a{color:#e8c07a}
 <h1>Design your kitchen. See the price <span class="cycle"><span id="cyclePhrase">before you call.</span></span></h1>
 <p class="lede">Southern Home Remodeling has served Arlington and DFW since 2011. Pick a layout, finishes and benchtop below — your kitchen builds live, with an instant rough price range.</p>
 <div class="heroBtns"><a class="btn" href="#designer">Design my kitchen →</a><a class="btn secondary" href="tel:+18173309499">Call (817) 330-9499</a></div>
-<div class="trust"><span class="pill">★ 4.8 on Google · 69 reviews</span><span class="pill">BBB A+</span><span class="pill">12-month warranty</span><span class="pill">Written, itemized quotes</span></div></div>
+<div class="trust"><span class="pill" style="background:#f3e3c2;border-color:#bf8335;color:#7a5114">v2 · Live kitchen designer ↓</span><span class="pill">★ 4.8 on Google · 69 reviews</span><span class="pill">BBB A+</span><span class="pill">12-month warranty</span><span class="pill">Written, itemized quotes</span></div></div>
 <div><div class="heroImg"><img src="https://southernremodel.net/storage/2026/12/belton-drive-kitchen-quartz-counters.webp" alt="Gray flat-front cabinets and white quartz counters in a remodeled U-shaped kitchen by Southern Home Remodeling"></div>
 <p class="caption">Real project: Belton Drive kitchen, Arlington — gray flat-front cabinets, white quartz, ceiling-height storage.</p></div>
 </div></div>
@@ -289,17 +292,42 @@ document.querySelectorAll('.accBtn').forEach(function(btn){
 (function(){
  if(reduced.matches)return;
  const phrases=['before you call.','as it builds live.','with a clear guide.','before anyone visits.'];
- const el=document.getElementById('cyclePhrase');let i=0;
+ const el=document.getElementById('cyclePhrase');if(!el)return;let i=0;
  setInterval(function(){
    el.classList.add('out');
    setTimeout(function(){i=(i+1)%phrases.length;el.textContent=phrases[i];el.classList.remove('out')},460);
  },3400);
 })();
-/* scroll reveals */
-if(reduced.matches){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')})}
-else{
- const io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
- document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
-}
+/* scroll reveals: progressive enhancement. Content is visible by default in CSS/no-JS.
+   The hidden pre-reveal state (html.js) is added ONLY after the observer is created,
+   so a JS/observer failure can never leave the page blank. */
+(function(){
+ var els=Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+ function showAll(){els.forEach(function(el){el.classList.add('in')})}
+ function showInViewport(){
+   var vh=window.innerHeight||800;
+   els.forEach(function(el){
+     if(el.classList.contains('in'))return;
+     var r=el.getBoundingClientRect();
+     if(r.top<vh*0.92&&r.bottom>0)el.classList.add('in');
+   });
+ }
+ if(reduced.matches){showAll();return}
+ if(!('IntersectionObserver' in window)){showAll();return}
+ try{
+   var fired=false;
+   var io=new IntersectionObserver(function(es){fired=true;es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+   document.documentElement.classList.add('js');
+   els.forEach(function(el){io.observe(el)});
+   showInViewport();
+   setTimeout(function(){if(!fired){showAll()}else{showInViewport()}},800);
+   var poll=setInterval(function(){
+     showInViewport();
+     if(document.querySelectorAll('.reveal:not(.in)').length===0)clearInterval(poll);
+   },500);
+   setTimeout(function(){clearInterval(poll)},6000);
+   window.addEventListener('load',function(){setTimeout(function(){if(!fired){showAll()}else{showInViewport()}},300)});
+ }catch(err){showAll()}
+})();
 update();
 </script></body></html>
