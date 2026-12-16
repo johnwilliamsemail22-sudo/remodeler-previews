@@ -1,0 +1,49 @@
+{
+  "batch": "texas-batch1",
+  "region": "Dallas-Fort Worth, TX",
+  "niche": "Kitchen and bathroom remodelers",
+  "created": "2026-12-16",
+  "status": "portion-1 audit paused for v4 template; Southern Home v4 built and published, batch previews/submissions paused pending Main steer after Nathan sees v4",
+  "submission_cap_per_day": "10-25, human approval before submitting/sending",
+  "leads": [
+    {
+      "business": "Southern Home Remodeling",
+      "city": "Arlington, TX",
+      "website_url": "https://southernremodel.net/",
+      "form_url": "https://southernremodel.net/ (homepage fluentform_5 estimate form)",
+      "bucket": "B",
+      "bucket_reason": "Phone field aria-required=true; form strictly requires phone before submitting. No fake phone entered.",
+      "public_email": "info@southernremodel.net",
+      "public_email_source": "Southern Home website (v1 audit)",
+      "verified_phone": "+1 817-330-9499",
+      "verified_phone_tel": "tel:+18173309499",
+      "verified_phone_source": "https://southernremodel.net/ homepage tel anchors, re-verified in v3 build",
+      "audit_findings": [
+        "Homepage estimate form (fluentform_5) has 8 fields including required phone, address, city and ZIP before giving value; three duplicate form instances on the site add friction.",
+        "No instant rough price/estimator on their site, so visitors must submit a full intake form before seeing any price guidance."
+      ],
+      "real_photos_used": [
+        "https://southernremodel.net/storage/2026/12/belton-drive-kitchen-quartz-counters.webp",
+        "https://southernremodel.net/storage/2026/12/belton-drive-kitchen-after.webp",
+        "https://southernremodel.net/storage/2026/12/belton-drive-kitchen-before.webp",
+        "https://southernremodel.net/storage/2026/12/belton-drive-white-quartz-corner.webp",
+        "https://southernremodel.net/storage/2026/12/belton-drive-refrigerator-cabinets.webp",
+        "https://southernremodel.net/storage/2023/06/20220717_182013-scaled-1-768x1024.jpg",
+        "https://southernremodel.net/storage/2023/06/20220717_182027-scaled-1-768x1024.jpg",
+        "https://southernremodel.net/storage/2023/06/20221213_170621-scaled-1-768x1024.jpg",
+        "https://southernremodel.net/storage/2023/06/20221213_170543-scaled-1-768x1024.jpg"
+      ],
+      "preview_url": "https://johnwilliamsemail22-sudo.github.io/remodeler-previews/",
+      "preview_url_v4": "https://johnwilliamsemail22-sudo.github.io/remodeler-previews/v4/",
+      "template_version": "v4 (based on approved v3 commit 5b737db)",
+      "palette_note": "Warm Architectural Editorial unchanged: cream/alabaster background, espresso-charcoal type, amber/gold CTA - matches Southern Home's warm project photos.",
+      "before_after": "Included: verified same-project Belton Drive kitchen before/after pair at https://southernremodel.net/projects/belton-drive-kitchen-jacuzzi-gazebo/ (belton-drive-kitchen-before.webp / belton-drive-kitchen-after.webp, same viewpoint).",
+      "draft_status": "queued_bucket_b_email_draft_only_not_sent",
+      "draft_recipient": "info@southernremodel.net",
+      "draft_subject": "Quick preview idea for Southern Home Remodeling's website",
+      "draft_body": "Hi Southern Home team,\n\nThis is not a quote request - I'm Nathan Brooks, I build websites for local remodelers. I made a short preview of how your kitchen pages could work, using your own Belton Drive photos:\nhttps://johnwilliamsemail22-sudo.github.io/remodeler-previews/\n\nTwo things I noticed on southernremodel.net: your estimate form asks for phone, address, city and ZIP before a visitor gets any price guidance, and there's no instant rough range to tap through first. The preview fixes that flow - tap a layout and finish to see your real photos, slide the Belton Drive before/after, and get a rough range before anyone calls.\n\nHappy to walk you through it, or just leave it with you if the timing isn't right.\n\n- Nathan Brooks\nnathanbenjaminbrooks@gmail.com",
+      "notes": "Bucket B: do not submit their form (required phone), do not enter any phone number. Email draft queued for Main Send review card only."
+    }
+  ],
+  "other_candidates_audited_not_built": "29 DFW candidates audited in batch1_work/audit_raw.json during Batch 1 portion 1; previews/submissions paused for v4. See batch audit notes preserved in workspace (not in this repo file)."
+}

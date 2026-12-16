@@ -117,7 +117,6 @@ h2{font-size:clamp(30px,4vw,46px);line-height:1.06;margin:0 0 12px;color:var(--e
 .stageTitle{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 .stageTitle b{font-size:18px;font-family:Georgia,serif;color:var(--espresso)}
 .liveTag{color:#6b4d14;background:var(--amberSoft);border:1px solid var(--hair2);border-radius:999px;padding:6px 12px;font-size:12px;font-weight:900}
-#plan{width:100%;height:auto;display:block;margin-top:14px;background:linear-gradient(180deg,#fdfbf6,#f3ecdb);border-radius:18px;border:1px solid var(--hair)}
 .tagPill svg,.iconBtn svg,.statIcon svg{width:15px;height:15px;margin:0;background:none;border:0;display:block;flex:none}
 .cab,.bench{transition:fill .45s ease-out}
 .pop{animation:pop .42s ease-out both}@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
@@ -230,6 +229,45 @@ html.js .reveal.in{opacity:1;transform:translateY(0)}
 .projTry{min-height:44px}
 @media(max-width:980px){.estimatorGrid{grid-template-columns:1fr}}
 @media(max-width:600px){.estRow{grid-template-columns:1fr}.estRow.two{grid-template-columns:1fr 1fr}}
+
+/* v4 additions: finish/layout picker, before-after slider, gallery filters, quote card */
+.pickGrid{display:grid;grid-template-columns:1.08fr .92fr;gap:20px;align-items:start}
+.pickMedia{border-radius:20px;overflow:hidden;border:1px solid var(--hair);box-shadow:var(--shadowSm);background:var(--sand)}
+.pickMedia img{width:100%;height:400px;object-fit:cover;display:block;transition:opacity .18s ease-out}
+.pickMedia img.swap{opacity:.25}
+.pickNoteBox{background:var(--alabaster);border:1px solid var(--hair);border-radius:18px;padding:18px;margin-top:14px;box-shadow:var(--shadowSm)}
+.pickNoteBox h3{margin:0 0 6px;font-size:19px;color:var(--espresso)}
+.pickNoteBox p{margin:0;color:var(--muted);font-size:14.5px}
+.pickBtns{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.swatchDot{display:inline-block;width:20px;height:20px;border-radius:50%;border:1.5px solid rgba(59,44,32,.25);vertical-align:-4px;margin-right:7px}
+.baStage{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.baImg{width:100%;height:430px;object-fit:cover;display:block;border-radius:20px;border:1px solid var(--hair);box-shadow:var(--shadowSm)}
+.baHandle,.baKnob,.baLab{display:none}
+.baStage.ba-live{display:block;position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:20px;border:1px solid var(--hair);box-shadow:var(--shadowSm);touch-action:none;cursor:ew-resize}
+.baStage.ba-live .baImg{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:0;box-shadow:none}
+.baStage.ba-live .baBefore{z-index:2}
+.baStage.ba-live .baHandle{display:block;position:absolute;top:0;bottom:0;left:50%;width:3px;margin-left:-1.5px;background:#fffdf7;box-shadow:0 0 0 1px rgba(46,33,24,.35);z-index:3}
+.baStage.ba-live .baKnob{display:block;position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:var(--amber);border:2.5px solid #fffdf7;box-shadow:0 6px 16px rgba(46,33,24,.35)}
+.baStage.ba-live .baLab{display:inline-block;position:absolute;top:12px;z-index:4;background:rgba(24,15,8,.62);color:#fff;border-radius:999px;padding:6px 13px;font-size:12px;font-weight:800;border:1px solid rgba(255,255,255,.3)}
+.baLabB{left:12px}.baLabA{right:12px}
+#baRange{display:none;width:100%;margin-top:14px;min-height:44px}
+.baStage.ba-live + #baRange{display:block}
+.baCap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin-top:10px}
+.galPills{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 20px}
+.galPill{border:1.5px solid var(--hair2);background:rgba(255,255,255,.6);color:var(--espresso);border-radius:999px;padding:10px 17px;font-size:13.5px;font-weight:800;cursor:pointer;min-height:44px;transition:border-color .22s ease-out,background .22s ease-out}
+.galPill:hover{border-color:var(--amber)}
+.galPill.active{border-color:var(--amber);background:var(--amberSoft);box-shadow:0 0 0 2px var(--alabaster),0 0 0 4px var(--amber)}
+.galGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.galCard{overflow:hidden}
+.galCard.hide{display:none}
+.galCard img{width:100%;height:230px;object-fit:cover;display:block}
+.galBody{padding:17px}.galBody h3{margin:0 0 5px;font-size:18px;color:var(--espresso)}
+.galBody p{color:var(--muted);font-size:14px;margin:0}
+.galBody .cat{font-size:11px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--amber2)}
+#quote{background:var(--alabaster);border-top:1px solid var(--hair)}
+.quoteCall{display:inline-flex;margin-bottom:18px}
+@media(max-width:980px){.pickGrid{grid-template-columns:1fr}.galGrid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.galGrid{grid-template-columns:1fr}.pickMedia img{height:260px}.baImg{height:300px}}
 </style><noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript></head>
 <body>
 <div class="heroOuter"><div class="wrap heroWrap">
@@ -281,27 +319,73 @@ html.js .reveal.in{opacity:1;transform:translateY(0)}
 <article class="projCard"><div class="projMedia"><img src="https://southernremodel.net/storage/2026/12/belton-drive-kitchen-quartz-counters.webp" alt="Gray flat-front cabinets and white quartz counters in a remodeled U-shaped kitchen by Southern Home Remodeling"><span class="projNum">04</span><span class="projTag">Kitchen | Quartz</span></div><div class="projMeta"><h3>Belton quartz counters</h3><a class="projTry" href="#estimator">Estimate yours →</a></div><p>Gray flat-front cabinets, white quartz and ceiling-height storage in the same Belton Drive remodel.</p></article>
 </div></div></section>
 
+<section id="finishes"><div class="wrap">
+<p class="eyebrowRow reveal"><span class="dot"></span> FINISHES &amp; LAYOUTS</p>
+<h2 class="reveal">Tap a finish. See a real Southern Home kitchen.</h2>
+<p class="sub reveal">No drawings to drag and nothing to guess — each tap swaps to a photo from a finished Southern Home job, with a short note on what you are looking at.</p>
+<div class="pickGrid">
+<div class="reveal">
+<div class="pickMedia"><img id="pickImg" src="https://southernremodel.net/storage/2023/06/20220717_182013-scaled-1-768x1024.jpg" alt="Southern Home island kitchen: long island with sink and seating side, white cabinets, light counters and pendant lights over wood-look flooring"></div>
+<div class="pickNoteBox"><h3 id="pickTitle">Island — real Southern Home example</h3><p id="pickNote">Open Kitchen &amp; Living Remodel: a long island with a sink and a seating side, white cabinets, light counters and pendant lights over wood-look flooring. The wall kitchen stays clear while the island does the prep and gathering work.</p></div>
+</div>
+<div class="card panel reveal">
+<div class="groupLabel">Layout — tap to swap the photo</div>
+<div class="pickBtns" role="group" aria-label="Kitchen layout">
+<button type="button" class="estOpt pickBtn active" data-kind="layout" data-pick="island" aria-pressed="true"><b>Island</b><span>Prep + seating in the middle</span></button>
+<button type="button" class="estOpt pickBtn" data-kind="layout" data-pick="lshape" aria-pressed="false"><b>L-Shape</b><span>Two runs meeting at a corner</span></button>
+<button type="button" class="estOpt pickBtn" data-kind="layout" data-pick="ushape" aria-pressed="false"><b>U-Shape</b><span>Runs on three sides</span></button>
+<button type="button" class="estOpt pickBtn" data-kind="layout" data-pick="galley" aria-pressed="false"><b>Galley</b><span>Compact facing runs</span></button>
+</div>
+<div class="groupLabel">Cabinet finish &amp; materials — from real projects</div>
+<div class="pickBtns" role="group" aria-label="Cabinet finish and materials">
+<button type="button" class="estOpt pickBtn" data-kind="finish" data-pick="grayquartz" aria-pressed="false"><b><span class="swatchDot" style="background:#8b96a5" aria-hidden="true"></span>Glossy gray + white quartz</b><span>Belton Drive kitchen</span></button>
+<button type="button" class="estOpt pickBtn" data-kind="finish" data-pick="whiteshaker" aria-pressed="false"><b><span class="swatchDot" style="background:#f4f1ea" aria-hidden="true"></span>White shaker + hex tile</b><span>Straight-run kitchen</span></button>
+<button type="button" class="estOpt pickBtn" data-kind="finish" data-pick="navytile" aria-pressed="false"><b><span class="swatchDot" style="background:#24365e" aria-hidden="true"></span>Navy tile bath</b><span>Master bath material</span></button>
+<button type="button" class="estOpt pickBtn" data-kind="finish" data-pick="islandfinish" aria-pressed="false"><b><span class="swatchDot" style="background:#e8dcc3" aria-hidden="true"></span>White island + pendants</b><span>Open kitchen island</span></button>
+</div>
+<p style="color:var(--muted);font-size:13.5px;margin:16px 0 0">Every photo above is from southernremodel.net completed projects. Where a layout you tap has no exact matching photo, the note says so and shows the closest real example.</p>
+</div>
+</div>
+</div></section>
+
+<section id="beforeafter"><div class="wrap">
+<p class="eyebrowRow reveal"><span class="dot"></span> BEFORE &amp; AFTER</p>
+<h2 class="reveal">Same Belton Drive kitchen, before and after.</h2>
+<p class="sub reveal">One Arlington project, photographed from the same spot. Southern Home kept the U-shaped layout and the sink under the window, and replaced the white raised-panel cabinets and wood-look counters with ceiling-height glossy gray cabinets and white quartz.</p>
+<div class="reveal" style="max-width:920px">
+<div class="baStage" id="baStage">
+<img class="baImg baAfter" src="https://southernremodel.net/storage/2026/12/belton-drive-kitchen-after.webp" alt="Finished Belton Drive U-shaped kitchen: glossy gray cabinets to the ceiling, white quartz counters and a black range, sink under the window">
+<img class="baImg baBefore" id="baBeforeImg" src="https://southernremodel.net/storage/2026/12/belton-drive-kitchen-before.webp" alt="Belton Drive kitchen before remodeling: white raised-panel cabinets, wood-look counters and a white range between two runs of cabinets">
+<span class="baHandle" id="baHandle" aria-hidden="true"><span class="baKnob" aria-hidden="true"></span></span>
+<span class="baLab baLabB">Before</span><span class="baLab baLabA">After</span>
+</div>
+<input type="range" id="baRange" min="0" max="100" value="50" step="1" aria-label="Before and after comparison slider for the Belton Drive kitchen">
+<div class="baCap"><span><b>Before:</b> white raised-panel cabinets, wood-look counters, white range.</span><span><b>After:</b> glossy gray cabinets to the ceiling, white quartz, black range and microwave.</span></div>
+<p class="caption">Photos from Southern Home's Belton Drive case study at southernremodel.net/projects/belton-drive-kitchen-jacuzzi-gazebo/ — the same kitchen before and after.</p>
+</div>
+</div></section>
+
 <section id="estimator"><div class="wrap">
-<h2 class="reveal">Tap a few options. See a rough price.</h2>
-<p class="sub reveal">Simple and instant — no drawing and nothing to drag. Pick your kitchen size and finish, tap any extras you want, and the rough range updates. Your exact price is a written quote after an in-home visit.</p>
+<h2 class="reveal">Three taps. See a rough price.</h2>
+<p class="sub reveal">Simple and instant — no drawing and nothing to drag. Step 1 pick a space size, Step 2 pick a finish and any scope extras, and Step 3 shows your rough budget range. Your exact price is a written quote after an in-home visit.</p>
 <div class="estimatorGrid">
-<div class="card panel reveal"><h3>Your kitchen</h3><p>Tap one size, one finish, and any extras.</p>
-<div class="groupLabel">Kitchen size</div>
+<div class="card panel reveal"><h3>Quick 3-step estimate</h3><p>Step 1 space, Step 2 finish and scope, Step 3 your rough range.</p>
+<div class="groupLabel">Step 1 · Space / Layout</div>
 <div class="estRow" id="estSizes" role="group" aria-label="Kitchen size">
 <button type="button" class="estOpt" data-size="small" aria-pressed="false"><b>Small</b><span>Cozy kitchen refresh</span></button>
 <button type="button" class="estOpt active" data-size="medium" aria-pressed="true"><b>Medium</b><span>Most family kitchens</span></button>
 <button type="button" class="estOpt" data-size="large" aria-pressed="false"><b>Large</b><span>Big kitchen, island space</span></button>
 </div>
-<div class="groupLabel">Finish</div>
+<div class="groupLabel">Step 2 · Finish / Scope</div>
 <div class="estRow two" id="estFinishes" role="group" aria-label="Finish">
 <button type="button" class="estOpt active" data-finish="standard" aria-pressed="true"><b>Standard</b><span>Clean, durable choices</span></button>
 <button type="button" class="estOpt" data-finish="premium" aria-pressed="false"><b>Premium</b><span>Upgraded finishes</span></button>
 </div>
-<div class="groupLabel">Extras — only if you want them</div>
+<div class="groupLabel">Step 2 · Scope extras — only if you want them</div>
 <button type="button" class="estOpt extra" id="extraPantry" aria-pressed="false"><span><b>Full pantry cabinet</b><span style="display:block">Extra storage, floor to ceiling</span></span><span class="state">Add</span></button>
 <button type="button" class="estOpt extra" id="extraPendants" aria-pressed="false" style="margin-top:9px"><span><b>Pendant lights</b><span style="display:block">A set over the island or table</span></span><span class="state">Add</span></button>
 </div>
-<div class="priceBox reveal" id="priceguide"><div class="label">Rough price range</div><div class="priceNum" id="estRange">$28,000 – $45,000</div><div class="priceNote" id="estSummary">Medium kitchen · Standard finish</div>
+<div class="priceBox reveal" id="priceguide"><div class="label">Step 3 · Rough budget guide</div><div class="priceNum" id="estRange">$28,000 – $45,000</div><div class="priceNote" id="estSummary">Medium kitchen · Standard finish</div><div class="priceNote" style="margin-top:6px">Rough guide only — not a quote. Your fixed price and timeline are confirmed in writing after the in-home visit.</div>
 <div class="breakdown"><div class="row"><span>Base kitchen</span><b id="estBase">$28,000 – $45,000</b></div>
 <div class="row"><span>Finish upgrade</span><b id="estFinishCost">$0</b></div>
 <div class="row"><span>Extras</span><b id="estExtrasCost">$0</b></div>
@@ -311,6 +395,26 @@ html.js .reveal.in{opacity:1;transform:translateY(0)}
 </div></div></section>
 
 
+<section id="gallery"><div class="wrap">
+<p class="eyebrowRow reveal"><span class="dot"></span> PROJECT GALLERY</p>
+<h2 class="reveal">Browse by room.</h2>
+<p class="sub reveal">Tap a pill to show only that kind of project. Every photo is from a finished Southern Home job — tap-to-call numbers and estimates stay in the card below.</p>
+<div class="galPills reveal" role="group" aria-label="Gallery filters">
+<button type="button" class="galPill active" data-filter="all" aria-pressed="true">All projects</button>
+<button type="button" class="galPill" data-filter="kitchens" aria-pressed="false">Kitchens</button>
+<button type="button" class="galPill" data-filter="bathrooms" aria-pressed="false">Bathrooms</button>
+<button type="button" class="galPill" data-filter="storage" aria-pressed="false">Custom Storage</button>
+</div>
+<div class="galGrid reveal">
+<article class="card galCard" data-cat="kitchens"><img src="https://southernremodel.net/storage/2026/12/belton-drive-kitchen-quartz-counters.webp" alt="Belton Drive U-shaped kitchen with glossy gray flat-front cabinets and white quartz counters"><div class="galBody"><div class="cat">Kitchens</div><h3>Belton Drive, kept as a U</h3><p>Glossy gray cabinets to the ceiling, white quartz wrapping both corners, sink still under the window.</p></div></article>
+<article class="card galCard" data-cat="kitchens"><img src="https://southernremodel.net/storage/2023/06/20220717_182013-scaled-1-768x1024.jpg" alt="Open Kitchen and Living Remodel island with sink, white cabinets and pendant lights"><div class="galBody"><div class="cat">Kitchens</div><h3>Open kitchen island</h3><p>Long island with sink and seating side, white cabinets, light counters and pendants over wood-look flooring.</p></div></article>
+<article class="card galCard" data-cat="kitchens"><img src="https://southernremodel.net/storage/2023/06/20220717_182027-scaled-1-768x1024.jpg" alt="Straight white shaker cabinet run with hex tile backsplash, stainless refrigerator and wood-look flooring"><div class="galBody"><div class="cat">Kitchens</div><h3>White shaker run</h3><p>One straight run of white shaker cabinets with a dark hex-tile backsplash and wood-look flooring.</p></div></article>
+<article class="card galCard" data-cat="bathrooms"><img src="https://southernremodel.net/storage/2023/06/20221213_170621-scaled-1-768x1024.jpg" alt="Navy Tile Master Bath with freestanding soaking tub, navy subway tile and frameless glass shower"><div class="galBody"><div class="cat">Bathrooms</div><h3>Navy Tile Master Bath</h3><p>Navy subway tile, freestanding soaking tub and a frameless glass shower in the same room.</p></div></article>
+<article class="card galCard" data-cat="bathrooms"><img src="https://southernremodel.net/storage/2023/06/20221213_170543-scaled-1-768x1024.jpg" alt="Detail of navy subway tile beside the freestanding tub in the Navy Tile Master Bath"><div class="galBody"><div class="cat">Bathrooms</div><h3>Navy tile detail</h3><p>Close detail of the navy tile and wall-mounted tub filler from that master bath.</p></div></article>
+<article class="card galCard" data-cat="storage"><img src="https://southernremodel.net/storage/2026/12/belton-drive-refrigerator-cabinets.webp" alt="Glossy gray ceiling-height cabinets above the refrigerator in the Belton Drive kitchen"><div class="galBody"><div class="cat">Custom Storage</div><h3>Ceiling-height cabinets</h3><p>Glossy gray doors fill the space over the fridge to the ceiling — enclosed storage instead of open boxes on top.</p></div></article>
+</div>
+</div></section>
+
 <section id="steps"><div class="wrap"><h2 class="reveal">After you enquire</h2><p class="sub reveal">Simple, written, and no pressure — the same steps Southern Home already promises Arlington homeowners.</p>
 <div class="steps">
 <div class="card step reveal"><div class="num">1</div><h3>We call back</h3><p>Share your project in under a minute. We respond within 1 business day to book a visit.</p></div>
@@ -319,9 +423,12 @@ html.js .reveal.in{opacity:1;transform:translateY(0)}
 <div class="card step reveal"><div class="num">4</div><h3>Build &amp; walkthrough</h3><p>One point of contact, clean jobsite habits, and a final walkthrough backed by a 12-month warranty.</p></div>
 </div></div></section>
 
-<section id="estimate"><div class="wrap formGrid">
-<div class="reveal"><h2>Start with just three fields</h2><p class="sub">Name, email and a short message is enough to start. Address and phone can follow once we reply — shorter forms get more real enquiries.</p>
-<div class="note"><b>Preview note:</b> this is a design concept page. The short form below is a concept only — it does not send anything. To reach Southern Home today, <a href="tel:+18173309499">call (817) 330-9499</a> or email info@southernremodel.net.</div></div>
+<section id="quote"><div class="wrap formGrid">
+<div class="reveal"><p class="eyebrowRow"><span class="dot"></span> YOUR NEXT STEP</p>
+<h2>Get Your Custom Walkthrough / Quote</h2>
+<p class="sub" style="margin-bottom:18px">Tap to call, or leave the short form — name, email and a few words about the room is enough to start. Address, phone and measurements can follow once Southern Home replies.</p>
+<a class="btn quoteCall" href="tel:+18173309499">Call Southern Home · (817) 330-9499</a>
+<div class="note"><b>Preview note:</b> this is a design concept page built from Southern Home's own photos. The short form here is a concept only — it does not send anything. To reach Southern Home today, <a href="tel:+18173309499">call (817) 330-9499</a> or email info@southernremodel.net.</div></div>
 <form class="card panel reveal" id="miniForm">
 <label for="nm">Your name</label><input id="nm" type="text" placeholder="e.g. Jordan Smith" autocomplete="name">
 <label for="em">Email</label><input id="em" type="email" placeholder="you@example.com" autocomplete="email">
@@ -329,6 +436,7 @@ html.js .reveal.in{opacity:1;transform:translateY(0)}
 <button class="btn" type="submit" style="width:100%;margin-top:18px">Preview My Enquiry</button>
 <p id="formMsg" style="color:var(--muted);font-size:14px;min-height:22px"></p></form>
 </div></section>
+
 
 <section id="faq"><div class="wrap" style="max-width:840px">
 <h2 class="reveal">Questions homeowners ask</h2>
@@ -400,6 +508,72 @@ try{
     });
   });
   render();
+}catch(e){}
+try{
+  var PICK={
+    island:{img:"https://southernremodel.net/storage/2023/06/20220717_182013-scaled-1-768x1024.jpg",alt:"Southern Home island kitchen: long island with sink and seating side, white cabinets, light counters and pendant lights over wood-look flooring",title:"Island — real Southern Home example",note:"Open Kitchen & Living Remodel: a long island with a sink and a seating side, white cabinets, light counters and pendant lights over wood-look flooring. The wall kitchen stays clear while the island does the prep and gathering work."},
+    lshape:{img:"https://southernremodel.net/storage/2026/12/belton-drive-white-quartz-corner.webp",alt:"Belton Drive kitchen corner: white quartz wrapping an L-shaped corner beside the range with glossy gray flat-front cabinets",title:"L-Shape — closest real corner run",note:"Closest real example we can show: the Belton Drive corner where white quartz wraps an L-turn beside the range, with glossy gray flat-front cabinets. That kitchen itself kept its U layout — an L plan uses two runs meeting at a corner like this one."},
+    ushape:{img:"https://southernremodel.net/storage/2026/12/belton-drive-kitchen-quartz-counters.webp",alt:"Belton Drive U-shaped kitchen with glossy gray flat-front cabinets, white quartz counters and black appliances",title:"U-Shape — Belton Drive, kept as a U",note:"Belton Drive kitchen: glossy gray flat-front cabinets taken to the ceiling, white quartz wrapping both corners, black range in the middle and the sink still under the window. Southern Home kept this layout and changed what surrounded it."},
+    galley:{img:"https://southernremodel.net/storage/2023/06/20220717_182027-scaled-1-768x1024.jpg",alt:"Straight run of white shaker cabinets with hex tile backsplash and wood-look flooring in a Southern Home kitchen",title:"Galley — closest real straight run",note:"Closest real example we can show: a straight white-shaker run with hex-tile backsplash and wood-look flooring. A galley adds a second run opposite the first — we would measure your space first to check the walkway fits."},
+    grayquartz:{img:"https://southernremodel.net/storage/2026/12/belton-drive-white-quartz-corner.webp",alt:"Glossy gray flat-front cabinets with slim black pulls and white quartz wrapping the corner beside the range",title:"Glossy gray + white quartz",note:"From Belton Drive: flat-front glossy gray cabinets, slim black pulls and white quartz that wraps the corner beside the range — the same finish shown across the U-shaped kitchen above."},
+    whiteshaker:{img:"https://southernremodel.net/storage/2023/06/20220717_182027-scaled-1-768x1024.jpg",alt:"White shaker cabinets, light counters, dark hex tile backsplash and wood-look flooring",title:"White shaker + hex tile",note:"White shaker cabinets, light counters and a dark hex-tile backsplash, with wood-look flooring — from a finished Southern Home kitchen remodel."},
+    navytile:{img:"https://southernremodel.net/storage/2023/06/20221213_170621-scaled-1-768x1024.jpg",alt:"Navy Tile Master Bath with freestanding soaking tub, navy subway tile and frameless glass shower",title:"Navy tile bath",note:"Master bath material, not a kitchen cabinet: navy subway tile, a freestanding soaking tub and a frameless glass shower — from Southern Home's Navy Tile Master Bath."},
+    islandfinish:{img:"https://southernremodel.net/storage/2023/06/20220717_182013-scaled-1-768x1024.jpg",alt:"White island with light counters, sink and pendant lights in the Open Kitchen and Living Remodel",title:"White island + pendants",note:"The island finish from the Open Kitchen & Living Remodel: white island cabinets, light counters and a set of pendant lights over the seating side."}
+  };
+  var pickImg=document.getElementById("pickImg"), pickTitle=document.getElementById("pickTitle"), pickNote=document.getElementById("pickNote");
+  var pickBtns=document.querySelectorAll(".pickBtn");
+  if(pickImg&&pickTitle&&pickNote&&pickBtns.length){
+    pickBtns.forEach(function(btn){
+      btn.addEventListener("click",function(){
+        var key=btn.getAttribute("data-pick"), kind=btn.getAttribute("data-kind"), item=PICK[key]; if(!item)return;
+        pickBtns.forEach(function(x){ if(x.getAttribute("data-kind")===kind){x.classList.remove("active");x.setAttribute("aria-pressed","false");} });
+        btn.classList.add("active"); btn.setAttribute("aria-pressed","true");
+        pickImg.classList.add("swap");
+        setTimeout(function(){
+          pickImg.src=item.img; pickImg.alt=item.alt; pickTitle.textContent=item.title; pickNote.textContent=item.note;
+          pickImg.classList.remove("swap");
+        }, reduced&&reduced.matches?0:170);
+      });
+    });
+  }
+}catch(e){}
+try{
+  var baStage=document.getElementById("baStage"), baBefore=document.getElementById("baBeforeImg"), baHandle=document.getElementById("baHandle"), baRange=document.getElementById("baRange");
+  if(baStage&&baBefore&&baHandle&&baRange){
+    baStage.classList.add("ba-live");
+    function setBA(v){
+      v=Math.max(0,Math.min(100,v));
+      baBefore.style.clipPath="inset(0 "+(100-v)+"% 0 0)";
+      baHandle.style.left=v+"%";
+      if(document.activeElement!==baRange)baRange.value=v;
+    }
+    baRange.addEventListener("input",function(){setBA(parseInt(baRange.value,10)||50);});
+    var baDrag=false;
+    function baFromEvent(ev){
+      var r=baStage.getBoundingClientRect(); if(!r.width)return;
+      setBA(((ev.clientX-r.left)/r.width)*100);
+    }
+    baStage.addEventListener("pointerdown",function(ev){baDrag=true;try{baStage.setPointerCapture(ev.pointerId);}catch(e){} baFromEvent(ev);});
+    baStage.addEventListener("pointermove",function(ev){if(baDrag)baFromEvent(ev);});
+    ["pointerup","pointercancel"].forEach(function(t){baStage.addEventListener(t,function(){baDrag=false;});});
+    setBA(50);
+  }
+}catch(e){}
+try{
+  var galPills=document.querySelectorAll(".galPill"), galCards=document.querySelectorAll(".galCard");
+  if(galPills.length&&galCards.length){
+    galPills.forEach(function(pill){
+      pill.addEventListener("click",function(){
+        var f=pill.getAttribute("data-filter");
+        galPills.forEach(function(x){x.classList.remove("active");x.setAttribute("aria-pressed","false");});
+        pill.classList.add("active"); pill.setAttribute("aria-pressed","true");
+        galCards.forEach(function(card){
+          var show=(f==="all"||card.getAttribute("data-cat")===f);
+          card.classList.toggle("hide",!show);
+        });
+      });
+    });
+  }
 }catch(e){}
 try{
   var form=document.getElementById("miniForm");
