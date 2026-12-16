@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Southern Home Remodeling — Kitchen Designer Preview | Arlington, TX</title>
+<title>Southern Home Remodeling — Kitchen Remodel Preview | Arlington, TX</title>
 <link rel="icon" href="data:,">
-<meta name="description" content="Design your kitchen live, see a rough price range instantly, and browse real Southern Home Remodeling projects in Arlington and DFW.">
+<meta name="description" content="See a rough kitchen price range with simple taps, call Southern Home Remodeling, and browse real projects in Arlington and DFW.">
 <style>
 :root{
  --cream:#f6efe3; --alabaster:#fdfaf3; --sand:#efe6d4; --espresso:#2e2118; --espresso2:#3b2c20;
@@ -101,7 +101,6 @@ section{padding:62px 0}
 h2{font-size:clamp(30px,4vw,46px);line-height:1.06;margin:0 0 12px;color:var(--espresso)}
 .sub{color:var(--muted);max-width:720px;margin:0 0 28px;font-size:16px}
 .card{background:var(--alabaster);border:1px solid var(--hair);border-radius:var(--radius);box-shadow:var(--shadow)}
-.designer{display:grid;grid-template-columns:320px 1fr 300px;gap:18px;align-items:start}
 .panel{padding:22px}.panel h3{margin:0 0 6px;font-size:16px;color:var(--espresso);font-family:Georgia,serif;font-size:19px}
 .panel p{color:var(--muted);font-size:14px;margin:0 0 16px}
 .groupLabel{font-size:11px;font-weight:900;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin:20px 0 10px}
@@ -115,7 +114,6 @@ h2{font-size:clamp(30px,4vw,46px);line-height:1.06;margin:0 0 12px;color:var(--e
 .sw i{display:block;width:100%;height:36px;border-radius:10px;margin-bottom:7px;border:1px solid rgba(59,44,32,.14);box-shadow:inset 0 1px 3px rgba(255,255,255,.55)}
 .sw:hover{border-color:var(--hair2);transform:translateY(-1px)}
 .sw.active{border-color:var(--amber);background:linear-gradient(180deg,#fffaf0,#fbf0d8);box-shadow:0 0 0 2px var(--alabaster),0 0 0 4.5px var(--amber),var(--shadowSm)}
-.canvasWrap{padding:24px}
 .stageTitle{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 .stageTitle b{font-size:18px;font-family:Georgia,serif;color:var(--espresso)}
 .liveTag{color:#6b4d14;background:var(--amberSoft);border:1px solid var(--hair2);border-radius:999px;padding:6px 12px;font-size:12px;font-weight:900}
@@ -151,8 +149,6 @@ label{font-weight:800;font-size:14px;display:block;margin:16px 0 7px;color:var(-
 .step h3{margin:0 0 8px;font-family:Georgia,serif;color:var(--espresso)} .step p{color:var(--muted);margin:0;font-size:14px}
 /* accordions */
 .acc{background:var(--alabaster);border:1px solid var(--hair);border-radius:18px;margin-bottom:10px;overflow:hidden;box-shadow:var(--shadowSm)}
-.accBtn{width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;background:none;border:0;padding:18px 20px;font:inherit;font-weight:850;cursor:pointer;text-align:left;color:var(--espresso);font-size:16px}
-.accBtn .chev{flex:0 0 auto;width:30px;height:30px;border-radius:50%;border:1px solid var(--hair2);display:grid;place-items:center;color:var(--amber2);font-size:16px;line-height:1;transition:transform .32s ease-out,background .32s ease-out;background:#fffdf8}
 .acc.open .chev{transform:rotate(45deg);background:var(--amberSoft)}
 .accPanel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .34s ease-out}
 .acc.open .accPanel{grid-template-rows:1fr}
@@ -176,7 +172,7 @@ footer b{color:#fdf6e9} footer a{color:#e8c07a}
 .reveal{opacity:1;transform:none}
 html.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease-out,transform .55s ease-out;will-change:transform,opacity}
 html.js .reveal.in{opacity:1;transform:translateY(0)}
-@media(max-width:980px){.designer{grid-template-columns:1fr}.priceBox{position:static}.grid3,.steps{grid-template-columns:1fr 1fr}.heroGrid,.formGrid{grid-template-columns:1fr}.navlinks{display:none}}
+@media(max-width:980px){.priceBox{position:static}.grid3,.steps{grid-template-columns:1fr 1fr}.heroGrid,.formGrid{grid-template-columns:1fr}.navlinks{display:none}}
 @media(max-width:600px){
  .grid3,.steps{grid-template-columns:1fr}.heroImg img{height:200px}section{padding:42px 0}
  .heroOuter{padding:10px 8px 2px}
@@ -209,9 +205,31 @@ html.js .reveal.in{opacity:1;transform:translateY(0)}
 @media(prefers-reduced-motion:reduce){
  *{animation:none!important;transition:none!important}html{scroll-behavior:auto}
  .reveal,html.js .reveal{opacity:1;transform:none}#cyclePhrase{opacity:1;transform:none}
- .accPanel{grid-template-rows:1fr}.acc:not(.open) .accPanel{grid-template-rows:0fr}
  .heroVideo{display:none!important}
 }
+
+.btn,.estOpt,.faqItem summary,.floatbar a{min-height:44px}
+.heroBtns .btn{min-height:48px}
+.estimatorGrid{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;align-items:start}
+.estRow{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.estRow.two{grid-template-columns:1fr 1fr}
+.estOpt{border:1.5px solid var(--hair);background:linear-gradient(180deg,#fffdf8,#f8f1e0);border-radius:16px;padding:13px 11px;font-weight:800;cursor:pointer;text-align:left;font-size:14px;color:var(--espresso2);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),var(--shadowSm);transition:border-color .22s ease-out,box-shadow .22s ease-out,background .22s ease-out}
+.estOpt span{display:block;font-size:12px;color:var(--muted);font-weight:600;margin-top:3px;line-height:1.35}
+.estOpt:hover{border-color:var(--hair2)}
+.estOpt.active{border-color:var(--amber);background:linear-gradient(180deg,#fffaf0,#fbf0d8);box-shadow:0 0 0 2px var(--alabaster),0 0 0 4.5px var(--amber),var(--shadowSm)}
+.estOpt.extra{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%}
+.estOpt.extra .state{font-size:12px;font-weight:900;color:var(--muted);flex:none}
+.estOpt.extra.active .state{color:var(--amber2)}
+.callBtn{width:100%;margin-top:18px}
+.faqItem{background:var(--alabaster);border:1px solid var(--hair);border-radius:18px;margin-bottom:10px;overflow:hidden;box-shadow:var(--shadowSm)}
+.faqItem summary{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 20px;font-weight:850;cursor:pointer;color:var(--espresso);font-size:16px;list-style:none}
+.faqItem summary::-webkit-details-marker{display:none}
+.faqItem .chev{flex:0 0 auto;width:30px;height:30px;border-radius:50%;border:1px solid var(--hair2);display:grid;place-items:center;color:var(--amber2);font-size:16px;line-height:1;background:#fffdf8;transition:transform .25s ease-out,background .25s ease-out}
+.faqItem[open] .chev{transform:rotate(45deg);background:var(--amberSoft)}
+.faqItem p{color:var(--muted);margin:0;padding:0 20px 19px}
+.projTry{min-height:44px}
+@media(max-width:980px){.estimatorGrid{grid-template-columns:1fr}}
+@media(max-width:600px){.estRow{grid-template-columns:1fr}.estRow.two{grid-template-columns:1fr 1fr}}
 </style><noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript></head>
 <body>
 <div class="heroOuter"><div class="wrap heroWrap">
@@ -226,79 +244,72 @@ html.js .reveal.in{opacity:1;transform:translateY(0)}
 </div>
 <div class="heroTopBtns">
 <a class="iconBtn" href="#projects" aria-label="View Southern Home projects"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.6" fill="currentColor" stroke="none"/><path d="M3 17l5-4 4 3 3-2 6 4"/></svg></a>
-<a class="iconBtn" href="#designer" aria-label="Open the kitchen designer"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></a>
+<a class="iconBtn" href="#estimator" aria-label="Open the simple price estimator"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></a>
 </div>
 </div>
 <div class="heroCopy">
 <h1>Design your kitchen.<br><span id="cyclePhrase">See the price first.</span></h1>
 <p class="heroLede">Custom kitchens and bathrooms designed and built in Arlington. We handle the layout, cabinetry and finishes — see your plan and rough price before anyone visits.</p>
-<div class="heroBtns"><a class="btn" href="#designer">Design my kitchen →</a><a class="btn glass" href="#projects">Our styles</a></div>
-<a class="exploreFinishesM" href="#designer"><span class="finishDots"><i class="fd1"></i><i class="fd2"></i><i class="fd3"></i></span>Explore finishes →</a>
+<div class="heroBtns"><a class="btn" href="#estimator">Design my kitchen →</a><a class="btn glass" href="#projects">Our styles</a></div>
+<a class="exploreFinishesM" href="#estimator"><span class="finishDots"><i class="fd1"></i><i class="fd2"></i><i class="fd3"></i></span>Explore finishes →</a>
 <div class="ratingRow"><span class="stars" aria-hidden="true">★★★★★</span><span>4.8 on Google · 69 reviews</span></div>
 </div>
-<a class="exploreFinishes" href="#designer"><span class="finishDots"><i class="fd1"></i></span>Explore finishes →</a>
+<a class="exploreFinishes" href="#estimator"><span class="finishDots"><i class="fd1"></i></span>Explore finishes →</a>
 </section>
-<div class="heroStats reveal"><span><b>64</b> Kitchen combinations to try in 3D</span><i>·</i><span><b>4</b> Kitchen layouts</span><i>·</i><span><b>16</b> Finish pairings</span></div>
+<div class="heroStats reveal"><span><b>3</b> Kitchen sizes to tap</span><i>·</i><span><b>2</b> Finish options</span><i>·</i><span><b>Instant</b> rough price range</span></div>
 <div class="tagRow reveal">
 <span class="tagPill"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 12h16M12 4v16"/></svg>Custom cabinetry</span>
-<span class="tagPill"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 2.5 21 7v10l-9 4.5L3 17V7l9-4.5Z"/><path d="M3 7l9 4.5L21 7M12 11.5V21"/></svg>Free 3D walk-through</span>
+<span class="tagPill"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 2.5 21 7v10l-9 4.5L3 17V7l9-4.5Z"/><path d="M3 7l9 4.5L21 7M12 11.5V21"/></svg>Free in-home estimate</span>
 <span class="tagPill"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>Custom spaces</span>
 <span class="tagPill"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12V4h8l9 9-8 8-9-9Z"/><circle cx="8" cy="9" r="1.4" fill="currentColor" stroke="none"/></svg>Built to order</span>
 </div>
-<div class="statCards reveal" aria-label="Kitchen designer options at a glance">
-<div class="statTall"><span class="statIcon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 2.5 21 7v10l-9 4.5L3 17V7l9-4.5Z"/><path d="M3 7l9 4.5L21 7M12 11.5V21"/></svg></span><span class="bigNum">64</span><span class="statLab">Kitchen combinations to try in 3D</span></div>
+<div class="statCards reveal" aria-label="Simple estimator options at a glance">
+<div class="statTall"><span class="statIcon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 2.5 21 7v10l-9 4.5L3 17V7l9-4.5Z"/><path d="M3 7l9 4.5L21 7M12 11.5V21"/></svg></span><span class="bigNum">3</span><span class="statLab">Kitchen sizes to tap</span></div>
 <div class="statStack">
-<div class="statMini"><span class="bigNum">4</span><span class="statLab">Kitchen layouts</span></div>
-<div class="statMini"><span class="bigNum">16</span><span class="statLab">Finish pairings</span></div>
+<div class="statMini"><span class="bigNum">2</span><span class="statLab">Finish options</span></div>
+<div class="statMini"><span class="bigNum">Instant</span><span class="statLab">Rough price range</span></div>
 </div></div>
 </div></div>
 <section id="projects"><div class="wrap">
 <p class="eyebrowRow reveal"><span class="dot"></span> WHAT WE DO</p>
 <h2 class="reveal">Every part of your kitchen.</h2>
-<p class="sub reveal">From keeping the sink under the window to ceiling-height cabinets and a new island — every part is planned in the designer below before work starts.</p>
+<p class="sub reveal">From keeping the sink under the window to ceiling-height cabinets and a new island — every part is planned with you before work starts — tap the simple estimator below for a rough price.</p>
 <div class="projRail reveal">
-<article class="projCard"><div class="projMedia"><img src="https://southernremodel.net/storage/2026/12/belton-drive-kitchen-after.webp" alt="Finished U-shaped Belton Drive kitchen with gray cabinets and black range"><span class="projNum">01</span><span class="projTag">Design | Installation</span></div><div class="projMeta"><h3>Belton Drive kitchen</h3><a class="projTry" href="#designer">Try in 3D →</a></div><p>1980 kitchen updated with ceiling-height cabinets and white quartz. The U-shaped layout and sink stayed under the window.</p></article>
-<article class="projCard"><div class="projMedia"><img src="https://southernremodel.net/storage/2023/06/20220717_182027-scaled-1-768x1024.jpg" alt="Open kitchen and living remodel with white cabinets and a new island"><span class="projNum">02</span><span class="projTag">Design | Installation</span></div><div class="projMeta"><h3>Open kitchen &amp; living</h3><a class="projTry" href="#designer">Try in 3D →</a></div><p>White cabinets, stainless appliances and a new island tied into dining and living with wood-look flooring.</p></article>
-<article class="projCard"><div class="projMedia"><img src="https://southernremodel.net/storage/2023/06/20221213_170621-scaled-1-768x1024.jpg" alt="Navy tile master bathroom with freestanding tub by Southern Home Remodeling"><span class="projNum">03</span><span class="projTag">Bathroom | Remodel</span></div><div class="projMeta"><h3>Navy tile master bath</h3><a class="projTry" href="#designer">Try in 3D →</a></div><p>Freestanding tub, frameless glass shower and double vanity with lit mirrors.</p></article>
-<article class="projCard"><div class="projMedia"><img src="https://southernremodel.net/storage/2026/12/belton-drive-kitchen-quartz-counters.webp" alt="Gray flat-front cabinets and white quartz counters in a remodeled U-shaped kitchen by Southern Home Remodeling"><span class="projNum">04</span><span class="projTag">Kitchen | Quartz</span></div><div class="projMeta"><h3>Belton quartz counters</h3><a class="projTry" href="#designer">Try in 3D →</a></div><p>Gray flat-front cabinets, white quartz and ceiling-height storage in the same Belton Drive remodel.</p></article>
+<article class="projCard"><div class="projMedia"><img src="https://southernremodel.net/storage/2026/12/belton-drive-kitchen-after.webp" alt="Finished U-shaped Belton Drive kitchen with gray cabinets and black range"><span class="projNum">01</span><span class="projTag">Design | Installation</span></div><div class="projMeta"><h3>Belton Drive kitchen</h3><a class="projTry" href="#estimator">Estimate yours →</a></div><p>1980 kitchen updated with ceiling-height cabinets and white quartz. The U-shaped layout and sink stayed under the window.</p></article>
+<article class="projCard"><div class="projMedia"><img src="https://southernremodel.net/storage/2023/06/20220717_182027-scaled-1-768x1024.jpg" alt="Open kitchen and living remodel with white cabinets and a new island"><span class="projNum">02</span><span class="projTag">Design | Installation</span></div><div class="projMeta"><h3>Open kitchen &amp; living</h3><a class="projTry" href="#estimator">Estimate yours →</a></div><p>White cabinets, stainless appliances and a new island tied into dining and living with wood-look flooring.</p></article>
+<article class="projCard"><div class="projMedia"><img src="https://southernremodel.net/storage/2023/06/20221213_170621-scaled-1-768x1024.jpg" alt="Navy tile master bathroom with freestanding tub by Southern Home Remodeling"><span class="projNum">03</span><span class="projTag">Bathroom | Remodel</span></div><div class="projMeta"><h3>Navy tile master bath</h3><a class="projTry" href="#estimator">Estimate yours →</a></div><p>Freestanding tub, frameless glass shower and double vanity with lit mirrors.</p></article>
+<article class="projCard"><div class="projMedia"><img src="https://southernremodel.net/storage/2026/12/belton-drive-kitchen-quartz-counters.webp" alt="Gray flat-front cabinets and white quartz counters in a remodeled U-shaped kitchen by Southern Home Remodeling"><span class="projNum">04</span><span class="projTag">Kitchen | Quartz</span></div><div class="projMeta"><h3>Belton quartz counters</h3><a class="projTry" href="#estimator">Estimate yours →</a></div><p>Gray flat-front cabinets, white quartz and ceiling-height storage in the same Belton Drive remodel.</p></article>
 </div></div></section>
 
-<section id="designer"><div class="wrap">
-<h2 class="reveal">Your kitchen, building live</h2>
-<p class="sub reveal">Tap a layout, cabinet finish and benchtop. The plan redraws instantly — just like sketching it at our first visit, before any obligation.</p>
-<div class="designer">
-<div class="card panel reveal"><h3>Design choices</h3><p>Every change updates the plan and the rough price guide.</p>
-<div class="groupLabel">Layout</div><div class="chips" id="layouts">
-<button class="chip" data-layout="island">Island</button><button class="chip active" data-layout="lshape">L-Shaped</button><button class="chip" data-layout="ushape">U-Shaped</button><button class="chip" data-layout="galley">Galley</button></div>
-<div class="groupLabel">Cabinet finish</div><div class="swatches" id="finishes">
-<button class="sw" data-finish="white"><i style="background:#f4f1ea"></i>White Shaker</button>
-<button class="sw active" data-finish="gray"><i style="background:#8b96a5"></i>Gray Flat-Front</button>
-<button class="sw" data-finish="oak"><i style="background:#c69a68"></i>Natural Oak</button>
-<button class="sw" data-finish="navy"><i style="background:#24365e"></i>Navy</button></div>
-<div class="groupLabel">Benchtop</div><div class="swatches" id="benches">
-<button class="sw active" data-bench="quartz"><i style="background:#f7f4ee"></i>White Quartz</button>
-<button class="sw" data-bench="marble"><i style="background:#e9e6df"></i>Calacatta Look</button>
-<button class="sw" data-bench="butcher"><i style="background:#b07a45"></i>Butcher Block</button>
-<button class="sw" data-bench="black"><i style="background:#22252b"></i>Black Granite</button></div>
-<label for="len">Cabinet run length <span id="lenOut" style="color:var(--amber2)">12 ft</span></label>
-<input id="len" type="range" min="8" max="20" step="1" value="12">
-<label for="pendants">Pendant lights over island <span id="pendOut" style="color:var(--amber2)">2</span></label>
-<input id="pendants" type="range" min="0" max="4" step="1" value="2">
-<div class="toggle"><div>Full pantry cabinet<small>Extra storage, floor to ceiling</small></div><input id="pantry" type="checkbox"></div>
+<section id="estimator"><div class="wrap">
+<h2 class="reveal">Tap a few options. See a rough price.</h2>
+<p class="sub reveal">Simple and instant — no drawing and nothing to drag. Pick your kitchen size and finish, tap any extras you want, and the rough range updates. Your exact price is a written quote after an in-home visit.</p>
+<div class="estimatorGrid">
+<div class="card panel reveal"><h3>Your kitchen</h3><p>Tap one size, one finish, and any extras.</p>
+<div class="groupLabel">Kitchen size</div>
+<div class="estRow" id="estSizes" role="group" aria-label="Kitchen size">
+<button type="button" class="estOpt" data-size="small" aria-pressed="false"><b>Small</b><span>Cozy kitchen refresh</span></button>
+<button type="button" class="estOpt active" data-size="medium" aria-pressed="true"><b>Medium</b><span>Most family kitchens</span></button>
+<button type="button" class="estOpt" data-size="large" aria-pressed="false"><b>Large</b><span>Big kitchen, island space</span></button>
 </div>
-
-<div class="card canvasWrap reveal"><div class="stageTitle"><b id="stageName">L-Shaped Kitchen</b><span class="liveTag">● Building live</span></div>
-<svg id="plan" viewBox="0 0 640 420" role="img" aria-label="Top-down kitchen plan that updates with your choices"></svg>
-<p style="color:var(--muted);font-size:13px;margin:14px 0 0">Top-down concept plan. Sink, range and fridge positions are confirmed together on your in-home visit — layouts can be adjusted to your room.</p></div>
-
-<div class="priceBox reveal" id="priceguide"><div class="label">Rough price range</div><div class="priceNum" id="priceRange">$—</div><div class="priceNote">Instant guide only. Your final price is a written, itemized quote after we see the space — no obligation.</div>
-<div class="breakdown"><div class="row"><span>Cabinets (<span id="bdFinish">Gray Flat-Front</span>)</span><b id="bdCab">$0</b></div>
-<div class="row"><span>Benchtop (<span id="bdBench">White Quartz</span>)</span><b id="bdTop">$0</b></div>
-<div class="row"><span>Pantry</span><b id="bdPantry">$0</b></div><div class="row"><span>Pendant lights</span><b id="bdPend">$0</b></div>
-<div class="row total"><span>Guide total</span><span id="bdTotal">$0</span></div></div>
-<button class="btn" id="saveBtn" style="width:100%;margin-top:20px">Save My Plan</button>
-<p id="saveMsg" style="font-size:13px;color:#e8c07a;min-height:20px;margin:10px 0 0"></p></div>
+<div class="groupLabel">Finish</div>
+<div class="estRow two" id="estFinishes" role="group" aria-label="Finish">
+<button type="button" class="estOpt active" data-finish="standard" aria-pressed="true"><b>Standard</b><span>Clean, durable choices</span></button>
+<button type="button" class="estOpt" data-finish="premium" aria-pressed="false"><b>Premium</b><span>Upgraded finishes</span></button>
+</div>
+<div class="groupLabel">Extras — only if you want them</div>
+<button type="button" class="estOpt extra" id="extraPantry" aria-pressed="false"><span><b>Full pantry cabinet</b><span style="display:block">Extra storage, floor to ceiling</span></span><span class="state">Add</span></button>
+<button type="button" class="estOpt extra" id="extraPendants" aria-pressed="false" style="margin-top:9px"><span><b>Pendant lights</b><span style="display:block">A set over the island or table</span></span><span class="state">Add</span></button>
+</div>
+<div class="priceBox reveal" id="priceguide"><div class="label">Rough price range</div><div class="priceNum" id="estRange">$28,000 – $45,000</div><div class="priceNote" id="estSummary">Medium kitchen · Standard finish</div>
+<div class="breakdown"><div class="row"><span>Base kitchen</span><b id="estBase">$28,000 – $45,000</b></div>
+<div class="row"><span>Finish upgrade</span><b id="estFinishCost">$0</b></div>
+<div class="row"><span>Extras</span><b id="estExtrasCost">$0</b></div>
+<div class="row total"><span>Rough range</span><span id="estTotal">$28,000 – $45,000</span></div></div>
+<a class="btn callBtn" href="tel:+18173309499">Call (817) 330-9499</a>
+<div class="priceNote" style="margin-top:10px">Free in-home estimate · Arlington &amp; DFW</div></div>
 </div></div></section>
+
 
 <section id="steps"><div class="wrap"><h2 class="reveal">After you enquire</h2><p class="sub reveal">Simple, written, and no pressure — the same steps Southern Home already promises Arlington homeowners.</p>
 <div class="steps">
@@ -310,7 +321,7 @@ html.js .reveal.in{opacity:1;transform:translateY(0)}
 
 <section id="estimate"><div class="wrap formGrid">
 <div class="reveal"><h2>Start with just three fields</h2><p class="sub">Name, email and a short message is enough to start. Address and phone can follow once we reply — shorter forms get more real enquiries.</p>
-<div class="note"><b>Preview note:</b> this is a design concept page. The button below shows how a saved plan reads — it does not send anything. To reach Southern Home today, call (817) 330-9499 or email info@southernremodel.net.</div></div>
+<div class="note"><b>Preview note:</b> this is a design concept page. The short form below is a concept only — it does not send anything. To reach Southern Home today, <a href="tel:+18173309499">call (817) 330-9499</a> or email info@southernremodel.net.</div></div>
 <form class="card panel reveal" id="miniForm">
 <label for="nm">Your name</label><input id="nm" type="text" placeholder="e.g. Jordan Smith" autocomplete="name">
 <label for="em">Email</label><input id="em" type="email" placeholder="you@example.com" autocomplete="email">
@@ -321,121 +332,124 @@ html.js .reveal.in{opacity:1;transform:translateY(0)}
 
 <section id="faq"><div class="wrap" style="max-width:840px">
 <h2 class="reveal">Questions homeowners ask</h2>
-<div class="acc reveal"><button class="accBtn" aria-expanded="false">How much does a kitchen remodel cost?<span class="chev" aria-hidden="true">+</span></button><div class="accPanel"><div class="accPanelInner"><p>It depends on cabinet length, benchtop, layout changes and finishes. Use the live guide above for a rough range, then we provide a free, written, itemized quote after seeing your space.</p></div></div></div>
-<div class="acc reveal"><button class="accBtn" aria-expanded="false">Can I keep my current layout?<span class="chev" aria-hidden="true">+</span></button><div class="accPanel"><div class="accPanelInner"><p>Often, yes. On the Belton Drive project we kept the U-shaped layout and sink position, and gained storage by taking cabinets to the ceiling.</p></div></div></div>
-<div class="acc reveal"><button class="accBtn" aria-expanded="false">Do you only work in Arlington?<span class="chev" aria-hidden="true">+</span></button><div class="accPanel"><div class="accPanelInner"><p>We serve Arlington and nearby Tarrant County / DFW communities including Fort Worth, Mansfield, Burleson, Keller and others.</p></div></div></div>
-<div class="acc reveal"><button class="accBtn" aria-expanded="false">What warranty do we get?<span class="chev" aria-hidden="true">+</span></button><div class="accPanel"><div class="accPanelInner"><p>Every project includes a 12-month standard workmanship warranty, with work built to the agreed scope.</p></div></div></div>
+<details class="faqItem reveal"><summary>How much does a kitchen remodel cost?<span class="chev" aria-hidden="true">+</span></summary><p>It depends on kitchen size, layout changes and finishes. Tap the simple estimator above for a rough range, then we provide a free, written, itemized quote after seeing your space.</p></details>
+<details class="faqItem reveal"><summary>Can I keep my current layout?<span class="chev" aria-hidden="true">+</span></summary><p>Often, yes. On the Belton Drive project we kept the U-shaped layout and sink position, and gained storage by taking cabinets to the ceiling.</p></details>
+<details class="faqItem reveal"><summary>Do you only work in Arlington?<span class="chev" aria-hidden="true">+</span></summary><p>We serve Arlington and nearby Tarrant County / DFW communities including Fort Worth, Mansfield, Burleson, Keller and others.</p></details>
+<details class="faqItem reveal"><summary>What warranty do we get?<span class="chev" aria-hidden="true">+</span></summary><p>Every project includes a 12-month standard workmanship warranty, with work built to the agreed scope.</p></details>
 </div></section>
+
 
 <footer><div class="wrap footGrid"><div><b>Southern Home Remodeling</b><br>1611 W Sanford St, Arlington, TX 76012<br>Owner-run since 2011 · Mon–Sat 8 AM–6 PM</div>
 <div><b>Contact</b><br><a href="tel:+18173309499">(817) 330-9499</a><br><a href="mailto:info@southernremodel.net">info@southernremodel.net</a></div>
 <div style="max-width:340px">Concept redesign preview built from Southern Home Remodeling's own project photos at southernremodel.net/projects/. Rough prices are guides only, not quotes.</div></div></footer>
 
 <nav class="floatbar" aria-label="Quick actions">
-<a href="#designer">Design</a><a href="#priceguide" class="hideS">Price guide</a><a href="#projects" class="hideS">Projects</a><a href="#faq">FAQ</a><a class="cta" href="#designer">Design my kitchen →</a>
+<a href="#estimator" class="hideS">Estimate</a><a href="#priceguide" class="hideS">Price guide</a><a href="#projects" class="hideS">Projects</a><a href="#faq">FAQ</a><a href="tel:+18173309499">Call</a><a class="cta" href="#estimator">Design my kitchen →</a>
 </nav>
 
 <script>
-const FINISH={white:{name:'White Shaker',cab:'#ddd6c8',door:'#f4f1ea',rate:650},gray:{name:'Gray Flat-Front',cab:'#7d8898',door:'#8b96a5',rate:720},oak:{name:'Natural Oak',cab:'#b08252',door:'#c69a68',rate:760},navy:{name:'Navy',cab:'#1d2c4e',door:'#24365e',rate:740}};
-const BENCH={quartz:{name:'White Quartz',top:'#f7f4ee',rate:95},marble:{name:'Calacatta Look',top:'#e9e6df',rate:115},butcher:{name:'Butcher Block',top:'#c08a52',rate:70},black:{name:'Black Granite',top:'#2a2e35',rate:105}};
-const LAYOUTS={island:'Island Kitchen',lshape:'L-Shaped Kitchen',ushape:'U-Shaped Kitchen',galley:'Galley Kitchen'};
-let state={layout:'lshape',finish:'gray',bench:'quartz'};
-const plan=document.getElementById('plan');
-const money=n=>'$'+(Math.round(n/10)*10).toLocaleString('en-US');
-const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
-function rect(x,y,w,h,cls,delay,rx){rx=rx||10;return '<rect class="pop" x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+(cls==='cab'?FINISH[state.finish].cab:cls==='bench'?BENCH[state.bench].top:'#fff')+'" stroke="rgba(59,44,32,.16)" style="animation-delay:'+delay+'ms"/>'}
-function label(txt,x,y){return '<text x="'+x+'" y="'+y+'" font-size="13" font-weight="700" fill="#7d6c59" text-anchor="middle">'+txt+'</text>'}
-function draw(){
- const F=FINISH[state.finish],B=BENCH[state.bench];let s='',d=0;const add=function(x,y,w,h,c){s+=rect(x,y,w,h,c,d);d+=60};
- s+='<rect x="20" y="20" width="600" height="380" rx="18" fill="none" stroke="#e3d6bd" stroke-dasharray="6 6"/>';
- if(state.layout==='lshape'){add(60,50,300,44,'cab');add(60,50,300,16,'bench');add(60,50,44,210,'cab');add(60,50,16,210,'bench');add(360,50,90,44,'cab');s+=label('RANGE',405,78);add(170,50,90,44,'cab');s+=label('SINK · WINDOW',215,132);add(450,50,110,44,'cab');s+=label('FRIDGE',505,78);}
- if(state.layout==='ushape'){add(60,50,520,44,'cab');add(60,50,520,16,'bench');add(60,50,44,260,'cab');add(60,50,16,260,'bench');add(536,50,44,260,'cab');add(564,50,16,260,'bench');s+=label('RANGE',320,78);s+=label('FRIDGE',92,190);s+=label('SINK · WINDOW',548,190);}
- if(state.layout==='galley'){add(90,60,460,44,'cab');add(90,60,460,16,'bench');add(90,316,460,44,'cab');add(90,344,460,16,'bench');s+=label('SINK',200,132);s+=label('RANGE',440,132);s+=label('FRIDGE',320,296);}
- if(state.layout==='island'){add(60,50,520,44,'cab');add(60,50,520,16,'bench');s+=label('SINK · WINDOW',320,132);add(360,50,90,44,'cab');s+=label('RANGE',405,78);add(480,50,100,44,'cab');s+=label('FRIDGE',530,78);add(170,220,300,86,'cab');add(158,208,324,110,'bench');s+=label('ISLAND',320,272);}
- if(document.getElementById('pantry').checked){add(560,300,56,90,'cab');s+=label('PANTRY',588,350);}
- const p=+document.getElementById('pendants').value;
- for(let i=0;i<p;i++){const x=200+i*(state.layout==='island'?90:60);s+='<circle class="pop" cx="'+x+'" cy="205" r="13" fill="#bf8335" stroke="#fffdf8" stroke-width="3" style="animation-delay:'+(450+i*80)+'ms"/>'}
- plan.innerHTML=s;document.getElementById('stageName').textContent=LAYOUTS[state.layout]+' — '+F.name+' · '+B.name;
-}
-let shown={low:0,high:0,cab:0,top:0,pan:0,pend:0,total:0};
-let animId=null;
-function animateNums(target){
- const from=Object.assign({},shown);const t0=performance.now();const dur=reduced.matches?0:520;
- if(animId)cancelAnimationFrame(animId);
- function tick(t){
-   const k=dur===0?1:Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3);
-   const cur={};Object.keys(target).forEach(key=>{cur[key]=from[key]+(target[key]-from[key])*e});
-   document.getElementById('priceRange').textContent=money(cur.low)+' – '+money(cur.high);
-   document.getElementById('bdCab').textContent=money(cur.cab);
-   document.getElementById('bdTop').textContent=money(cur.top);
-   document.getElementById('bdPantry').textContent=money(cur.pan);
-   document.getElementById('bdPend').textContent=money(cur.pend);
-   document.getElementById('bdTotal').textContent=money(cur.total);
-   if(k<1){animId=requestAnimationFrame(tick)}else{shown=Object.assign({},target)}
- }
- animId=requestAnimationFrame(tick);
-}
-function update(){
- draw();const len=+document.getElementById('len').value,p=+document.getElementById('pendants').value,pan=document.getElementById('pantry').checked?1900:0;
- document.getElementById('lenOut').textContent=len+' ft';document.getElementById('pendOut').textContent=p;
- const cab=len*FINISH[state.finish].rate*(state.layout==='island'?1.12:state.layout==='galley'?1.05:1),top=len*2.2*BENCH[state.bench].rate,pend=p*450,total=cab+top+pan+pend;
- document.getElementById('bdFinish').textContent=FINISH[state.finish].name;document.getElementById('bdBench').textContent=BENCH[state.bench].name;
- animateNums({low:total*.85,high:total*1.25,cab:cab,top:top,pan:pan,pend:pend,total:total});
-}
-document.querySelectorAll('#layouts .chip').forEach(function(b){b.onclick=function(){document.querySelectorAll('#layouts .chip').forEach(function(x){x.classList.remove('active')});b.classList.add('active');state.layout=b.dataset.layout;update()}});
-document.querySelectorAll('#finishes .sw').forEach(function(b){b.onclick=function(){document.querySelectorAll('#finishes .sw').forEach(function(x){x.classList.remove('active')});b.classList.add('active');state.finish=b.dataset.finish;update()}});
-document.querySelectorAll('#benches .sw').forEach(function(b){b.onclick=function(){document.querySelectorAll('#benches .sw').forEach(function(x){x.classList.remove('active')});b.classList.add('active');state.bench=b.dataset.bench;update()}});
-['len','pendants','pantry'].forEach(function(id){document.getElementById(id).addEventListener('input',update)});
-document.getElementById('saveBtn').onclick=function(){const n=(document.getElementById('nm').value||'').trim();document.getElementById('saveMsg').textContent=(n?n+', ':'')+'plan saved: '+LAYOUTS[state.layout]+', '+FINISH[state.finish].name+', '+BENCH[state.bench].name+' — '+document.getElementById('priceRange').textContent+' guide.';document.getElementById('msg').value='I designed a '+LAYOUTS[state.layout]+' ('+FINISH[state.finish].name+', '+BENCH[state.bench].name+') in your preview. Guide: '+document.getElementById('priceRange').textContent+'. ';};
-document.getElementById('miniForm').onsubmit=function(e){e.preventDefault();const n=document.getElementById('nm').value.trim(),em=document.getElementById('em').value.trim();document.getElementById('formMsg').textContent=(!n||!em)?'Add your name and email — that is all this short form needs.':'Preview ready, '+(n.split(' ')[0])+'. In the live version this would send only Name, Email and Message.'};
-/* accordions: smooth height + icon */
-document.querySelectorAll('.accBtn').forEach(function(btn){
- btn.addEventListener('click',function(){
-   const acc=btn.parentElement;const open=acc.classList.toggle('open');btn.setAttribute('aria-expanded',open?'true':'false');
- });
-});
-/* hero video: static poster under reduced motion (CSS also hides the video) */
-(function(){var hv=document.querySelector('.heroVideo');if(hv&&reduced.matches){hv.removeAttribute('autoplay');hv.pause()}})();
-/* hero cycle/crossfade, gentle ease-out; static when reduced motion */
 (function(){
- if(reduced.matches)return;
- const phrases=['See the price first.','Watch it build live.','With a clear guide price.','Before anyone visits.'];
- const el=document.getElementById('cyclePhrase');if(!el)return;let i=0;
- setInterval(function(){
-   el.classList.add('out');
-   setTimeout(function(){i=(i+1)%phrases.length;el.textContent=phrases[i];el.classList.remove('out')},460);
- },3400);
-})();
-/* scroll reveals: progressive enhancement. Content is visible by default in CSS/no-JS.
-   The hidden pre-reveal state (html.js) is added ONLY after the observer is created,
-   so a JS/observer failure can never leave the page blank. */
+"use strict";
+var reduced=null;
+try{reduced=window.matchMedia("(prefers-reduced-motion: reduce)")}catch(e){reduced={matches:false}}
+function money(n){return "$"+Math.round(n).toLocaleString("en-US")}
+try{
+  var BASE={small:{label:"Small kitchen",low:18000,high:28000},medium:{label:"Medium kitchen",low:28000,high:45000},large:{label:"Large kitchen",low:45000,high:75000}};
+  var FINISH={standard:{label:"Standard finish",add:0},premium:{label:"Premium finish",add:6000}};
+  var PANTRY=1800, PENDANTS=900;
+  var state={size:"medium",finish:"standard",pantry:false,pendants:false};
+  var rangeEl=document.getElementById("estRange"), summaryEl=document.getElementById("estSummary"),
+      baseEl=document.getElementById("estBase"), finishEl=document.getElementById("estFinishCost"),
+      extrasEl=document.getElementById("estExtrasCost"), totalEl=document.getElementById("estTotal");
+  function render(){
+    if(!rangeEl||!summaryEl||!baseEl||!finishEl||!extrasEl||!totalEl)return;
+    var b=BASE[state.size], f=FINISH[state.finish];
+    var extras=(state.pantry?PANTRY:0)+(state.pendants?PENDANTS:0);
+    var low=b.low+f.add+extras, high=b.high+f.add+extras;
+    var txt=money(low)+" \u2013 "+money(high);
+    rangeEl.textContent=txt; totalEl.textContent=txt;
+    baseEl.textContent=money(b.low)+" \u2013 "+money(b.high);
+    finishEl.textContent=f.add?("+"+money(f.add)):"$0";
+    extrasEl.textContent=extras?("+"+money(extras)):"$0";
+    var parts=[b.label,f.label];
+    if(state.pantry)parts.push("pantry cabinet");
+    if(state.pendants)parts.push("pendant lights");
+    summaryEl.textContent=parts.join(" \u00b7 ");
+  }
+  function wireGroup(id,attr,key){
+    var group=document.getElementById(id); if(!group)return;
+    var btns=group.querySelectorAll("button");
+    btns.forEach(function(btn){
+      btn.addEventListener("click",function(){
+        btns.forEach(function(x){x.classList.remove("active");x.setAttribute("aria-pressed","false")});
+        btn.classList.add("active"); btn.setAttribute("aria-pressed","true");
+        state[key]=btn.getAttribute(attr); render();
+      });
+    });
+  }
+  wireGroup("estSizes","data-size","size");
+  wireGroup("estFinishes","data-finish","finish");
+  [["extraPantry","pantry"],["extraPendants","pendants"]].forEach(function(pair){
+    var el=document.getElementById(pair[0]); if(!el)return;
+    el.addEventListener("click",function(){
+      state[pair[1]]=!state[pair[1]];
+      el.classList.toggle("active",state[pair[1]]);
+      el.setAttribute("aria-pressed",state[pair[1]]?"true":"false");
+      var st=el.querySelector(".state"); if(st)st.textContent=state[pair[1]]?"Added":"Add";
+      render();
+    });
+  });
+  render();
+}catch(e){}
+try{
+  var form=document.getElementById("miniForm");
+  if(form){form.addEventListener("submit",function(e){
+    e.preventDefault();
+    var nEl=document.getElementById("nm"), emEl=document.getElementById("em"), msg=document.getElementById("formMsg");
+    if(!msg)return;
+    var n=nEl?nEl.value.trim():"", em=emEl?emEl.value.trim():"";
+    msg.textContent=(!n||!em)?"Add your name and email \u2014 that is all this short form needs (concept only, nothing is sent).":("Preview ready, "+n.split(" ")[0]+". In the live version this would send only Name, Email and Message.");
+  });}
+}catch(e){}
+try{
+  var hv=document.querySelector(".heroVideo");
+  if(hv&&reduced&&reduced.matches){hv.removeAttribute("autoplay"); if(hv.pause)hv.pause();}
+}catch(e){}
+try{
+  if(!(reduced&&reduced.matches)){
+    var el=document.getElementById("cyclePhrase");
+    if(el){
+      var phrases=["See the price first.","With a clear guide price.","Before anyone visits."];
+      var i=0;
+      setInterval(function(){el.classList.add("out");setTimeout(function(){i=(i+1)%phrases.length;el.textContent=phrases[i];el.classList.remove("out")},460)},3400);
+    }
+  }
+}catch(e){}
 (function(){
- var els=Array.prototype.slice.call(document.querySelectorAll('.reveal'));
- function showAll(){els.forEach(function(el){el.classList.add('in')})}
- function showInViewport(){
-   var vh=window.innerHeight||800;
-   els.forEach(function(el){
-     if(el.classList.contains('in'))return;
-     var r=el.getBoundingClientRect();
-     if((r.top<vh*0.92&&r.bottom>0)||r.bottom<-40)el.classList.add('in');
-   });
- }
- if(reduced.matches){showAll();return}
- if(!('IntersectionObserver' in window)){showAll();return}
- try{
-   var fired=false;
-   var io=new IntersectionObserver(function(es){fired=true;es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -8% 0px'});
-   document.documentElement.classList.add('js');
-   els.forEach(function(el){io.observe(el)});
-   showInViewport();
-   setTimeout(function(){if(!fired){showAll()}else{showInViewport()}},800);
-   var poll=setInterval(function(){
-     showInViewport();
-     if(document.querySelectorAll('.reveal:not(.in)').length===0)clearInterval(poll);
-   },500);
-   setTimeout(function(){clearInterval(poll);showAll()},6000);
-   window.addEventListener('load',function(){setTimeout(function(){if(!fired){showAll()}else{showInViewport()}},300)});
- }catch(err){showAll()}
+  var els=Array.prototype.slice.call(document.querySelectorAll(".reveal"));
+  function showAll(){els.forEach(function(el){el.classList.add("in")})}
+  function showInViewport(){
+    var vh=window.innerHeight||800;
+    els.forEach(function(el){
+      if(el.classList.contains("in"))return;
+      var r=el.getBoundingClientRect();
+      if((r.top<vh*0.92&&r.bottom>0)||r.bottom<-40)el.classList.add("in");
+    });
+  }
+  try{
+    if(reduced&&reduced.matches){showAll();return}
+    if(!("IntersectionObserver" in window)){showAll();return}
+    var fired=false;
+    var io=new IntersectionObserver(function(es){fired=true;es.forEach(function(e2){if(e2.isIntersecting){e2.target.classList.add("in");io.unobserve(e2.target)}})},{threshold:.12,rootMargin:"0px 0px -8% 0px"});
+    document.documentElement.classList.add("js");
+    els.forEach(function(el){io.observe(el)});
+    showInViewport();
+    setTimeout(function(){if(!fired){showAll()}else{showInViewport()}},800);
+    var poll=setInterval(function(){showInViewport();if(document.querySelectorAll(".reveal:not(.in)").length===0)clearInterval(poll)},500);
+    setTimeout(function(){clearInterval(poll);showAll()},6000);
+    window.addEventListener("load",function(){setTimeout(function(){if(!fired){showAll()}else{showInViewport()}},300)});
+  }catch(err){showAll()}
 })();
-update();
-</script></body></html>
+})();
+</script>
+</body></html>
