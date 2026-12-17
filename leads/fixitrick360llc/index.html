@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fix It Rick 360 LLC — Kitchen Remodel Preview | DeFuniak Springs, TX</title>
+<link rel="icon" href="data:,">
+<meta name="description" content="Kitchen and bathroom remodel preview for Fix It Rick 360 LLC in DeFuniak Springs, TX — tap a layout and finish to see real project photos and a rough price range.">
+<style>
+:root{
+ --cream:#f6efe3; --alabaster:#fdfaf3; --sand:#efe6d4; --espresso:#2e2118; --espresso2:#3b2c20;
+ --ink:#33261b; --muted:#7d6c59; --hair:#e3d6bd; --hair2:#d9c8a8;
+ --amber:#973597; --amber2:#842a84; --amberSoft:#f3e3c2;
+ --cab:#8b96a5; --bench:#f3efe7; --radius:22px;
+ --shadow:0 14px 34px rgba(59,44,32,.08); --shadowSm:0 6px 18px rgba(59,44,32,.07);
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.58;padding-bottom:96px}
+a{color:inherit}.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-weight:750;letter-spacing:-.022em}
+/* hero card matching reference composition */
+.heroOuter{padding:16px 14px 4px}
+.heroWrap{max-width:1240px}
+.heroCard{position:relative;border-radius:28px;overflow:hidden;background:#241708;min-height:608px;box-shadow:0 24px 60px rgba(59,44,32,.25);border:1px solid rgba(59,44,32,.18)}
+.heroPoster,.heroVideo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.heroPoster{z-index:0}.heroVideo{z-index:1}
+.heroShade{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(90deg,rgba(16,9,3,.74),rgba(16,9,3,.46) 44%,rgba(16,9,3,.08) 74%),linear-gradient(0deg,rgba(16,9,3,.72),rgba(16,9,3,0) 56%),linear-gradient(180deg,rgba(16,9,3,.42),rgba(16,9,3,0) 30%)}
+.heroTop{position:absolute;top:0;left:0;right:0;z-index:4;display:flex;justify-content:space-between;align-items:flex-start;padding:22px 24px}
+.heroTop>div:first-child{min-width:0}.pillShort{display:none}
+.heroBrandRow{display:flex;align-items:center;gap:10px}
+.logoMark{width:34px;height:34px;border-radius:50%;border:1.5px solid rgba(255,255,255,.9);display:inline-flex;align-items:center;justify-content:center;font-family:Georgia,serif;font-weight:700;font-size:17px;color:#fff;background:rgba(255,255,255,.10);flex:none}
+.wordmark{color:#fff;font-weight:800;font-size:14px;letter-spacing:.16em;line-height:1.1}
+.wordmark small{display:block;font-size:8.5px;letter-spacing:.30em;font-weight:700;color:rgba(255,246,230,.82);margin-top:2px}
+.heroPill{display:inline-flex;align-items:center;gap:8px;margin-top:12px;background:rgba(18,10,4,.52);border:1px solid rgba(255,255,255,.24);backdrop-filter:blur(8px);color:#f7ecd9;border-radius:999px;padding:7px 13px;font-size:11.5px;font-weight:650}
+.heroPill .dot{width:7px;height:7px;box-shadow:0 0 0 4px rgba(191,131,53,.22)}
+.heroTopBtns{display:none;gap:9px}
+.iconBtn{width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.38);background:rgba(18,10,4,.55);backdrop-filter:blur(8px);color:#fff;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.heroCopy{position:absolute;left:34px;right:34px;bottom:32px;z-index:4;max-width:800px}
+.heroCopy h1{color:#fff;font-size:clamp(38px,4.3vw,60px);line-height:.99;margin:0 0 14px}
+#cyclePhrase{color:#e250e2;font-style:normal}
+.heroLede{color:rgba(255,248,236,.88);font-size:16.5px;line-height:1.5;max-width:520px;margin:0}
+.btn.glass{background:rgba(22,13,5,.48);border:1px solid rgba(255,255,255,.38);color:#fff;box-shadow:none;backdrop-filter:blur(8px)}
+.btn.glass:hover{background:rgba(22,13,5,.68);border-color:rgba(255,255,255,.6)}
+.ratingRow{display:flex;align-items:center;gap:8px;margin-top:16px;color:rgba(255,248,236,.92);font-size:13px;font-weight:650}
+.ratingRow .stars{color:#e250e2;letter-spacing:2px;font-size:13px}
+.exploreFinishes{position:absolute;right:24px;bottom:26px;z-index:4;display:inline-flex;align-items:center;gap:9px;background:rgba(18,10,4,.62);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(8px);color:#fffdf7;border-radius:999px;padding:10px 17px;font-size:13.5px;font-weight:750;text-decoration:none;transition:background .22s ease-out,transform .22s ease-out}
+.exploreFinishes:hover{background:rgba(18,10,4,.82);transform:translateY(-1px)}
+.exploreFinishesM{display:none;align-items:center;gap:9px;color:#fffdf7;font-size:13px;font-weight:750;text-decoration:none;margin-top:14px}
+.finishDots{display:inline-flex}
+.finishDots i{width:15px;height:15px;border-radius:50%;border:2px solid rgba(255,255,255,.85);margin-left:-6px;display:block}
+.finishDots i:first-child{margin-left:0}
+.fd1{background:#f4f1ea}.fd2{background:#8b96a5}.fd3{background:#c69a68}.fd4{background:#24365e}
+/* stats + tags below hero */
+.heroStats{text-align:center;color:var(--muted);font-size:14px;padding:22px 10px 4px}
+.heroStats b{color:var(--espresso);font-weight:850}
+.heroStats i{font-style:normal;margin:0 10px;color:var(--hair2)}
+.tagRow{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;padding:14px 6px 2px}
+.tagPill{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.55);border:1px solid var(--hair2);border-radius:999px;padding:8px 15px;font-size:13px;font-weight:700;color:var(--espresso2);white-space:nowrap}
+.tagPill svg{color:var(--amber2);flex:none}
+/* mobile stat cards */
+.statCards{display:none;grid-template-columns:1.05fr 1fr;gap:10px;padding:16px 0 2px}
+.statTall{background:linear-gradient(160deg,#4a3421,#2e2118);color:#f7efe0;border-radius:20px;padding:16px;min-height:172px;display:flex;flex-direction:column}
+.statTall .statIcon{width:34px;height:34px;border-radius:10px;border:1px solid rgba(247,239,224,.3);display:inline-flex;align-items:center;justify-content:center;background:rgba(255,255,255,.06)}
+.statTall .bigNum{font-size:52px;font-weight:800;line-height:1;margin-top:auto;letter-spacing:-.02em}
+.statLab{font-size:12px;color:rgba(247,239,224,.78);margin-top:6px;line-height:1.35;display:block}
+.statStack{display:grid;gap:10px}
+.statMini{background:#211710;color:#f7efe0;border-radius:20px;padding:16px;display:flex;flex-direction:column;justify-content:center}
+.statMini .bigNum{font-size:34px;font-weight:800;line-height:1}
+/* WHAT WE DO rail */
+.eyebrowRow{display:flex;align-items:center;gap:9px;font-size:11px;font-weight:850;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+.projRail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 18px;scrollbar-width:none}
+.projRail::-webkit-scrollbar{display:none}
+.projCard{flex:0 0 330px;scroll-snap-align:start}
+.projMedia{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--hair);box-shadow:var(--shadowSm)}
+.projMedia img{width:100%;height:240px;object-fit:cover;display:block}
+.projNum{position:absolute;top:12px;left:12px;width:34px;height:34px;border-radius:50%;background:rgba(24,15,8,.62);color:#fff;font-size:12px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(6px)}
+.projTag{position:absolute;top:12px;left:56px;background:rgba(24,15,8,.55);color:#f7ecd9;font-size:11px;font-weight:700;border-radius:999px;padding:6px 12px;border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(6px)}
+.projMeta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:13px}
+.projMeta h3{margin:0;font-size:17px;color:var(--espresso)}
+.projTry{flex:none;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--hair2);background:rgba(255,255,255,.6);color:var(--espresso);border-radius:999px;padding:7px 13px;font-size:12.5px;font-weight:800;text-decoration:none;transition:border-color .22s ease-out,background .22s ease-out}
+.projTry:hover{border-color:var(--amber);background:var(--amberSoft)}
+.projCard p{color:var(--muted);font-size:14px;margin:8px 0 0;line-height:1.5}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--amber);color:#fffdf7;border:1px solid var(--amber);border-radius:999px;padding:12px 22px;font-weight:800;text-decoration:none;cursor:pointer;box-shadow:0 10px 24px rgba(169,111,40,.28);transition:transform .22s ease-out,background .22s ease-out,box-shadow .22s ease-out;font-size:15px}
+.btn:hover{background:var(--amber2);transform:translateY(-1px);box-shadow:0 14px 28px rgba(169,111,40,.32)}
+.btn.secondary{background:transparent;color:var(--espresso);border:1px solid var(--hair2);box-shadow:none}
+.btn.secondary:hover{border-color:var(--amber);color:var(--amber2);background:rgba(255,255,255,.5)}
+.btn.dark{background:var(--espresso);border-color:var(--espresso);color:#fdf6e9}
+.hero{background:linear-gradient(180deg,var(--alabaster),var(--cream));border-bottom:1px solid var(--hair);overflow:hidden;position:relative}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(720px 420px at 88% 8%,rgba(191,131,53,.16),transparent 62%);pointer-events:none}
+.heroGrid{display:grid;grid-template-columns:1.05fr .95fr;gap:38px;align-items:center;padding:54px 20px 60px;position:relative}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--hair2);background:rgba(255,255,255,.55);border-radius:999px;padding:7px 13px;font-size:11px;font-weight:850;letter-spacing:.16em;text-transform:uppercase;color:var(--espresso2)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 5px rgba(191,131,53,.16)}
+h1 .cycle{display:inline}
+#cyclePhrase{display:inline-block;transition:opacity .45s ease-out,transform .45s ease-out;color:#e250e2;font-style:normal}
+#cyclePhrase.out{opacity:0;transform:translateY(8px)}
+.lede{font-size:19px;color:#5c4d3b;max-width:560px}
+.heroBtns{display:flex;gap:12px;flex-wrap:wrap;margin:22px 0 0}
+.trust{display:flex;gap:9px;flex-wrap:wrap}
+.pill{background:rgba(255,255,255,.65);border:1px solid var(--hair);border-radius:999px;padding:8px 13px;font-size:13px;font-weight:700;color:var(--espresso2)}
+.heroImg{border-radius:28px;overflow:hidden;box-shadow:0 28px 60px rgba(59,44,32,.22);border:1px solid var(--hair)}
+.heroImg img{width:100%;height:440px;object-fit:cover;display:block}
+.caption{font-size:12px;color:var(--muted);margin-top:10px}
+section{padding:62px 0}
+h2{font-size:clamp(30px,4vw,46px);line-height:1.06;margin:0 0 12px;color:var(--espresso)}
+.sub{color:var(--muted);max-width:720px;margin:0 0 28px;font-size:16px}
+.card{background:var(--alabaster);border:1px solid var(--hair);border-radius:var(--radius);box-shadow:var(--shadow)}
+.panel{padding:22px}.panel h3{margin:0 0 6px;font-size:16px;color:var(--espresso);font-family:Georgia,serif;font-size:19px}
+.panel p{color:var(--muted);font-size:14px;margin:0 0 16px}
+.groupLabel{font-size:11px;font-weight:900;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);margin:20px 0 10px}
+/* tactile sample cards */
+.chips{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.chip{border:1.5px solid var(--hair);background:linear-gradient(180deg,#fffdf8,#f8f1e0);border-radius:16px;padding:13px 11px;font-weight:800;cursor:pointer;text-align:left;font-size:14px;color:var(--espresso2);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),var(--shadowSm);transition:border-color .22s ease-out,box-shadow .22s ease-out,background .22s ease-out,transform .22s ease-out}
+.chip:hover{border-color:var(--hair2);transform:translateY(-1px)}
+.chip.active{border-color:var(--amber);background:linear-gradient(180deg,#fffaf0,#fbf0d8);box-shadow:0 0 0 2px var(--alabaster),0 0 0 4.5px var(--amber),var(--shadowSm)}
+.swatches{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+.sw{border:1.5px solid var(--hair);background:linear-gradient(180deg,#fffdf8,#f8f1e0);border-radius:16px;padding:9px 7px;cursor:pointer;font-size:11px;font-weight:800;text-align:center;color:var(--espresso2);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),var(--shadowSm);transition:border-color .22s ease-out,box-shadow .22s ease-out,background .22s ease-out,transform .22s ease-out}
+.sw i{display:block;width:100%;height:36px;border-radius:10px;margin-bottom:7px;border:1px solid rgba(59,44,32,.14);box-shadow:inset 0 1px 3px rgba(255,255,255,.55)}
+.sw:hover{border-color:var(--hair2);transform:translateY(-1px)}
+.sw.active{border-color:var(--amber);background:linear-gradient(180deg,#fffaf0,#fbf0d8);box-shadow:0 0 0 2px var(--alabaster),0 0 0 4.5px var(--amber),var(--shadowSm)}
+.stageTitle{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.stageTitle b{font-size:18px;font-family:Georgia,serif;color:var(--espresso)}
+.liveTag{color:#6b4d14;background:var(--amberSoft);border:1px solid var(--hair2);border-radius:999px;padding:6px 12px;font-size:12px;font-weight:900}
+.tagPill svg,.iconBtn svg,.statIcon svg{width:15px;height:15px;margin:0;background:none;border:0;display:block;flex:none}
+.cab,.bench{transition:fill .45s ease-out}
+.pop{animation:pop .42s ease-out both}@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.priceBox{background:var(--espresso);color:#f7efe0;border:1px solid #4a3826;border-radius:var(--radius);padding:24px;position:sticky;top:92px;box-shadow:0 18px 38px rgba(46,33,24,.28)}
+.priceBox .label{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#cbb391;font-weight:900}
+.priceNum{font-size:33px;font-weight:800;line-height:1.08;margin:10px 0 4px;font-family:Georgia,serif;color:#fdf6e9}
+.priceNote{color:#cdbca3;font-size:13px}
+.breakdown{border-top:1px solid rgba(247,239,224,.16);margin-top:18px;padding-top:16px;display:grid;gap:9px;font-size:14px}
+.row{display:flex;justify-content:space-between;gap:12px}
+.row b{font-variant-numeric:tabular-nums}
+.total{font-weight:900;color:#e8c07a}
+input[type=range]{width:100%;accent-color:var(--amber)}
+select,input[type=text],input[type=email],textarea{width:100%;padding:13px 15px;border:1.5px solid var(--hair);border-radius:999px;font:inherit;background:#fffdf8;color:var(--ink);transition:border-color .2s ease-out,box-shadow .2s ease-out}
+textarea{border-radius:18px}
+select:focus,input:focus,textarea:focus{outline:none;border-color:var(--amber);box-shadow:0 0 0 3px rgba(191,131,53,.18)}
+label{font-weight:800;font-size:14px;display:block;margin:16px 0 7px;color:var(--espresso2)}
+.toggle{display:flex;justify-content:space-between;align-items:center;gap:14px;background:linear-gradient(180deg,#fffdf8,#f8f1e0);border:1.5px solid var(--hair);border-radius:16px;padding:14px 15px;margin-top:12px;font-weight:750;color:var(--espresso2);box-shadow:var(--shadowSm)}
+.toggle small{display:block;color:var(--muted);font-weight:600}
+.toggle input{width:22px;height:22px;accent-color:var(--amber)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.proj{overflow:hidden}
+.proj img{width:100%;height:250px;object-fit:cover;display:block;transition:transform .55s ease-out}
+.proj:hover img{transform:scale(1.035)}
+.projBody{padding:19px}.projBody h3{margin:0 0 6px;font-family:Georgia,serif;color:var(--espresso);font-size:19px}
+.projBody p{color:var(--muted);font-size:14px;margin:0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.step{padding:24px}
+.num{width:42px;height:42px;border-radius:50%;background:var(--amber);color:#fffdf7;display:grid;place-items:center;font-weight:900;margin-bottom:14px;font-family:Georgia,serif}
+.step h3{margin:0 0 8px;font-family:Georgia,serif;color:var(--espresso)} .step p{color:var(--muted);margin:0;font-size:14px}
+/* accordions */
+.acc{background:var(--alabaster);border:1px solid var(--hair);border-radius:18px;margin-bottom:10px;overflow:hidden;box-shadow:var(--shadowSm)}
+.acc.open .chev{transform:rotate(45deg);background:var(--amberSoft)}
+.accPanel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .34s ease-out}
+.acc.open .accPanel{grid-template-rows:1fr}
+.accPanelInner{overflow:hidden}
+.accPanel p{color:var(--muted);margin:0;padding:0 20px 19px}
+.formGrid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:start}
+.note{background:#fbf0d8;border:1px solid var(--hair2);border-radius:18px;padding:16px;font-size:14px;color:#5c4a2e}
+footer{background:var(--espresso);color:#cdbca3;padding:44px 0 70px}
+footer b{color:#fdf6e9} footer a{color:#e8c07a}
+.footGrid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+#projects{background:var(--alabaster);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+#estimate{background:var(--alabaster);border-top:1px solid var(--hair)}
+/* floating pill bar */
+.floatbar{position:fixed;left:50%;transform:translateX(-50%);bottom:16px;z-index:40;display:flex;align-items:center;gap:4px;background:rgba(46,33,24,.97);border:1px solid rgba(247,239,224,.18);border-radius:999px;padding:7px;box-shadow:0 18px 40px rgba(46,33,24,.38);max-width:calc(100vw - 24px)}
+.floatbar a{text-decoration:none;color:#e9dcc2;font-size:13px;font-weight:800;padding:10px 15px;border-radius:999px;white-space:nowrap;transition:background .22s ease-out,color .22s ease-out}
+.floatbar a:hover{background:rgba(247,239,224,.12);color:#fff}
+.floatbar a.cta{background:var(--amber);color:#fffdf7}
+.floatbar a.cta:hover{background:var(--amber2)}
+/* scroll reveal: fade + 16px slide, transform/opacity only */
+/* visible by default; JS adds .js ONLY after IntersectionObserver is ready (progressive enhancement) */
+.reveal{opacity:1;transform:none}
+html.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease-out,transform .55s ease-out;will-change:transform,opacity}
+html.js .reveal.in{opacity:1;transform:translateY(0)}
+@media(max-width:980px){.priceBox{position:static}.grid3,.steps{grid-template-columns:1fr 1fr}.heroGrid,.formGrid{grid-template-columns:1fr}.navlinks{display:none}}
+@media(max-width:600px){
+ .grid3,.steps{grid-template-columns:1fr}.heroImg img{height:200px}section{padding:42px 0}
+ .heroOuter{padding:10px 8px 2px}
+ .heroCard{min-height:628px;border-radius:24px}
+ .heroTop{padding:16px}
+ .heroTopBtns{display:flex}
+ .heroCopy{left:20px;right:20px;bottom:22px}
+ .heroCopy h1{font-size:35px;color:#fff}
+ #cyclePhrase{color:#fff}
+ .heroLede{font-size:14.5px}
+ .heroBtns{margin:18px 0 0;flex-wrap:nowrap}
+ .heroBtns .btn{padding:10px 14px;font-size:13px;white-space:nowrap}
+ .heroPill{font-size:11px;padding:6px 11px;margin-top:10px;white-space:nowrap}
+ .pillLong{display:none}.pillShort{display:inline}.heroTop{gap:8px}
+ .ratingRow{display:none}
+ .exploreFinishes{display:none}
+ .exploreFinishesM{display:inline-flex}
+ .heroStats{display:none}
+ .tagRow{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;padding:14px 2px 6px;scrollbar-width:none}
+ .tagRow::-webkit-scrollbar{display:none}
+ .statCards{display:grid}
+ .projCard{flex-basis:78%}
+ .projMedia img{height:210px}
+ body{padding-bottom:104px}
+ .floatbar{bottom:10px;padding:6px;gap:2px}
+ .floatbar a{padding:9px 11px;font-size:12px}
+ .floatbar a.hideS{display:none}
+ .swatches{grid-template-columns:repeat(4,1fr)}
+}
+@media(prefers-reduced-motion:reduce){
+ *{animation:none!important;transition:none!important}html{scroll-behavior:auto}
+ .reveal,html.js .reveal{opacity:1;transform:none}#cyclePhrase{opacity:1;transform:none}
+ .heroVideo{display:none!important}
+}
+
+.btn,.estOpt,.faqItem summary,.floatbar a{min-height:44px}
+.heroBtns .btn{min-height:48px}
+.estimatorGrid{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;align-items:start}
+.estRow{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.estRow.two{grid-template-columns:1fr 1fr}
+.estOpt{border:1.5px solid var(--hair);background:linear-gradient(180deg,#fffdf8,#f8f1e0);border-radius:16px;padding:13px 11px;font-weight:800;cursor:pointer;text-align:left;font-size:14px;color:var(--espresso2);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),var(--shadowSm);transition:border-color .22s ease-out,box-shadow .22s ease-out,background .22s ease-out}
+.estOpt span{display:block;font-size:12px;color:var(--muted);font-weight:600;margin-top:3px;line-height:1.35}
+.estOpt:hover{border-color:var(--hair2)}
+.estOpt.active{border-color:var(--amber);background:linear-gradient(180deg,#fffaf0,#fbf0d8);box-shadow:0 0 0 2px var(--alabaster),0 0 0 4.5px var(--amber),var(--shadowSm)}
+.estOpt.extra{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%}
+.estOpt.extra .state{font-size:12px;font-weight:900;color:var(--muted);flex:none}
+.estOpt.extra.active .state{color:var(--amber2)}
+.callBtn{width:100%;margin-top:18px}
+.faqItem{background:var(--alabaster);border:1px solid var(--hair);border-radius:18px;margin-bottom:10px;overflow:hidden;box-shadow:var(--shadowSm)}
+.faqItem summary{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 20px;font-weight:850;cursor:pointer;color:var(--espresso);font-size:16px;list-style:none}
+.faqItem summary::-webkit-details-marker{display:none}
+.faqItem .chev{flex:0 0 auto;width:30px;height:30px;border-radius:50%;border:1px solid var(--hair2);display:grid;place-items:center;color:var(--amber2);font-size:16px;line-height:1;background:#fffdf8;transition:transform .25s ease-out,background .25s ease-out}
+.faqItem[open] .chev{transform:rotate(45deg);background:var(--amberSoft)}
+.faqItem p{color:var(--muted);margin:0;padding:0 20px 19px}
+.projTry{min-height:44px}
+@media(max-width:980px){.estimatorGrid{grid-template-columns:1fr}}
+@media(max-width:600px){.estRow{grid-template-columns:1fr}.estRow.two{grid-template-columns:1fr 1fr}}
+
+/* v4 additions: finish/layout picker, before-after slider, gallery filters, quote card */
+.pickGrid{display:grid;grid-template-columns:1.08fr .92fr;gap:20px;align-items:start}
+.pickMedia{border-radius:20px;overflow:hidden;border:1px solid var(--hair);box-shadow:var(--shadowSm);background:var(--sand)}
+.pickMedia img{width:100%;height:400px;object-fit:cover;display:block;transition:opacity .18s ease-out}
+.pickMedia img.swap{opacity:.25}
+.pickNoteBox{background:var(--alabaster);border:1px solid var(--hair);border-radius:18px;padding:18px;margin-top:14px;box-shadow:var(--shadowSm)}
+.pickNoteBox h3{margin:0 0 6px;font-size:19px;color:var(--espresso)}
+.pickNoteBox p{margin:0;color:var(--muted);font-size:14.5px}
+.pickBtns{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.swatchDot{display:inline-block;width:20px;height:20px;border-radius:50%;border:1.5px solid rgba(59,44,32,.25);vertical-align:-4px;margin-right:7px}
+.baStage{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.baImg{width:100%;height:430px;object-fit:cover;display:block;border-radius:20px;border:1px solid var(--hair);box-shadow:var(--shadowSm)}
+.baHandle,.baKnob,.baLab{display:none}
+.baStage.ba-live{display:block;position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:20px;border:1px solid var(--hair);box-shadow:var(--shadowSm);touch-action:none;cursor:ew-resize}
+.baStage.ba-live .baImg{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:0;box-shadow:none}
+.baStage.ba-live .baBefore{z-index:2}
+.baStage.ba-live .baHandle{display:block;position:absolute;top:0;bottom:0;left:50%;width:3px;margin-left:-1.5px;background:#fffdf7;box-shadow:0 0 0 1px rgba(46,33,24,.35);z-index:3}
+.baStage.ba-live .baKnob{display:block;position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:var(--amber);border:2.5px solid #fffdf7;box-shadow:0 6px 16px rgba(46,33,24,.35)}
+.baStage.ba-live .baLab{display:inline-block;position:absolute;top:12px;z-index:4;background:rgba(24,15,8,.62);color:#fff;border-radius:999px;padding:6px 13px;font-size:12px;font-weight:800;border:1px solid rgba(255,255,255,.3)}
+.baLabB{left:12px}.baLabA{right:12px}
+#baRange{display:none;width:100%;margin-top:14px;min-height:44px}
+.baStage.ba-live + #baRange{display:block}
+.baCap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin-top:10px}
+.galPills{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 20px}
+.galPill{border:1.5px solid var(--hair2);background:rgba(255,255,255,.6);color:var(--espresso);border-radius:999px;padding:10px 17px;font-size:13.5px;font-weight:800;cursor:pointer;min-height:44px;transition:border-color .22s ease-out,background .22s ease-out}
+.galPill:hover{border-color:var(--amber)}
+.galPill.active{border-color:var(--amber);background:var(--amberSoft);box-shadow:0 0 0 2px var(--alabaster),0 0 0 4px var(--amber)}
+.galGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.galCard{overflow:hidden}
+.galCard.hide{display:none}
+.galCard img{width:100%;height:230px;object-fit:cover;display:block}
+.galBody{padding:17px}.galBody h3{margin:0 0 5px;font-size:18px;color:var(--espresso)}
+.galBody p{color:var(--muted);font-size:14px;margin:0}
+.galBody .cat{font-size:11px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--amber2)}
+#quote{background:var(--alabaster);border-top:1px solid var(--hair)}
+.quoteCall{display:inline-flex;margin-bottom:18px}
+@media(max-width:980px){.pickGrid{grid-template-columns:1fr}.galGrid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.galGrid{grid-template-columns:1fr}.pickMedia img{height:260px}.baImg{height:300px}}
+</style><noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript></head>
+<body>
+<div class="heroOuter"><div class="wrap heroWrap">
+<section class="heroCard" aria-label="Fix It Rick 360 LLC — design your kitchen">
+<img class="heroPoster" src="https://primary.jwwb.nl/public/o/v/i/temp-jbwtkamiodbohdjgquct/20210709_155521-standard-5xjo5o.jpg" alt="" aria-hidden="true">
+<video class="heroVideo" autoplay muted loop playsinline preload="auto" poster="https://primary.jwwb.nl/public/o/v/i/temp-jbwtkamiodbohdjgquct/20210709_155521-standard-5xjo5o.jpg" src="hero-video.mp4" aria-hidden="true" tabindex="-1"></video>
+<div class="heroShade"></div>
+<div class="heroTop">
+<div>
+<div class="heroBrandRow"><span class="logoMark" aria-hidden="true">FI</span><span class="wordmark">FIX IT<small>RICK 360 LLC</small></span></div>
+<span class="heroPill"><span class="dot"></span><span class="pillLong">Kitchens &amp; baths in DeFuniak Springs &amp; nearby</span><span class="pillShort">Remodels in DeFuniak Springs &amp; nearby</span></span>
+</div>
+<div class="heroTopBtns">
+<a class="iconBtn" href="#projects" aria-label="View Fix It Rick 360 LLC projects"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.6" fill="currentColor" stroke="none"/><path d="M3 17l5-4 4 3 3-2 6 4"/></svg></a>
+<a class="iconBtn" href="#estimator" aria-label="Open the simple price estimator"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></a>
+</div>
+</div>
+<div class="heroCopy">
+<h1>Design your kitchen.<br><span id="cyclePhrase">See the price first.</span></h1>
+<p class="heroLede">Custom kitchens and bathrooms designed and built in DeFuniak Springs. We handle the layout, cabinetry and finishes — see your plan and rough price before anyone visits.</p>
+<div class="heroBtns"><a class="btn" href="#estimator">Design my kitchen →</a><a class="btn glass" href="#projects">Our styles</a></div>
+<a class="exploreFinishesM" href="#estimator"><span class="finishDots"><i class="fd1"></i><i class="fd2"></i><i class="fd3"></i></span>Explore finishes →</a>
+<div class="ratingRow"><span>DeFuniak Springs kitchen &amp; bathroom remodels</span></div>
+</div>
+<a class="exploreFinishes" href="#estimator"><span class="finishDots"><i class="fd1"></i></span>Explore finishes →</a>
+</section>
+<div class="heroStats reveal"><span><b>3</b> Kitchen sizes to tap</span><i>·</i><span><b>2</b> Finish options</span><i>·</i><span><b>Instant</b> rough price range</span></div>
+<div class="tagRow reveal">
+<span class="tagPill"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 12h16M12 4v16"/></svg>Kitchen remodels</span>
+<span class="tagPill"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 2.5 21 7v10l-9 4.5L3 17V7l9-4.5Z"/><path d="M3 7l9 4.5L21 7M12 11.5V21"/></svg>Bathroom remodels</span>
+<span class="tagPill"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>DeFuniak Springs &amp; nearby</span>
+<span class="tagPill"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12V4h8l9 9-8 8-9-9Z"/><circle cx="8" cy="9" r="1.4" fill="currentColor" stroke="none"/></svg>Rough price first</span>
+</div>
+<div class="statCards reveal" aria-label="Simple estimator options at a glance">
+<div class="statTall"><span class="statIcon"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 2.5 21 7v10l-9 4.5L3 17V7l9-4.5Z"/><path d="M3 7l9 4.5L21 7M12 11.5V21"/></svg></span><span class="bigNum">3</span><span class="statLab">Kitchen sizes to tap</span></div>
+<div class="statStack">
+<div class="statMini"><span class="bigNum">2</span><span class="statLab">Finish options</span></div>
+<div class="statMini"><span class="bigNum">Instant</span><span class="statLab">Rough price range</span></div>
+</div></div>
+</div></div>
+<section id="projects"><div class="wrap">
+<p class="eyebrowRow reveal"><span class="dot"></span> WHAT WE DO</p>
+<h2 class="reveal">Every part of your kitchen.</h2>
+<p class="sub reveal">From keeping the sink under the window to ceiling-height cabinets and a new island — every part is planned with you before work starts — tap the simple estimator below for a rough price.</p>
+<div class="projRail reveal"><article class="projCard"><div class="projMedia"><img src="https://primary.jwwb.nl/public/o/v/i/temp-jbwtkamiodbohdjgquct/20210709_155521-standard-5xjo5o.jpg" alt="Finished remodel project by Fix It Rick 360 LLC (photo from fixitrick360llc.com)"><span class="projNum">01</span><span class="projTag">Remodeling</span></div><div class="projMeta"><h3>Recent remodeling project</h3><a class="projTry" href="#estimator">Estimate yours →</a></div><p>Finished remodel project by Fix It Rick 360 LLC (photo from fixitrick360llc.com)</p></article><article class="projCard"><div class="projMedia"><img src="https://primary.jwwb.nl/public/o/v/i/temp-jbwtkamiodbohdjgquct/img_20250206_125936790-standard.jpg" alt="Finished remodel project by Fix It Rick 360 LLC (photo from fixitrick360llc.com)"><span class="projNum">02</span><span class="projTag">Remodeling</span></div><div class="projMeta"><h3>Recent remodeling project</h3><a class="projTry" href="#estimator">Estimate yours →</a></div><p>Finished remodel project by Fix It Rick 360 LLC (photo from fixitrick360llc.com)</p></article><article class="projCard"><div class="projMedia"><img src="https://primary.jwwb.nl/public/o/v/i/temp-jbwtkamiodbohdjgquct/coc-new2-high.jpg?enable-io=true&amp;enable=upscale&amp;crop=1%3A1&amp;width=800" alt="Coc-new2-standard.jpg"><span class="projNum">03</span><span class="projTag">Remodeling</span></div><div class="projMeta"><h3>Recent remodeling project</h3><a class="projTry" href="#estimator">Estimate yours →</a></div><p>Coc-new2-standard.jpg</p></article><article class="projCard"><div class="projMedia"><img src="https://primary.jwwb.nl/public/o/v/i/temp-jbwtkamiodbohdjgquct/20240126_080545-high.jpg?enable-io=true&amp;enable=upscale&amp;crop=1%3A1&amp;width=800" alt="20240126_080545-standard.jpg"><span class="projNum">04</span><span class="projTag">Remodeling</span></div><div class="projMeta"><h3>Recent remodeling project</h3><a class="projTry" href="#estimator">Estimate yours →</a></div><p>20240126_080545-standard.jpg</p></article></div></div></section>
+
+<section id="finishes"><div class="wrap">
+<p class="eyebrowRow reveal"><span class="dot"></span> FINISHES &amp; LAYOUTS</p>
+<h2 class="reveal">Tap a finish. See a real Fix It Rick 360 LLC kitchen.</h2>
+<p class="sub reveal">No drawings to drag and nothing to guess — each tap swaps to a photo from a finished Fix It Rick 360 LLC job, with a short note on what you are looking at.</p>
+<div class="pickGrid">
+<div class="reveal">
+<div class="pickMedia"><img id="pickImg" src="https://primary.jwwb.nl/public/o/v/i/temp-jbwtkamiodbohdjgquct/20210709_155521-standard-5xjo5o.jpg" alt="Finished remodel project by Fix It Rick 360 LLC (photo from fixitrick360llc.com)"></div>
+<div class="pickNoteBox"><h3 id="pickTitle">Island — closest real example</h3><p id="pickNote">Closest real example we can show from finished Fix It Rick 360 LLC work: Finished remodel project by Fix It Rick 360 LLC (photo from fixitrick360llc.com) A island plan would be confirmed after measuring your space first.</p></div>
+</div>
+<div class="card panel reveal">
+<div class="groupLabel">Layout — tap to swap the photo</div>
+<div class="pickBtns" role="group" aria-label="Kitchen layout"><button type="button" class="estOpt pickBtn active" data-kind="layout" data-pick="island" aria-pressed="true"><b>Island</b><span>Prep + seating in the middle</span></button>
+<button type="button" class="estOpt pickBtn" data-kind="layout" data-pick="lshape" aria-pressed="false"><b>L-Shape</b><span>Two runs meeting at a corner</span></button>
+<button type="button" class="estOpt pickBtn" data-kind="layout" data-pick="ushape" aria-pressed="false"><b>U-Shape</b><span>Runs on three sides</span></button>
+<button type="button" class="estOpt pickBtn" data-kind="layout" data-pick="galley" aria-pressed="false"><b>Galley</b><span>Compact facing runs</span></button>
+</div>
+<div class="groupLabel">Cabinet finish &amp; materials — from real projects</div>
+<div class="pickBtns" role="group" aria-label="Cabinet finish and materials"><button type="button" class="estOpt pickBtn" data-kind="finish" data-pick="finish1" aria-pressed="false"><b><span class="swatchDot" style="background:#7f7a78" aria-hidden="true"></span>Recent remodeling project</b><span>Real project photo</span></button>
+<button type="button" class="estOpt pickBtn" data-kind="finish" data-pick="finish2" aria-pressed="false"><b><span class="swatchDot" style="background:#8d867f" aria-hidden="true"></span>Recent remodeling project</b><span>Real project photo</span></button>
+<button type="button" class="estOpt pickBtn" data-kind="finish" data-pick="finish3" aria-pressed="false"><b><span class="swatchDot" style="background:#89816f" aria-hidden="true"></span>Recent remodeling project</b><span>Real project photo</span></button>
+<button type="button" class="estOpt pickBtn" data-kind="finish" data-pick="finish4" aria-pressed="false"><b><span class="swatchDot" style="background:#9f9793" aria-hidden="true"></span>Recent remodeling project</b><span>Real project photo</span></button>
+</div>
+<p style="color:var(--muted);font-size:13.5px;margin:16px 0 0">Every photo above is from fixitrick360llc.com completed projects. Where a layout you tap has no exact matching photo, the note says so and shows the closest real example.</p>
+</div>
+</div>
+</div></section>
+
+
+
+<section id="estimator"><div class="wrap">
+<h2 class="reveal">Three taps. See a rough price.</h2>
+<p class="sub reveal">Simple and instant — no drawing and nothing to drag. Step 1 pick a space size, Step 2 pick a finish and any scope extras, and Step 3 shows your rough budget range. Your exact price is a written quote after an in-home visit.</p>
+<div class="estimatorGrid">
+<div class="card panel reveal"><h3>Quick 3-step estimate</h3><p>Step 1 space, Step 2 finish and scope, Step 3 your rough range.</p>
+<div class="groupLabel">Step 1 · Space / Layout</div>
+<div class="estRow" id="estSizes" role="group" aria-label="Kitchen size">
+<button type="button" class="estOpt" data-size="small" aria-pressed="false"><b>Small</b><span>Cozy kitchen refresh</span></button>
+<button type="button" class="estOpt active" data-size="medium" aria-pressed="true"><b>Medium</b><span>Most family kitchens</span></button>
+<button type="button" class="estOpt" data-size="large" aria-pressed="false"><b>Large</b><span>Big kitchen, island space</span></button>
+</div>
+<div class="groupLabel">Step 2 · Finish / Scope</div>
+<div class="estRow two" id="estFinishes" role="group" aria-label="Finish">
+<button type="button" class="estOpt active" data-finish="standard" aria-pressed="true"><b>Standard</b><span>Clean, durable choices</span></button>
+<button type="button" class="estOpt" data-finish="premium" aria-pressed="false"><b>Premium</b><span>Upgraded finishes</span></button>
+</div>
+<div class="groupLabel">Step 2 · Scope extras — only if you want them</div>
+<button type="button" class="estOpt extra" id="extraPantry" aria-pressed="false"><span><b>Full pantry cabinet</b><span style="display:block">Extra storage, floor to ceiling</span></span><span class="state">Add</span></button>
+<button type="button" class="estOpt extra" id="extraPendants" aria-pressed="false" style="margin-top:9px"><span><b>Pendant lights</b><span style="display:block">A set over the island or table</span></span><span class="state">Add</span></button>
+</div>
+<div class="priceBox reveal" id="priceguide"><div class="label">Step 3 · Rough budget guide</div><div class="priceNum" id="estRange">$28,000 – $45,000</div><div class="priceNote" id="estSummary">Medium kitchen · Standard finish</div><div class="priceNote" style="margin-top:6px">Rough guide only — not a quote. Your fixed price and timeline are confirmed in writing after the in-home visit.</div>
+<div class="breakdown"><div class="row"><span>Base kitchen</span><b id="estBase">$28,000 – $45,000</b></div>
+<div class="row"><span>Finish upgrade</span><b id="estFinishCost">$0</b></div>
+<div class="row"><span>Extras</span><b id="estExtrasCost">$0</b></div>
+<div class="row total"><span>Rough range</span><span id="estTotal">$28,000 – $45,000</span></div></div>
+<a class="btn callBtn" href="#quote">Start with a short message</a>
+<div class="priceNote" style="margin-top:10px">In-home estimate · DeFuniak Springs &amp; nearby</div></div>
+</div></div></section>
+
+
+<section id="gallery"><div class="wrap">
+<p class="eyebrowRow reveal"><span class="dot"></span> PROJECT GALLERY</p>
+<h2 class="reveal">Browse by room.</h2>
+<p class="sub reveal">Tap a pill to show only that kind of project. Every photo is from a finished Fix It Rick 360 LLC job — estimates stay in the card below.</p>
+<div class="galPills reveal" role="group" aria-label="Gallery filters"><button type="button" class="galPill active" data-filter="all" aria-pressed="true">All projects</button><button type="button" class="galPill" data-filter="other" aria-pressed="false">Recent work</button></div>
+<div class="galGrid reveal"><article class="card galCard" data-cat="other"><img src="https://primary.jwwb.nl/public/o/v/i/temp-jbwtkamiodbohdjgquct/20210709_155521-standard-5xjo5o.jpg" alt="Finished remodel project by Fix It Rick 360 LLC (photo from fixitrick360llc.com)"><div class="galBody"><div class="cat">Recent work</div><h3>Recent remodeling project</h3><p>Finished remodel project by Fix It Rick 360 LLC (photo from fixitrick360llc.com)</p></div></article>
+<article class="card galCard" data-cat="other"><img src="https://primary.jwwb.nl/public/o/v/i/temp-jbwtkamiodbohdjgquct/img_20250206_125936790-standard.jpg" alt="Finished remodel project by Fix It Rick 360 LLC (photo from fixitrick360llc.com)"><div class="galBody"><div class="cat">Recent work</div><h3>Recent remodeling project</h3><p>Finished remodel project by Fix It Rick 360 LLC (photo from fixitrick360llc.com)</p></div></article>
+<article class="card galCard" data-cat="other"><img src="https://primary.jwwb.nl/public/o/v/i/temp-jbwtkamiodbohdjgquct/coc-new2-high.jpg?enable-io=true&amp;enable=upscale&amp;crop=1%3A1&amp;width=800" alt="Coc-new2-standard.jpg"><div class="galBody"><div class="cat">Recent work</div><h3>Recent remodeling project</h3><p>Coc-new2-standard.jpg</p></div></article>
+<article class="card galCard" data-cat="other"><img src="https://primary.jwwb.nl/public/o/v/i/temp-jbwtkamiodbohdjgquct/20240126_080545-high.jpg?enable-io=true&amp;enable=upscale&amp;crop=1%3A1&amp;width=800" alt="20240126_080545-standard.jpg"><div class="galBody"><div class="cat">Recent work</div><h3>Recent remodeling project</h3><p>20240126_080545-standard.jpg</p></div></article>
+<article class="card galCard" data-cat="other"><img src="https://primary.jwwb.nl/public/o/v/i/temp-jbwtkamiodbohdjgquct/20201123_135748_hdr-high.jpg?enable-io=true&amp;enable=upscale&amp;crop=1%3A1&amp;width=800" alt="20201123_135748_hdr-standard.jpg"><div class="galBody"><div class="cat">Recent work</div><h3>Recent remodeling project</h3><p>20201123_135748_hdr-standard.jpg</p></div></article>
+</div>
+</div></section>
+
+<section id="steps"><div class="wrap"><h2 class="reveal">After you enquire</h2><p class="sub reveal">Simple, written, and no pressure — the same steps Fix It Rick 360 LLC homeowners in DeFuniak Springs &amp; nearby can tap through below.</p>
+<div class="steps">
+<div class="card step reveal"><div class="num">1</div><h3>We call back</h3><p>Share your project in under a minute. We arrange a visit after you enquire below.</p></div>
+<div class="card step reveal"><div class="num">2</div><h3>In-home visit</h3><p>We measure, talk scope and finishes, and check what can stay — like your sink or layout.</p></div>
+<div class="card step reveal"><div class="num">3</div><h3>Itemized written quote</h3><p>Scope, materials and timeline set out before work starts. No obligation to proceed.</p></div>
+<div class="card step reveal"><div class="num">4</div><h3>Build &amp; walkthrough</h3><p>One point of contact, clean jobsite habits, and a final walkthrough.</p></div>
+</div></div></section>
+
+<section id="quote"><div class="wrap formGrid">
+<div class="reveal"><p class="eyebrowRow"><span class="dot"></span> YOUR NEXT STEP</p>
+<h2>Get Your Custom Walkthrough / Quote</h2>
+<p class="sub" style="margin-bottom:18px">Tap to call, or leave the short form — name, email and a few words about the room is enough to start. Address, phone and measurements can follow once Fix It Rick 360 LLC replies.</p>
+
+<div class="note"><b>Preview note:</b> this is a design concept page built from Fix It Rick 360 LLC's own photos. The short form here is a concept only — it does not send anything.</div></div>
+<form class="card panel reveal" id="miniForm">
+<label for="nm">Your name</label><input id="nm" type="text" placeholder="e.g. Jordan Smith" autocomplete="name">
+<label for="em">Email</label><input id="em" type="email" placeholder="you@example.com" autocomplete="email">
+<label for="msg">Tell us about your project</label><textarea id="msg" rows="4" placeholder="Kitchen or bath remodel in DeFuniak Springs — layout, finishes, timeline…"></textarea>
+<button class="btn" type="submit" style="width:100%;margin-top:18px">Preview My Enquiry</button>
+<p id="formMsg" style="color:var(--muted);font-size:14px;min-height:22px"></p></form>
+</div></section>
+
+
+<section id="faq"><div class="wrap" style="max-width:840px">
+<h2 class="reveal">Questions homeowners ask</h2>
+<details class="faqItem reveal"><summary>How much does a kitchen remodel cost?<span class="chev" aria-hidden="true">+</span></summary><p>It depends on kitchen size, layout changes and finishes. Tap the simple estimator above for a rough range, then we provide a written, itemized quote after seeing your space.</p></details>
+<details class="faqItem reveal"><summary>Can I keep my current layout?<span class="chev" aria-hidden="true">+</span></summary><p>Often, yes. Tap a size in the estimator above first, and the Fix It Rick 360 LLC team confirms what can stay during the visit.</p></details>
+<details class="faqItem reveal"><summary>Which areas do you serve?<span class="chev" aria-hidden="true">+</span></summary><p>We serve DeFuniak Springs &amp; nearby.</p></details>
+<details class="faqItem reveal"><summary>How do rough prices work?<span class="chev" aria-hidden="true">+</span></summary><p>The estimator above gives a rough range only. Your fixed price and timeline are confirmed in writing after an in-home visit.</p></details>
+</div></section>
+
+
+<footer><div class="wrap footGrid"><div><b>Fix It Rick 360 LLC</b><br>DeFuniak Springs, TX<br>Kitchen &amp; bathroom remodeling</div><div><b>Contact</b><br>Via the short form below</div><div style="max-width:340px">Concept redesign preview built from Fix It Rick 360 LLC's own project photos at fixitrick360llc.com. Rough prices are guides only, not quotes.</div></div></footer>
+
+<nav class="floatbar" aria-label="Quick actions">
+<a href="#estimator" class="hideS">Estimate</a><a href="#priceguide" class="hideS">Price guide</a><a href="#projects" class="hideS">Projects</a><a href="#faq">FAQ</a><a href="#quote">Message</a><a class="cta" href="#estimator">Design my kitchen →</a>
+</nav>
+
+<script>
+(function(){
+"use strict";
+var reduced=null;
+try{reduced=window.matchMedia("(prefers-reduced-motion: reduce)")}catch(e){reduced={matches:false}}
+function money(n){return "$"+Math.round(n).toLocaleString("en-US")}
+try{
+  var BASE={small:{label:"Small kitchen",low:18000,high:28000},medium:{label:"Medium kitchen",low:28000,high:45000},large:{label:"Large kitchen",low:45000,high:75000}};
+  var FINISH={standard:{label:"Standard finish",add:0},premium:{label:"Premium finish",add:6000}};
+  var PANTRY=1800, PENDANTS=900;
+  var state={size:"medium",finish:"standard",pantry:false,pendants:false};
+  var rangeEl=document.getElementById("estRange"), summaryEl=document.getElementById("estSummary"),
+      baseEl=document.getElementById("estBase"), finishEl=document.getElementById("estFinishCost"),
+      extrasEl=document.getElementById("estExtrasCost"), totalEl=document.getElementById("estTotal");
+  function render(){
+    if(!rangeEl||!summaryEl||!baseEl||!finishEl||!extrasEl||!totalEl)return;
+    var b=BASE[state.size], f=FINISH[state.finish];
+    var extras=(state.pantry?PANTRY:0)+(state.pendants?PENDANTS:0);
+    var low=b.low+f.add+extras, high=b.high+f.add+extras;
+    var txt=money(low)+" \u2013 "+money(high);
+    rangeEl.textContent=txt; totalEl.textContent=txt;
+    baseEl.textContent=money(b.low)+" \u2013 "+money(b.high);
+    finishEl.textContent=f.add?("+"+money(f.add)):"$0";
+    extrasEl.textContent=extras?("+"+money(extras)):"$0";
+    var parts=[b.label,f.label];
+    if(state.pantry)parts.push("pantry cabinet");
+    if(state.pendants)parts.push("pendant lights");
+    summaryEl.textContent=parts.join(" \u00b7 ");
+  }
+  function wireGroup(id,attr,key){
+    var group=document.getElementById(id); if(!group)return;
+    var btns=group.querySelectorAll("button");
+    btns.forEach(function(btn){
+      btn.addEventListener("click",function(){
+        btns.forEach(function(x){x.classList.remove("active");x.setAttribute("aria-pressed","false")});
+        btn.classList.add("active"); btn.setAttribute("aria-pressed","true");
+        state[key]=btn.getAttribute(attr); render();
+      });
+    });
+  }
+  wireGroup("estSizes","data-size","size");
+  wireGroup("estFinishes","data-finish","finish");
+  [["extraPantry","pantry"],["extraPendants","pendants"]].forEach(function(pair){
+    var el=document.getElementById(pair[0]); if(!el)return;
+    el.addEventListener("click",function(){
+      state[pair[1]]=!state[pair[1]];
+      el.classList.toggle("active",state[pair[1]]);
+      el.setAttribute("aria-pressed",state[pair[1]]?"true":"false");
+      var st=el.querySelector(".state"); if(st)st.textContent=state[pair[1]]?"Added":"Add";
+      render();
+    });
+  });
+  render();
+}catch(e){}
+try{
+  var PICK={"island": {"img": "https://primary.jwwb.nl/public/o/v/i/temp-jbwtkamiodbohdjgquct/20210709_155521-standard-5xjo5o.jpg", "alt": "Finished remodel project by Fix It Rick 360 LLC (photo from fixitrick360llc.com)", "title": "Island — closest real example", "note": "Closest real example we can show from finished Fix It Rick 360 LLC work: Finished remodel project by Fix It Rick 360 LLC (photo from fixitrick360llc.com) A island plan would be confirmed after measuring your space first."}, "lshape": {"img": "https://primary.jwwb.nl/public/o/v/i/temp-jbwtkamiodbohdjgquct/img_20250206_125936790-standard.jpg", "alt": "Finished remodel project by Fix It Rick 360 LLC (photo from fixitrick360llc.com)", "title": "L-Shape — closest real example", "note": "Closest real example we can show from finished Fix It Rick 360 LLC work: Finished remodel project by Fix It Rick 360 LLC (photo from fixitrick360llc.com) A l-shape plan would be confirmed after measuring your space first."}, "ushape": {"img": "https://primary.jwwb.nl/public/o/v/i/temp-jbwtkamiodbohdjgquct/coc-new2-high.jpg?enable-io=true&enable=upscale&crop=1%3A1&width=800", "alt": "Coc-new2-standard.jpg", "title": "U-Shape — closest real example", "note": "Closest real example we can show from finished Fix It Rick 360 LLC work: Coc-new2-standard.jpg A u-shape plan would be confirmed after measuring your space first."}, "galley": {"img": "https://primary.jwwb.nl/public/o/v/i/temp-jbwtkamiodbohdjgquct/20240126_080545-high.jpg?enable-io=true&enable=upscale&crop=1%3A1&width=800", "alt": "20240126_080545-standard.jpg", "title": "Galley — closest real example", "note": "Closest real example we can show from finished Fix It Rick 360 LLC work: 20240126_080545-standard.jpg A galley plan would be confirmed after measuring your space first."}, "finish1": {"img": "https://primary.jwwb.nl/public/o/v/i/temp-jbwtkamiodbohdjgquct/20201123_135748_hdr-high.jpg?enable-io=true&enable=upscale&crop=1%3A1&width=800", "alt": "20201123_135748_hdr-standard.jpg", "title": "Recent remodeling project", "note": "20201123_135748_hdr-standard.jpg From a finished Fix It Rick 360 LLC project."}, "finish2": {"img": "https://primary.jwwb.nl/public/o/v/i/temp-jbwtkamiodbohdjgquct/img_20250206_125936790-standard.jpg", "alt": "Finished remodel project by Fix It Rick 360 LLC (photo from fixitrick360llc.com)", "title": "Recent remodeling project", "note": "Finished remodel project by Fix It Rick 360 LLC (photo from fixitrick360llc.com) From a finished Fix It Rick 360 LLC project."}, "finish3": {"img": "https://primary.jwwb.nl/public/o/v/i/temp-jbwtkamiodbohdjgquct/coc-new2-high.jpg?enable-io=true&enable=upscale&crop=1%3A1&width=800", "alt": "Coc-new2-standard.jpg", "title": "Recent remodeling project", "note": "Coc-new2-standard.jpg From a finished Fix It Rick 360 LLC project."}, "finish4": {"img": "https://primary.jwwb.nl/public/o/v/i/temp-jbwtkamiodbohdjgquct/20240126_080545-high.jpg?enable-io=true&enable=upscale&crop=1%3A1&width=800", "alt": "20240126_080545-standard.jpg", "title": "Recent remodeling project", "note": "20240126_080545-standard.jpg From a finished Fix It Rick 360 LLC project."}};
+  var pickImg=document.getElementById("pickImg"), pickTitle=document.getElementById("pickTitle"), pickNote=document.getElementById("pickNote");
+  var pickBtns=document.querySelectorAll(".pickBtn");
+  if(pickImg&&pickTitle&&pickNote&&pickBtns.length){
+    pickBtns.forEach(function(btn){
+      btn.addEventListener("click",function(){
+        var key=btn.getAttribute("data-pick"), kind=btn.getAttribute("data-kind"), item=PICK[key]; if(!item)return;
+        pickBtns.forEach(function(x){ if(x.getAttribute("data-kind")===kind){x.classList.remove("active");x.setAttribute("aria-pressed","false");} });
+        btn.classList.add("active"); btn.setAttribute("aria-pressed","true");
+        pickImg.classList.add("swap");
+        setTimeout(function(){
+          pickImg.src=item.img; pickImg.alt=item.alt; pickTitle.textContent=item.title; pickNote.textContent=item.note;
+          pickImg.classList.remove("swap");
+        }, reduced&&reduced.matches?0:170);
+      });
+    });
+  }
+}catch(e){}
+try{
+  var baStage=document.getElementById("baStage"), baBefore=document.getElementById("baBeforeImg"), baHandle=document.getElementById("baHandle"), baRange=document.getElementById("baRange");
+  if(baStage&&baBefore&&baHandle&&baRange){
+    baStage.classList.add("ba-live");
+    function setBA(v){
+      v=Math.max(0,Math.min(100,v));
+      baBefore.style.clipPath="inset(0 "+(100-v)+"% 0 0)";
+      baHandle.style.left=v+"%";
+      baRange.value=v;
+    }
+    baRange.addEventListener("input",function(){setBA(parseInt(baRange.value,10)||50);});
+    var baDrag=false;
+    function baFromEvent(ev){
+      var r=baStage.getBoundingClientRect(); if(!r.width)return;
+      setBA(((ev.clientX-r.left)/r.width)*100);
+    }
+    baStage.addEventListener("pointerdown",function(ev){baDrag=true;try{baStage.setPointerCapture(ev.pointerId);}catch(e){} baFromEvent(ev);});
+    baStage.addEventListener("pointermove",function(ev){if(baDrag)baFromEvent(ev);});
+    ["pointerup","pointercancel"].forEach(function(t){baStage.addEventListener(t,function(){baDrag=false;});});
+    setBA(50);
+  }
+}catch(e){}
+try{
+  var galPills=document.querySelectorAll(".galPill"), galCards=document.querySelectorAll(".galCard");
+  if(galPills.length&&galCards.length){
+    galPills.forEach(function(pill){
+      pill.addEventListener("click",function(){
+        var f=pill.getAttribute("data-filter");
+        galPills.forEach(function(x){x.classList.remove("active");x.setAttribute("aria-pressed","false");});
+        pill.classList.add("active"); pill.setAttribute("aria-pressed","true");
+        galCards.forEach(function(card){
+          var show=(f==="all"||card.getAttribute("data-cat")===f);
+          card.classList.toggle("hide",!show);
+        });
+      });
+    });
+  }
+}catch(e){}
+try{
+  var form=document.getElementById("miniForm");
+  if(form){form.addEventListener("submit",function(e){
+    e.preventDefault();
+    var nEl=document.getElementById("nm"), emEl=document.getElementById("em"), msg=document.getElementById("formMsg");
+    if(!msg)return;
+    var n=nEl?nEl.value.trim():"", em=emEl?emEl.value.trim():"";
+    msg.textContent=(!n||!em)?"Add your name and email \u2014 that is all this short form needs (concept only, nothing is sent).":("Preview ready, "+n.split(" ")[0]+". In the live version this would send only Name, Email and Message.");
+  });}
+}catch(e){}
+try{
+  var hv=document.querySelector(".heroVideo");
+  if(hv&&reduced&&reduced.matches){hv.removeAttribute("autoplay"); if(hv.pause)hv.pause();}
+}catch(e){}
+try{
+  if(!(reduced&&reduced.matches)){
+    var el=document.getElementById("cyclePhrase");
+    if(el){
+      var phrases=["See the price first.","With a clear guide price.","Before anyone visits."];
+      var i=0;
+      setInterval(function(){el.classList.add("out");setTimeout(function(){i=(i+1)%phrases.length;el.textContent=phrases[i];el.classList.remove("out")},460)},3400);
+    }
+  }
+}catch(e){}
+(function(){
+  var els=Array.prototype.slice.call(document.querySelectorAll(".reveal"));
+  function showAll(){els.forEach(function(el){el.classList.add("in")})}
+  function showInViewport(){
+    var vh=window.innerHeight||800;
+    els.forEach(function(el){
+      if(el.classList.contains("in"))return;
+      var r=el.getBoundingClientRect();
+      if((r.top<vh*0.92&&r.bottom>0)||r.bottom<-40)el.classList.add("in");
+    });
+  }
+  try{
+    if(reduced&&reduced.matches){showAll();return}
+    if(!("IntersectionObserver" in window)){showAll();return}
+    var fired=false;
+    var io=new IntersectionObserver(function(es){fired=true;es.forEach(function(e2){if(e2.isIntersecting){e2.target.classList.add("in");io.unobserve(e2.target)}})},{threshold:.12,rootMargin:"0px 0px -8% 0px"});
+    document.documentElement.classList.add("js");
+    els.forEach(function(el){io.observe(el)});
+    showInViewport();
+    setTimeout(function(){if(!fired){showAll()}else{showInViewport()}},800);
+    var poll=setInterval(function(){showInViewport();if(document.querySelectorAll(".reveal:not(.in)").length===0)clearInterval(poll)},500);
+    setTimeout(function(){clearInterval(poll);showAll()},6000);
+    window.addEventListener("load",function(){setTimeout(function(){if(!fired){showAll()}else{showInViewport()}},300)});
+  }catch(err){showAll()}
+})();
+})();
+</script>
+</body></html>
